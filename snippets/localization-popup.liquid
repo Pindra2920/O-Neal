@@ -1,0 +1,165 @@
+<div id="country-language-selector" class="country-language-selector-popup">
+  <div class="country-language-selector-popup-header">
+    <div class="country-language-selector-popup-title">Land und sprache wählen</div>
+    {% render 'icon' with 'popup-close' %}
+  </div>
+  <div class="selector-container">
+    {%- form 'localization', id: 'CountrySelectorModal', class: 'localization-form' -%}
+      <div class="custom-dropdown">
+        <div class="custom-dropdown-label">Land wählen</div>
+        <button type="button" class="dropdown-toggle" id="countryToggle">
+          <span class="flag-icon" id="selected-country-flag">
+            {{ localization.country | image_url: width: 40 | image_tag }}
+          </span>
+          <span id="selected-country">{{ localization.country.name }}</span>
+          {% render 'icon' with 'selector-down-arrow' %}
+        </button>
+        <ul class="dropdown-menu" id="countryDropdown">
+          {%- assign priority_countries = 'DE,GB,FR,IT,AT,CH,ES' | split: ',' -%}
+          {%- assign sorted_countries = '' -%}
+
+          {%- for code in priority_countries -%}
+            {%- assign country = localization.available_countries | where: 'iso_code', code | first -%}
+            {%- if country -%}
+              {%- assign sorted_countries = sorted_countries | append: country.iso_code | append: ',' -%}
+            {%- endif -%}
+          {%- endfor -%}
+
+          {%- for country in localization.available_countries -%}
+            {%- unless priority_countries contains country.iso_code -%}
+              {%- assign sorted_countries = sorted_countries | append: country.iso_code | append: ',' -%}
+            {%- endunless -%}
+          {%- endfor -%}
+
+          {%- assign sorted_countries = sorted_countries | split: ',' -%}
+
+          {%- for country_code in sorted_countries -%}
+            {%- assign country = localization.available_countries | where: 'iso_code', country_code | first -%}
+            {%- if country -%}
+              <li data-value="{{ country.iso_code }}" class="dropdown-item">
+                <span class="flag-icon">
+                  {{ country | image_url: width: 40 | image_tag }}
+                </span>
+                {{ country.name }}
+              </li>
+            {%- endif -%}
+          {%- endfor -%}
+        </ul>
+        <input type="hidden" name="country_code" id="countryInput" value="{{ localization.country.iso_code }}">
+      </div>
+
+      <!-- Language Selector -->
+      <div class="custom-dropdown">
+        <div class="custom-dropdown-label">Sprache wählen</div>
+        <button type="button" class="dropdown-toggle" id="langToggle">
+          <span class="flag-icon" id="selected-language-flag">
+            {% render 'icon' with localization.language.iso_code %}
+          </span>
+          <span id="selected-lang">{{ localization.language.endonym_name }}</span>
+          {% render 'icon' with 'selector-down-arrow' %}
+        </button>
+        <ul class="dropdown-menu" id="langDropdown">
+          {%- for language in localization.available_languages -%}
+            <li data-value="{{ language.iso_code }}" class="dropdown-item">
+              <span class="flag-icon">
+                {% render 'icon' with language.iso_code %}
+              </span>
+              {{ language.endonym_name | capitalize }}
+            </li>
+          {%- endfor -%}
+        </ul>
+        <input type="hidden" name="locale_code" id="langInput" value="{{ localization.language.iso_code }}">
+      </div>
+
+      <button class="btn" id="applySelection">Anwenden</button>
+    {% endform %}
+  </div>
+</div>
+<div id="country-language-selector-overlay"></div>
+<div class="country-language-selector-trigger-wrapper">
+  <div class="country-language-selector-trigger">
+    {{ localization.country | image_url: width: 40 | image_tag }}
+    <span>{{ localization.country.name }} | {{ localization.language.endonym_name }}</span>
+  </div>
+</div>
+<script>
+  function setupDropdown(
+    toggleId,
+    dropdownId,
+    selectedId,
+    inputId,
+    flagId = null
+  ) {
+    const toggle = document.getElementById(toggleId);
+    const dropdown = document.getElementById(dropdownId);
+    const selected = document.getElementById(selectedId);
+    const input = document.getElementById(inputId);
+    const flag = flagId ? document.getElementById(flagId) : null;
+
+    toggle.addEventListener("click", function () {
+      dropdown.classList.toggle("show");
+    });
+
+    dropdown.querySelectorAll(".dropdown-item").forEach((item) => {
+      item.addEventListener("click", function () {
+        const value = this.getAttribute("data-value");
+        const text = this.innerText;
+        selected.innerText = text;
+        input.value = value;
+
+        if (flag) {
+          const flagImage = this.querySelector(".flag-icon").innerHTML;
+          flag.innerHTML = flagImage;
+        }
+
+        dropdown.classList.remove("show");
+      });
+    });
+
+    document.addEventListener("click", function (e) {
+      if (!toggle.contains(e.target) && !dropdown.contains(e.target)) {
+        dropdown.classList.remove("show");
+      }
+    });
+  }
+
+  setupDropdown(
+    "countryToggle",
+    "countryDropdown",
+    "selected-country",
+    "countryInput",
+    "selected-country-flag"
+  );
+  setupDropdown(
+    "langToggle",
+    "langDropdown",
+    "selected-lang",
+    "langInput",
+    "selected-language-flag"
+  );
+
+  document
+    .getElementById("applySelection")
+    .addEventListener("click", function () {
+      document.getElementById("CountrySelectorModal").submit();
+    });
+
+  const trigger = document.querySelector(".country-language-selector-trigger");
+  const overlay = document.getElementById("country-language-selector-overlay");
+  const popup = document.getElementById("country-language-selector");
+  const closeElements = document.querySelectorAll(
+    ".country-language-selector-popup-header svg, #country-language-selector-overlay"
+  );
+
+  trigger.addEventListener("click", function () {
+    overlay.classList.add("active");
+    popup.classList.add("active");
+  });
+
+  closeElements.forEach((element) => {
+    element.addEventListener("click", function () {
+      overlay.classList.remove("active");
+      popup.classList.remove("active");
+    });
+  });
+</script>

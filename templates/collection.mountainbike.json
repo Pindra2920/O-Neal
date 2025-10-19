@@ -1,0 +1,206 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-banner": {
+      "type": "collection-banner",
+      "settings": {
+        "show_collection_image": true,
+        "show_breadcrumb": false,
+        "activate_search_bar": true,
+        "show_collection_title": true,
+        "show_collection_description": false,
+        "section_height": "small",
+        "text_width": "medium",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 0,
+        "quick_links": ""
+      }
+    },
+    "cp_story_icon_slider_Qw8bEQ": {
+      "type": "CP-Story-icon-slider",
+      "blocks": {
+        "story_item_edRW7j": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/mtb-helme",
+            "title": "Helme",
+            "icon": "shopify://shop_images/blade.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_AGC4cN": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/mountainbike-protektoren",
+            "title": "Protektoren",
+            "icon": "shopify://shop_images/brustprotektor-2.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_V8rt8b": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/mountainbike-jerseys",
+            "title": "Trikots",
+            "icon": "shopify://shop_images/pin_it.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_8eErYp": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/mountainbike-shorts",
+            "title": "Shorts",
+            "icon": "shopify://shop_images/pinitshort.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_bffYdg": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/mountainbike-schuhe",
+            "title": "Schuhe",
+            "icon": "shopify://shop_images/mtbshoes.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_rDgdYE": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/mountainbike-handschuhe",
+            "title": "Handschuhe",
+            "icon": "shopify://shop_images/vaultjersey.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "story_item_edRW7j",
+        "story_item_AGC4cN",
+        "story_item_V8rt8b",
+        "story_item_8eErYp",
+        "story_item_bffYdg",
+        "story_item_rDgdYE"
+      ],
+      "settings": {
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": ""
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "show_sort_by": true,
+        "products_per_page": 12,
+        "mobile_products_per_row": "2",
+        "desktop_products_per_row": 4,
+        "show_filters": true,
+        "show_filter_group_name": false,
+        "show_color_swatch": true,
+        "open_first_filter_group": true,
+        "filter_position": "drawer",
+        "show_model_view": false,
+        "checkfield_color": "#d3cec9",
+        "text_model_view": "Model View",
+        "model_view_image_order": 1,
+        "promotion_position": "top",
+        "promotion_height": "small"
+      }
+    },
+    "faq_NBnYxa": {
+      "type": "faq",
+      "blocks": {
+        "question_pRQdhU": {
+          "type": "question",
+          "settings": {
+            "title": "Wie und wie lange kann ich meine Ware zurücksenden?",
+            "answer": "<p>Natürlich kann es vorkommen, dass ein Produkt nicht so passt wie gewünscht. Deshalb hast du bei uns die Möglichkeit deine Bestellung nach Erhalt innerhalb von 100 Tagen zurückzugeben. </p><p>Wir haben dir ein Rücksendelabel direkt ins Paket gelegt, damit du alles aus Deutschland zurücksenden kannst. Für Rücksendelabels aus anderen Ländern melde dich gerne bei unserem Kundenservice und wir veranlassen alles.</p>"
+          }
+        },
+        "question_kaKfUq": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe Fragen zu einem Produkt oder meiner Bestellung. An wen kann ich mich wenden?",
+            "answer": "<p>Ich habe Fragen zu einem Produkt oder meiner Bestellung. An wen kann ich mich wenden?</p>"
+          }
+        },
+        "question_D9i8aF": {
+          "type": "question",
+          "settings": {
+            "title": "Welche Vorteile habe ich, wenn ich mich registriere oder zum Newsletter anmelde?",
+            "answer": "<p>Abonniere unseren Newsletter und erhalte 10% bei deinem nächsten Einkauf. Du bist immer Up to Date was unsere Produkte, Teamfahrer, Sonderangebote und exklusiven Giveaways angeht und kannst somit schneller davon profitieren</p>"
+          }
+        },
+        "question_4GMTxd": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich einen Artikel personalisieren lassen?",
+            "answer": "<p>Unserer beliebtesten Jerseys, kannst Du Dir mit Namen und Nummer personalisieren. Die Jerseys werden hier in Deutschland speziell für Dich produziert und kommen nach 2 Wochen bei Dir an.</p>"
+          }
+        },
+        "question_EQD3rB": {
+          "type": "question",
+          "settings": {
+            "title": "Wie werde ich gesponsert?",
+            "answer": "<p>Bewerbe Dich gerne für unser Sponsorship Programm. Wir freuen uns immer über talentierte und engagierte Athleten im Bereich Motocross und Mountainbike</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_pRQdhU",
+        "question_kaKfUq",
+        "question_D9i8aF",
+        "question_4GMTxd",
+        "question_EQD3rB"
+      ],
+      "settings": {
+        "show_navigation": false,
+        "image": "shopify://shop_images/mtbshorts.jpg",
+        "title": "FAQ",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_wBFU9h": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "Regenbekleidung für Mountainbiker",
+        "content": "<p>Warum sich bei schlechtem Wetter verstecken, wenn Abenteuer rufen?</p><p>Schau dir die Wolken an und spüre den Regen. Fährst du los, um das satte Grün des Waldes bei kaltem Regen zu erkunden, kannst du nur mit der richtigen „Regenbekleidung“ die perfekte Tour voll auskosten.</p><p>Wer diese Euphorie versteht, weiß, dass eine hohe Qualität der Regenbekleidung entscheidend sein kann—atmungsaktive Materialien, die deine Bewegung begleiten und dennoch Wasserdichtigkeit garantieren, sind das Herzstück eines unaufhaltsamen Radfahrer-Erlebnisses. Dein Geist wird von grenzenlosem Enthusiasmus angetrieben, wenn du mit jedem Tropfen fühlst, dass du lebendig bist.</p><p>Herausforderung angenommen, oder?</p><h2>Vielseitigkeit der mountainbike-regenbekleidung</h2><p>Mountainbike-Regenbekleidung ist weitaus mehr als nur ein Mittel gegen Nässe. Sie stellt sicher, dass Fahrer bei allen Wetterbedingungen in ihrem Element bleiben können.</p><p>Diese Kleidungsschicht macht es möglich, mit dem Abenteuergeist der Natur zu trotzen.</p><p>Ob beim leichten Sommerregen oder bei einem stürmischen Herbsttag, Regenbekleidung (wasserfeste Membranen eingeschlossen) schützt zuverlässig.</p><p>Atmungsaktive Stoffe sind dabei essenziell, um den Tragekomfort zu maximieren und trotzdem vor Wind und Regen zu bewahren.</p><p>Durch durchdachte Designs und innovative Materialien bietet die Regenbekleidung sowohl Flexibilität als auch Strapazierfähigkeit, um den Anforderungen jedes Trails gerecht zu werden.</p><p>Den Mutigen gehört die Welt, also lass dich von schlechtem Wetter nicht aufhalten. Gut ausgerüstet lassen sich selbst die stürmischsten Momente in wahre Erfolge verwandeln.</p><h2>Materialien für optimalen Schutz</h2><p>Die Wahl der richtigen Materialien ist entscheidend für die Effektivität der Regenbekleidung. Innovative Stoffe und Technologien sind der Schlüssel zum Erfolg.</p><p>Membranmaterialien bieten hervorragenden Schutz, indem sie Feuchtigkeit abweisen und gleichzeitig atmungsaktiv bleiben. Bei jeder Fahrt wird der Körper angenehm trocken gehalten.</p><p>Verstärkte Nähte und spezielle Beschichtungen erhöhen die Langlebigkeit und Widerstandsfähigkeit der Bekleidung. Diese Konstruktionen sorgen dafür, dass selbst bei intensivem Einsatz und rauen Bedingungen die Regenbekleidung ihre Schutzfunktion behält.</p><p>Vertrauen Sie auf Qualität und die ausgefeilten Technologien, die in moderner Regenbekleidung stecken. Ob bei einer ausgedehnten Tour durch dichten Wald oder einer sportlichen Herausforderung in alpinem Gelände, die Materialien bieten sowohl Sicherheit als auch Komfort. Investieren Sie in Regenbekleidung, die mit einer Philosophie gestaltet wurde: Wetter sollte niemals ein Hindernis für Ihre Abenteuer sein. Ihr Geist soll sich erheben, inspiriert und voller Energie, um die Welt neu zu entdecken.</p><h2>Funktionale Designmerkmale</h2><p>Eine hochwertige Regenbekleidung verbindet Stil, Komfort und Funktionalität, um maximale Leistung bei jedem Wetter sicherzustellen.</p><p>Das Design, das speziell auf die Bedürfnisse von Mountainbikern abgestimmt ist, umfasst Merkmale, die das Fahren bei Regen erleichtern, indem es ausschließlich auf fortschrittliche Materialien setzt. Durchdachte Belüftungsschlitze tragen dazu bei, dass überschüssige Wärme entweichen kann, während gut platzierte Taschen den schnellen Zugriff auf essentielle Utensilien ermöglichen. Diese cleveren Lösungen steigern nicht nur die Freude an der Fahrt, sondern erhöhen auch die Sicherheit und Effizienz des Fahrers.</p><p>Reflektierende Elemente, die geschickt in das Design integriert wurden, erhöhen die Sichtbarkeit bei schlechten Lichtverhältnissen. Ob durch Nebel, Regen oder auf nächtlichen Fahrten, die reflektierenden Details sorgen dafür, dass Sie von anderen Verkehrsteilnehmern gut erkannt werden, und reduzieren so das Risiko von Unfällen deutlich.</p><p>Weitere Highlights der funktionalen Designmerkmale sind verstärkte Ellbogen- und Kniebereiche, die zusätzlichen Schutz bei Stürzen bieten, ohne die Bewegungsfreiheit zu beeinträchtigen. Zusammen mit einstellbaren Bündchen und Saumabschlüssen und einem effektiven Windschutz ermöglicht die Regenbekleidung eine individuelle Anpassung an den Körper, wodurch der Wind draußen gehalten wird und der Fahrer warm und trocken bleibt. Diese durchdachten Designs inspirierten dazu, sich selbst bei widrigsten Bedingungen mit Begeisterung auf das nächste Abenteuer einzulassen.</p><h2>Wasserdichte Technologie</h2><p>Hochmoderne, wasserdichte Technologien sind entscheidend, um Mountainbikern maximalen Schutz vor unerwarteten Wetterbedingungen zu bieten. Materialien wie GORE-TEX oder eVent bieten eine hervorragende Kombination aus Wasserdichte und Atmungsaktivität.</p><p>In jüngster Zeit haben Forscher an innovativen Beschichtungen gearbeitet, die Wasser abweisen und gleichzeitig die Feuchtigkeitsdampfdurchlässigkeit erhöhen. Diese Fortschritte stellen sicher, dass Fahrer trocken bleiben und dennoch angenehme Belüftung genießen.</p><p>Begriffe wie „Hydrophobie“ und „nanobeschichtet“ sollten in der Welt der Regenbekleidung immer präsenter werden.</p><h3>Atmungsaktive Stoffe</h3><p>Atmungsaktive Stoffe sind der Schlüssel zu komfortabler Regenbekleidung für Mountainbiker. Sie ermöglichen es dem Fahrer, mühelos durch anspruchsvolle Bedingungen zu navigieren, ohne ins Schwitzen zu geraten.</p><p>Unsere Technologien feuchtigkeitsableitende Membranen. Diese sorgen dafür, dass überschüssiger Wasserdampf nach außen entweichen kann, der Fahrer aber dennoch vor Nässe geschützt bleibt.</p><p>Atmungsaktive Stoffe verbessern das Fahrerlebnis erheblich und tragen zur Leistungssteigerung auf dem Trail bei.<br/><br/></p><p>Ein weiteres Highlight atmungsaktiver Stoffe ist ihre Fähigkeit, die Körpertemperatur zu regulieren. Selbst bei intensiven Bergauffahrten bleibt der Körper trocken und komfortabel. Die Kombination dieser Funktionen macht den Unterschied bei langen, anstrengenden Touren. Ingenieure arbeiten unermüdlich daran, die Materialien immer weiter zu optimieren, um eine noch leichtere und geschmeidigere Regeneration des Körpers zu gewährleisten.</p><h2>Anpassungsfähigkeit bei unterschiedlichen Wetterlagen</h2><p>Mountainbiking sollte bei jedem Wetter ein Vergnügen sein, und hochwertige Regenbekleidung macht es möglich, dieses Ziel zu erreichen.</p><p>Dank fortschrittlicher Materialien und Designs kann sich eine Regenjacke an unterschiedlichste Wetterbedingungen anpassen und schützt komfortabel bei jeder Art von Witterung. Ob bei leichtem Nieselregen oder starkem Platzregen, die richtige Ausrüstung hält trocken und bietet gleichzeitig die notwendige Flexibilität für geschmeidige Bewegungen auf anspruchsvollen Strecken. Diese Ausrüstung ist ein unverzichtbarer Begleiter für passionierte Mountainbiker, die keine Kompromisse eingehen möchten.</p><p>Mit der richtigen Balance aus Wasserdichtigkeit und Atmungsaktivität ist Anpassungsfähigkeit gewährleistet. Die moderne Regenbekleidung besteht daher oft aus mehrlagigen Stoffen, die Nässe abweisen, ohne das innere Mikroklima zu beeinträchtigen. Dies ermöglicht Fahrern, stets auf Wetterveränderungen vorbereitet zu sein.</p><p>Erstklassige Regenbekleidung zeichnet sich zudem durch eine exzellente Passform und durchdachte Details aus, die das Fahrerlebnis perfektionieren. Versiegelte Nähte, verstellbare Kapuzen, Windschutz und ergonomische Schnitte sorgen dafür, dass man sich unabhängig von den Wetterbedingungen voll und ganz auf die Fahrt konzentrieren kann. Letztendlich besteht die wahre Herausforderung darin, das Abenteuer fortzusetzen und die Elemente mit selbstbewusstem Stil und einer positiven Einstellung zu meistern.</p><h2>Leichte und kompakte Optionen</h2><p>Beim Mountainbiken bleibt die Freiheit entscheidend.</p><p>Leichte und kompakte Regenbekleidung spielt eine wesentliche Rolle dabei. Sie hilft nicht nur, das Gepäck zu minimieren, sondern gewährleistet auch, dass die Fahrfreude nicht beeinträchtigt wird. Besonders bemerkenswert ist, dass bei diesen leichten Optionen die Funktionalität keineswegs zu kurz kommt. Stattdessen ermöglichen sie den Fahrern, ihre Leidenschaft für die Natur ohne Kompromisse auszuleben.</p><p>Die Auswahl der Materialien ist entscheidend für das niedrige Gewicht.</p><p>Atmungsaktive Membranen und innovative Textiltechnologien – die sich durch eine fantastische Wasserabweisung und gleichzeitige Leichtigkeit auszeichnen – sind das Herzstück. Dadurch wird der Komfort sogar bei intensivsten Abenteuern nicht beeinträchtigt.</p><p>Zusammenfassend lässt sich sagen, dass moderne Regenbekleidung nicht nur Schutz und Funktion bietet, sondern dabei hilft, Eure persönliche Bestform zu erreichen, unabhängig von den Wetterkapriolen des Jahres 2024. Lasst euch von wechselnden Bedingungen nicht einschränken, sondern nutzt sie als Gelegenheit, euren unerschütterlichen Enthusiasmus und unbändigen Abenteuergeist zu zeigen.</p><h2>Wartung und Pflege von Regenbekleidung</h2><p>Um die Langlebigkeit und Leistungsfähigkeit Ihrer Regenbekleidung zu gewährleisten, ist die richtige Pflege entscheidend. Waschen Sie Ihre Kleidung regelmäßig schonend.</p><p>Verwenden Sie milde Waschmittel, die speziell für Funktionsmaterialien geeignet sind. Dies verlängert die Lebensdauer.</p><p>Nach dem Waschen sollten Sie die Regenbekleidung an der Luft trocknen lassen, um die Membranen und die wasserabweisende Beschichtung nicht zu beschädigen. Vermeiden Sie direkte Sonneneinstrahlung, um das Material nicht zu schädigen.</p><p>Denken Sie daran, regelmäßig die Imprägnierung Ihrer Regenbekleidung aufzufrischen, um den optimalen Wetterschutz zu sichern. Dafür eignen sich spezielle Sprays, die in gut belüfteten Räumen aufgetragen werden sollten. Behandeln Sie die Regenbekleidung, als wäre sie Ihr treuer Begleiter in jeder Schlammspur und jeder Pfütze – denn das ist sie. Durch sorgfältige Pflege können Sie sich auch in widrigsten Bedingungen auf maximale Leistungsfähigkeit und Komfort verlassen.</p><h2>Nachhaltigkeit und umweltfreundlichkeit</h2><p>In der heutigen Zeit ist Nachhaltigkeit nicht nur ein Trend, sondern eine Notwendigkeit für den Umweltschutz und unsere Zukunft.</p><p>Durch den Kauf von umweltfreundlicher Regenbekleidung aus recycelten Materialien tragen Mountainbiker aktiv dazu bei, die Belastung der Umwelt zu minimieren. Diese Materialien sind innovativ, leicht und äußerst strapazierfähig, sodass die Regenbekleidung auch bei anspruchsvollen Touren höchsten Anforderungen genügt. Darüber hinaus haben viele Hersteller umweltfreundliche Produktionsprozesse implementiert, die den CO2-Ausstoß erheblich reduzieren.</p><p>Nachhaltigere Optionen sind oft langlebiger als herkömmliche Bekleidungsstücke. Sie unterstützen eine Kreislaufwirtschaft, indem sie Materialien verwenden, die auf ihre Wiederverwertbarkeit ausgelegt sind und somit weniger Abfall erzeugen.</p><p>Als engagierte Mountainbiker können wir somit aktiven Umweltschutz betreiben, indem wir bewusst in solche Produkte investieren. Indem wir Regenbekleidung wählen, die mit Blick auf Umweltfreundlichkeit entwickelt wurde, sichern wir uns nicht nur komfortablen Schutz vor den Elementen, sondern leisten auch unseren Beitrag zur Bewahrung unseres Planeten. Lassen Sie uns die Natur, die wir so leidenschaftlich erkunden, schützen und respektieren – sie ist nicht nur unser Spielplatz, sondern unser Zuhause.</p><p></p><h3>Überlegene Belüftungstechnologie für maximalen Komfort</h3><p>Ein wesentlicher Vorteil unserer Open Face Helme ist die überlegene Belüftungstechnologie. Die strategisch platzierten Belüftungsöffnungen sorgen dafür, dass dein Kopf auch bei intensiven Fahrten angenehm kühl bleibt. Dies ist besonders wichtig für lange Strecken, bei denen du sowohl bergauf als auch bergab unterwegs bist. Unsere Helme sind so konzipiert, dass sie eine optimale Luftzirkulation ermöglichen und gleichzeitig einen hervorragenden Schutz für deine Sicherheit bieten.</p><h3>Fortschrittliche Materialien für optimalen Schutz</h3><p>O’Neal Helme sind mit fortschrittlichen Materialien ausgestattet, die im Falle eines Sturzes den Aufprall effektiv abfedern. Unsere Modelle verfügen über verstellbare Visieroptionen, die zusätzlichen Schutz vor Sonne, Regen und Ästen bieten, ohne dein Sichtfeld einzuschränken. Das geringe Gewicht unserer Helme trägt dazu bei, Nacken- und Schultermüdigkeit zu reduzieren, sodass du länger und komfortabler unterwegs sein kannst.</p><h3>Vielseitigkeit für Gelände und Stadt</h3><p>Die Vielseitigkeit unserer Open Face Helme macht sie zur perfekten Wahl für Fahrer, die sowohl im Gelände als auch im urbanen Umfeld unterwegs sind. Sie bieten eine perfekte Balance zwischen Sicherheit, Schutz und Komfort, was sie zu einer ausgezeichneten Wahl für jeden Mountainbiker macht.</p><h3>O’Neal: Eine Marke für Qualität und Innovation</h3><p>Mit O’Neal entscheidest du dich für eine Marke, die sich durch Qualität, Innovation und ein hervorragendes Preis-Leistungs-Verhältnis auszeichnet. Unsere Open Face Helme ermöglichen es dir, dich voll und ganz auf dein Abenteuer zu konzentrieren, während du den Schutz und Komfort genießt, den du benötigst, um mit Zuversicht und Stil zu fahren.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "collection-banner",
+    "cp_story_icon_slider_Qw8bEQ",
+    "main",
+    "faq_NBnYxa",
+    "rich_text_wBFU9h"
+  ]
+}

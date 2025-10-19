@@ -1,0 +1,81 @@
+.shopify-section--Spezifikation-pdp {
+    background: #fff;
+}
+.shopify-section--Spezifikation-pdp .specification-section .custom-cl-wrapper {
+    display: flex;
+    gap: 80px;
+}
+.shopify-section--Spezifikation-pdp .custom-spec-line .value-spec-pdp {
+    color: #000000;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+}
+.shopify-section--Spezifikation-pdp .custom-spec-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 13px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 13px;
+}
+.shopify-section--Spezifikation-pdp .limit-show-3-spec .custom-spec-line:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+.shopify-section--Spezifikation-pdp  .after-3-sprc .custom-spec-line:first-child{
+    margin-top: 13px;
+    border-top: 1px solid #000;
+    padding-top: 13px;
+}
+.shopify-section--Spezifikation-pdp  .after-3-sprc .custom-spec-line:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: 0;
+}
+.shopify-section--Spezifikation-pdp .custom-spec-line span.icon-spec-pdp {
+    width: 31px;
+    height: 31px;
+}
+.shopify-section--Spezifikation-pdp .specification-section .custom-cl-wrapper .inner-cl-specification {
+    flex: 1;
+    min-width: 500px;
+}
+
+@media (max-width: 1366px) {
+    .shopify-section--Spezifikation-pdp .specification-section .custom-cl-wrapper .inner-cl-specification {
+        min-width: 400px;
+    }
+}
+@media (max-width: 1024px) {
+    .shopify-section--Spezifikation-pdp .specification-section .custom-cl-wrapper {
+        gap: 30px;
+    }
+    .shopify-section--Spezifikation-pdp .specification-section .custom-cl-wrapper .inner-cl-specification {
+        min-width: 350px;
+    }
+}
+@media (max-width: 767px) {
+    .shopify-section--Spezifikation-pdp .specification-section .custom-cl-wrapper {
+        display: flex;
+        gap: 30px;
+        flex-direction: column-reverse;
+    }
+    .shopify-section--Spezifikation-pdp .specification-section .custom-cl-wrapper {
+        gap: 20px;
+    }
+    .header-cooamn-tech-spec {
+        margin-bottom: 30px;
+    }
+    .shopify-section--Spezifikation-pdp button, .shopify-section--technical-pdp button {
+        margin-top: 30px;
+        width: 207px;
+        height: 36px;
+    }
+    .shopify-section--Spezifikation-pdp .specification-section .custom-cl-wrapper .inner-cl-specification {
+        flex: 1;
+        min-width: unset;
+    }
+    
+}

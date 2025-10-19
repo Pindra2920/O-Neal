@@ -1,0 +1,94 @@
+.shopify-section--technical-pdp {
+    background: #fff;
+}
+.shopify-section--technical-pdp section.technical-section {
+    padding-bottom: 50px;
+}
+.metafield-bulletpoints-tech .meta-data-outer:nth-child(even) {
+    background: #f6f6f6;
+}
+.metafield-bulletpoints-tech .meta-data-outer span {
+    color: #000000;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+}
+.metafield-bulletpoints-tech .meta-data-outer span.tech-data-right {
+    text-align: right;
+    color: #949494;
+}
+.metafield-bulletpoints-tech .meta-data-outer {
+    padding: 12px 22px;
+    display: flex;
+    justify-content: space-between;
+}
+.metafield-bulletpoints-tech .custom-outer-tech-wrap {
+    background: #f6f6f6;
+}
+.metafield-bulletpoints-tech .custom-outer-tech-wrap:nth-child(2n) {
+    background: #fff;
+}
+.container.custom-cl-wrapper {
+    display: flex;
+    gap: 100px;
+}
+.shopify-section--technical-pdp .inner-cl-technical {
+    flex: 1;
+    min-width: 600px;
+}
+
+@media (max-width: 1440px) {
+  .shopify-section--technical-pdp .inner-cl-technical {
+      min-width: 400px;
+  }
+  .metafield-bulletpoints-tech .meta-data-outer span {
+      font-size: 16px;
+  }
+  .container.custom-cl-wrapper {
+      gap: 30px;
+  }
+}
+@media (max-width: 767px) {
+    .shopify-section--technical-pdp  .container.custom-cl-wrapper {
+        display: flex;
+        gap: 30px;
+        flex-direction: column-reverse;
+    }
+    .shopify-section--technical-pdp .inner-cl-technical {
+        min-width: unset;
+    }
+    .shopify-section--Spezifikation-pdp .custom-spec-line {
+        margin-bottom: 12px;
+        padding-bottom: 12px;
+    }
+    .shopify-section--Spezifikation-pdp .after-3-sprc .custom-spec-line:first-child {
+        margin-top: 12px;
+        padding-top: 12px;
+    }
+    .metafield-bulletpoints-tech .meta-data-outer span {
+        font-size: 15px;
+    }
+    .metafield-bulletpoints-tech .meta-data-outer {
+        padding: 10px 14px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

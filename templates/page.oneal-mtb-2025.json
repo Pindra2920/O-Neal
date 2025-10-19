@@ -1,0 +1,1195 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "slideshow_3CDzhd": {
+      "type": "slideshow",
+      "blocks": {
+        "image_eh4pWb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mtb-2025-landing-page-banner_05.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mtb-2025-landing-page-banner_05_ebf60856-8ae4-4d3c-9dae-da9d432c6811.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_3Cih3q": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mtb-2025-landing-page-banner_03.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mtb-2025-landing-page-banner_03_895e3427-ac44-40cc-8d68-f11db24238d1.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_7i6arQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mtb-2025-landing-page-banner_01_03b68246-7e21-4859-9455-21f8b8046ba9.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mtb-2025-landing-page-banner_01_06cc5cc7-7d9d-45ee-83d7-4d3f928d2e37.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_6wG4ad": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mtb-2025-landing-page-banner_02.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mtb-2025-landing-page-banner_02_166f7af5-3214-46a2-8286-2e55854e3305.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_etYCnX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mtb-2025-landing-page-banner_04.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mtb-2025-landing-page-banner_04_e90981fe-ed82-4dc3-b6e1-b501aaa0706f.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_eh4pWb",
+        "image_3Cih3q",
+        "image_7i6arQ",
+        "image_6wG4ad",
+        "image_etYCnX"
+      ],
+      "settings": {
+        "activate_search_bar": false,
+        "search_bar_background": "#000000",
+        "search_bar_border": "#000000",
+        "search_bar_style": "20px",
+        "section_height": "auto",
+        "transition_type": "sweep",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_RWHNYh": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "Bereit für den nächsten Ride?",
+        "title": "Innovation, Performance & Style – neu definiert",
+        "content": "<p>Mach dich bereit für 2025 mit der neuesten O’NEAL MTB-Kollektion! Erlebe erstklassige Goggles für klare Sicht und maximalen Komfort, dazu Helme wie den Trailfinder EVO und BLADE Gravity mit integriertem <a href=\"/pages/quin-system\" target=\"_blank\" title=\"Quin System\">QUIN-Sturzsensor</a>. Die neuen DEFENDER- und TRAPPER-Helme bringen frische Designs, während der PINNED Flat-Schuh jetzt in Weiß und Braun überzeugt. Mit SLICKROCK & PIN IT Gear meisterst du jedes Terrain, und das ELEMENT FR PLAIN Jersey rundet deinen Look mit neuen Farben ab.<br/><br/><strong>ENJOY the RIDE!</strong></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_AkjNLY": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_LFtmJn": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection_trapper-enduro_2160x1000_73de6ebc-83a8-4dbb-a5b4-0f895a6b918f.jpg",
+            "mobile_image": "shopify://shop_images/oneal-2025-mtb-collection_trapper-enduro_1000x800_4f0b2ab2-421e-48af-9ec8-1af9dc0fc9f0.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-trapper-helmet-solid",
+            "product_1_horizontal_position": 61,
+            "product_1_vertical_position": 14,
+            "product_1_horizontal_position_mobile": 67,
+            "product_1_vertical_position_mobile": 15,
+            "product_2": "oneal-b-22-goggle-static",
+            "product_2_horizontal_position": 61,
+            "product_2_vertical_position": 23,
+            "product_2_horizontal_position_mobile": 69,
+            "product_2_vertical_position_mobile": 24,
+            "product_3": "oneal-element-fr-jersey-plain-2",
+            "product_3_horizontal_position": 51,
+            "product_3_vertical_position": 38,
+            "product_3_horizontal_position_mobile": 52,
+            "product_3_vertical_position_mobile": 39
+          }
+        }
+      },
+      "block_order": [
+        "look_LFtmJn"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_AcdTUf": {
+      "type": "gallery",
+      "blocks": {
+        "image_TERKqF": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_trapper.jpg",
+            "caption": ""
+          }
+        },
+        "image_7zgKhL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_element-fr.jpg",
+            "caption": ""
+          }
+        },
+        "image_z8FgL7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_b22.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_TERKqF",
+        "image_7zgKhL",
+        "image_z8FgL7"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_YeyYRz": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_zG8k9B": {
+          "type": "collection",
+          "settings": {
+            "collection": "collection_mtb_2025_trapper_b22_element-fr_trailfinder_revolution_pumps",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_zG8k9B"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_XeUNjq": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_zBqa7z": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection_trailfinder-evo-women_2160x1000_7027fa41-c849-4575-9a78-4ea5594d659a.jpg",
+            "mobile_image": "shopify://shop_images/oneal-2025-mtb-collection_trailfinder-evo-women_1000x800_207d3b19-a237-4b3c-8441-1b9bd0e66123.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-trailfinder-evo-helmet-solid",
+            "product_1_horizontal_position": 51,
+            "product_1_vertical_position": 11,
+            "product_1_horizontal_position_mobile": 44,
+            "product_1_vertical_position_mobile": 11,
+            "product_2": "oneal-revolution-nanofront-handschuh-2",
+            "product_2_horizontal_position": 61,
+            "product_2_vertical_position": 39,
+            "product_2_horizontal_position_mobile": 65,
+            "product_2_vertical_position_mobile": 40,
+            "product_3": "oneal-dirt-knieschutzer-1",
+            "product_3_horizontal_position": 39,
+            "product_3_vertical_position": 82,
+            "product_3_horizontal_position_mobile": 27,
+            "product_3_vertical_position_mobile": 80
+          }
+        }
+      },
+      "block_order": [
+        "look_zBqa7z"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_bMe99R": {
+      "type": "gallery",
+      "blocks": {
+        "image_GcWC4j": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_trailfinder-evo.jpg",
+            "caption": ""
+          }
+        },
+        "image_fm6LnA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_quin-devide-trialfinder-evo.jpg",
+            "caption": ""
+          }
+        },
+        "image_Nr8y4N": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_revolution-pinned-spd.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_GcWC4j",
+        "image_fm6LnA",
+        "image_Nr8y4N"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_rYKqqy": {
+      "type": "image-with-text-block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/oneal-quin-banner-link-teaser_bike_v2.jpg",
+        "mobile_image": "shopify://shop_images/oneal-quin-banner-link-teaser_1800x1800_bike_v2.jpg",
+        "image-size": true,
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Du bist allein, verletzt oder bewusstlos  nach einem Crash.</strong><br/>Das QUIN-System sorgt dafür, dass im Notfall automatisch Hilfe gerufen wird, wenn du selbst dazu nicht mehr in der Lage bist.</p>",
+        "button_text": "Informiere dich jetzt!",
+        "button_link": "shopify://pages/quin-system",
+        "background_type": "boxed",
+        "text_position": "right",
+        "text_alignment": "left",
+        "text_background": "#ffffff",
+        "text_color": "#0d0d0d",
+        "button_background": "#0ecfdb",
+        "button_text_color": "#ffffff",
+        "button_background-mobile": "#0ecfdb",
+        "button_text_color_mobile": "#ffffff"
+      }
+    },
+    "featured_collections_3QGBPw": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_P33CJF": {
+          "type": "collection",
+          "settings": {
+            "collection": "collection_mtb_2025_trailfinder-evo_women_kit",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_P33CJF"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_hMRBap": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_ytbFMK": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection_defender-slickrock_2160x1000_2c4b6f6e-1385-4a2c-b01f-657bfe9dbab3.jpg",
+            "mobile_image": "shopify://shop_images/oneal-2025-mtb-collection_defender-slickrock_1000x800_ac414329-2dd5-4d02-a94d-87a0c8f4f6d4.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-defender-helm-solid-6",
+            "product_1_horizontal_position": 49,
+            "product_1_vertical_position": 5,
+            "product_1_horizontal_position_mobile": 59,
+            "product_1_vertical_position_mobile": 5,
+            "product_2": "oneal-slickrock-jersey-classic",
+            "product_2_horizontal_position": 53,
+            "product_2_vertical_position": 37,
+            "product_2_horizontal_position_mobile": 63,
+            "product_2_vertical_position_mobile": 29,
+            "product_3": "oneal-pinned-flat-pedal-schuh-2",
+            "product_3_horizontal_position": 45,
+            "product_3_vertical_position": 85,
+            "product_3_horizontal_position_mobile": 51,
+            "product_3_vertical_position_mobile": 81
+          }
+        }
+      },
+      "block_order": [
+        "look_ytbFMK"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "shop_the_look_UPTcGq": {
+      "type": "shop-the-look",
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_nRp8r3": {
+      "type": "gallery",
+      "blocks": {
+        "image_7R4KkB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_defender_slickrock.jpg",
+            "caption": ""
+          }
+        },
+        "image_HERpn9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_pinned_white.jpg",
+            "caption": ""
+          }
+        },
+        "image_rn6kF4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_revolution.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_7R4KkB",
+        "image_HERpn9",
+        "image_rn6kF4"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_X9yfjP": {
+      "type": "shop-the-look",
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "featured_collections_pVXAEG": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_XiLFk7": {
+          "type": "collection",
+          "settings": {
+            "collection": "collection_mtb_2025_defender_slickrock_revolution_pinned_flow_pin-it",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_XiLFk7"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_y6ECn8": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_zUDXmC": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection_2160x1000_blade-split.jpg",
+            "mobile_image": "shopify://shop_images/oneal-2025-mtb-collection_1000x800_blade-split.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-blade-polyacrylite-helm-strike-1",
+            "product_1_horizontal_position": 27,
+            "product_1_vertical_position": 9,
+            "product_1_horizontal_position_mobile": 15,
+            "product_1_vertical_position_mobile": 18,
+            "product_2": "oneal-split-lite-chest-protector",
+            "product_2_horizontal_position": 41,
+            "product_2_vertical_position": 41,
+            "product_2_horizontal_position_mobile": 38,
+            "product_2_vertical_position_mobile": 46,
+            "product_3": "oneal-b-33-goggle-bold",
+            "product_3_horizontal_position": 29,
+            "product_3_vertical_position": 28,
+            "product_3_horizontal_position_mobile": 24,
+            "product_3_vertical_position_mobile": 30
+          }
+        }
+      },
+      "block_order": [
+        "look_zUDXmC"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_9hbLXn": {
+      "type": "gallery",
+      "blocks": {
+        "image_WBcLDt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_blade_b33.jpg",
+            "caption": ""
+          }
+        },
+        "image_VVCghp": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_split.jpg",
+            "caption": ""
+          }
+        },
+        "image_xggTXf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_blade_ipx.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_WBcLDt",
+        "image_VVCghp",
+        "image_xggTXf"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_nQXyDt": {
+      "type": "image-with-text-block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/oneal-quin-banner-link-teaser_bike_v2.jpg",
+        "mobile_image": "shopify://shop_images/oneal-quin-banner-link-teaser_1800x1800_bike_v2.jpg",
+        "image-size": true,
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Du bist allein, verletzt oder bewusstlos  nach einem Crash.</strong><br/>Das QUIN-System sorgt dafür, dass im Notfall automatisch Hilfe gerufen wird, wenn du selbst dazu nicht mehr in der Lage bist.</p>",
+        "button_text": "Informiere dich jetzt!",
+        "button_link": "shopify://pages/quin-system",
+        "background_type": "boxed",
+        "text_position": "right",
+        "text_alignment": "left",
+        "text_background": "#ffffff",
+        "text_color": "#0d0d0d",
+        "button_background": "#0ecfdb",
+        "button_text_color": "#ffffff",
+        "button_background-mobile": "#0ecfdb",
+        "button_text_color_mobile": "#ffffff"
+      }
+    },
+    "featured_collections_DYYNGB": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_QbTXNW": {
+          "type": "collection",
+          "settings": {
+            "collection": "collection_mtb_2025_blade-quin-split",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_QbTXNW"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_MWBiMN": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_Rft6ie": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection_2160x1000_slickrock.jpg",
+            "mobile_image": "shopify://shop_images/oneal-2025-mtb-collection_1000x800_slickrock.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-defender-helm-solid-6",
+            "product_1_horizontal_position": 59,
+            "product_1_vertical_position": 9,
+            "product_1_horizontal_position_mobile": 59,
+            "product_1_vertical_position_mobile": 9,
+            "product_2": "oneal-pin-it-shorts-6",
+            "product_2_horizontal_position": 43,
+            "product_2_vertical_position": 47,
+            "product_2_horizontal_position_mobile": 37,
+            "product_2_vertical_position_mobile": 46,
+            "product_3": "oneal-revolution-nanofront-handschuh-2",
+            "product_3_horizontal_position": 66,
+            "product_3_vertical_position": 59,
+            "product_3_horizontal_position_mobile": 74,
+            "product_3_vertical_position_mobile": 61
+          }
+        }
+      },
+      "block_order": [
+        "look_Rft6ie"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_iqH4gd": {
+      "type": "gallery",
+      "blocks": {
+        "image_ngPxRG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_defender_cyclone.jpg",
+            "caption": ""
+          }
+        },
+        "image_kXHgkK": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_revolution-blue.jpg",
+            "caption": ""
+          }
+        },
+        "image_eM3VYa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_pin-it-shorts.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_ngPxRG",
+        "image_kXHgkK",
+        "image_eM3VYa"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_gijF9e": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_yT6Fya": {
+          "type": "collection",
+          "settings": {
+            "collection": "collection_mtb_2025_cyclone",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_yT6Fya"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_jrcDEx": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_efFPeN": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection_2160x1000_element-fr-orange.jpg",
+            "mobile_image": "shopify://shop_images/oneal-2025-mtb-collection_1000x800_element-fr-orange.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-trapper-helmet-solid",
+            "product_1_horizontal_position": 66,
+            "product_1_vertical_position": 9,
+            "product_1_horizontal_position_mobile": 75,
+            "product_1_vertical_position_mobile": 11,
+            "product_2": "oneal-element-fr-jersey-plain-2",
+            "product_2_horizontal_position": 60,
+            "product_2_vertical_position": 44,
+            "product_2_horizontal_position_mobile": 71,
+            "product_2_vertical_position_mobile": 38,
+            "product_3": "oneal-element-fr-shorts-hybrid-12",
+            "product_3_horizontal_position": 43,
+            "product_3_vertical_position": 60,
+            "product_3_horizontal_position_mobile": 43,
+            "product_3_vertical_position_mobile": 51
+          }
+        }
+      },
+      "block_order": [
+        "look_efFPeN"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_PRVUMd": {
+      "type": "gallery",
+      "blocks": {
+        "image_QmrQNU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_trapper_orange.jpg",
+            "caption": ""
+          }
+        },
+        "image_cKMaHE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_pinned-flat-orange.jpg",
+            "caption": ""
+          }
+        },
+        "image_CP8EbC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_element-fr-shorts.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_QmrQNU",
+        "image_cKMaHE",
+        "image_CP8EbC"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_jLEtNb": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_CLxxiQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "collection_mtb_2025_trapper_b22_element-fr_trailfinder_revolution_pumps",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_CLxxiQ"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_dehecE": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_7zyJNc": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection_2160x1000_pin-it-black.jpg",
+            "mobile_image": "shopify://shop_images/oneal-2025-mtb-collection_1000x800_pin-it-black.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-pin-it-jersey-6",
+            "product_1_horizontal_position": 48,
+            "product_1_vertical_position": 23,
+            "product_1_horizontal_position_mobile": 49,
+            "product_1_vertical_position_mobile": 26,
+            "product_2": "oneal-flow-knieschutzer",
+            "product_2_horizontal_position": 41,
+            "product_2_vertical_position": 55,
+            "product_2_horizontal_position_mobile": 40,
+            "product_2_vertical_position_mobile": 56,
+            "product_3": "oneal-pumps-flat-schuh-1",
+            "product_3_horizontal_position": 36,
+            "product_3_vertical_position": 76,
+            "product_3_horizontal_position_mobile": 30,
+            "product_3_vertical_position_mobile": 84
+          }
+        }
+      },
+      "block_order": [
+        "look_7zyJNc"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_4ct4x6": {
+      "type": "gallery",
+      "blocks": {
+        "image_PDnAnH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_pin-it_glasses-cleaning.jpg",
+            "caption": ""
+          }
+        },
+        "image_RkMgpb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_pin-it-pattern.jpg",
+            "caption": ""
+          }
+        },
+        "image_8yq3AA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_pin-it-defender.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_PDnAnH",
+        "image_RkMgpb",
+        "image_8yq3AA"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_UmcaeJ": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_b9MFDk": {
+          "type": "collection",
+          "settings": {
+            "collection": "collection_mtb_2025_defender-pin-it",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_b9MFDk"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_KHN3Cz": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_MAm7M6": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection_2160x1000_soul-women.jpg",
+            "mobile_image": "shopify://shop_images/oneal-2025-mtb-collection_1000x800_soul-women.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-soul-womens-jersey-2",
+            "product_1_horizontal_position": 52,
+            "product_1_vertical_position": 40,
+            "product_1_horizontal_position_mobile": 29,
+            "product_1_vertical_position_mobile": 44,
+            "product_2": "oneal-flow-knieschutzer",
+            "product_2_horizontal_position": 41,
+            "product_2_vertical_position": 81,
+            "product_2_horizontal_position_mobile": 16,
+            "product_2_vertical_position_mobile": 82,
+            "product_3": "oneal-soul-womens-shorts-3",
+            "product_3_horizontal_position": 43,
+            "product_3_vertical_position": 60,
+            "product_3_horizontal_position_mobile": 18,
+            "product_3_vertical_position_mobile": 58
+          }
+        }
+      },
+      "block_order": [
+        "look_MAm7M6"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_LbRR6q": {
+      "type": "gallery",
+      "blocks": {
+        "image_UKkkCG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_trailfinder_evo_soul_back.jpg",
+            "caption": ""
+          }
+        },
+        "image_G6hrHd": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_element-gloves.jpg",
+            "caption": ""
+          }
+        },
+        "image_VELfDX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_trailfinder-evo_soul-women.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_UKkkCG",
+        "image_G6hrHd",
+        "image_VELfDX"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_433VX6": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_CPxykc": {
+          "type": "collection",
+          "settings": {
+            "collection": "collection_mtb_2025_trailfinder-evo_soul-women",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_CPxykc"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_XJ9pi8": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_Vf3KiE": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection_2160x1000_sl1-slickrock.jpg",
+            "mobile_image": "shopify://shop_images/oneal-2025-mtb-collection_1000x800_sl1_slickrock.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-sl1-helmet-solid",
+            "product_1_horizontal_position": 44,
+            "product_1_vertical_position": 13,
+            "product_1_horizontal_position_mobile": 34,
+            "product_1_vertical_position_mobile": 18,
+            "product_2": "oneal-matrix-handschuh-static",
+            "product_2_horizontal_position": 58,
+            "product_2_vertical_position": 37,
+            "product_2_horizontal_position_mobile": 20,
+            "product_2_vertical_position_mobile": 53,
+            "product_3": "oneal-redeema-knieschutzer",
+            "product_3_horizontal_position": 58,
+            "product_3_vertical_position": 53,
+            "product_3_horizontal_position_mobile": 65,
+            "product_3_vertical_position_mobile": 50
+          }
+        }
+      },
+      "block_order": [
+        "look_Vf3KiE"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_ddCnb7": {
+      "type": "gallery",
+      "blocks": {
+        "image_qwEGwX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_matrix-static.jpg",
+            "caption": ""
+          }
+        },
+        "image_kNUe7T": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_b22-covert.jpg",
+            "caption": ""
+          }
+        },
+        "image_Pti6px": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection-moods_square_1200x1200_redeema-elbow.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_qwEGwX",
+        "image_kNUe7T",
+        "image_Pti6px"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_cTWdQL": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_3BBeYh": {
+          "type": "collection",
+          "settings": {
+            "collection": "collection_mtb_2025_sl1-slickrock",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_3BBeYh"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_P93kHz": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=fjP1qlQwiYg",
+        "image": "shopify://shop_images/oneal-2025-mtb-collection-key-visual.jpg",
+        "background_type": "full_width",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_3CDzhd",
+    "rich_text_RWHNYh",
+    "shop_the_look_AkjNLY",
+    "gallery_AcdTUf",
+    "featured_collections_YeyYRz",
+    "shop_the_look_XeUNjq",
+    "gallery_bMe99R",
+    "image_with_text_block_rYKqqy",
+    "featured_collections_3QGBPw",
+    "shop_the_look_hMRBap",
+    "shop_the_look_UPTcGq",
+    "gallery_nRp8r3",
+    "shop_the_look_X9yfjP",
+    "featured_collections_pVXAEG",
+    "shop_the_look_y6ECn8",
+    "gallery_9hbLXn",
+    "image_with_text_block_nQXyDt",
+    "featured_collections_DYYNGB",
+    "shop_the_look_MWBiMN",
+    "gallery_iqH4gd",
+    "featured_collections_gijF9e",
+    "shop_the_look_jrcDEx",
+    "gallery_PRVUMd",
+    "featured_collections_jLEtNb",
+    "shop_the_look_dehecE",
+    "gallery_4ct4x6",
+    "featured_collections_UmcaeJ",
+    "shop_the_look_KHN3Cz",
+    "gallery_LbRR6q",
+    "featured_collections_433VX6",
+    "shop_the_look_XJ9pi8",
+    "gallery_ddCnb7",
+    "featured_collections_cTWdQL",
+    "video_P93kHz"
+  ]
+}

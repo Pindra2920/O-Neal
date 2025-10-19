@@ -1,0 +1,12 @@
+section.mood-image-sec-pdp-mobile .parent-container-mobile, section.mood-image-sec-pdp-mobile .parent-container-mobile .col-3-4-flex .child-container-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+section.mood-image-sec-pdp-mobile .parent-container-mobile .col-3-4-flex {
+    display: flex;
+    gap: 10px;
+}
+section.mood-image-sec-pdp-mobile .parent-container-mobile .col-3-4-flex .child-container-mobile {
+    width: 100%;
+}

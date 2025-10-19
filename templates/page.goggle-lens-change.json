@@ -1,0 +1,154 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "rich_text_VNrrEC": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "Schritt-für-Schritt-Anleitung",
+        "title": "So wechselst du die Linse deiner O'NEAL-Brille",
+        "content": "<p>In diesen Videos zeigen wir dir, wie du die Linse deiner O'NEAL B-22-, B-33- und B-55-Brille austauschst! Egal, ob du besser sehen willst, deine Augen schützen möchtest oder einfach nur deinen Style updaten willst – mit diesem schnellen und einfachen Tutorial tauschst du die Linsen ohne Stress und ohne deine Brille zu beschädigen.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "video_g6nnPM": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=sSCQldNMg-8",
+        "image": "shopify://shop_images/oneal--b22-b33-goggle-lens-change-cover.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_73UzAC": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_iUdqaD": {
+          "type": "collection",
+          "settings": {
+            "collection": "b-22-b-33-goggles-and-spares",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_iUdqaD"
+      ],
+      "settings": {
+        "subheading": "B-22- und B-33-Brille",
+        "title": "Brillen, Zubehör und Ersatzteile",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_g8jMVb": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=olaa_c6dzyc",
+        "image": "shopify://shop_images/oneal-b55-goggle-lens-change-cover.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_eUM3hT": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_mdnTTG": {
+          "type": "collection",
+          "settings": {
+            "collection": "b-55-goggles-and-spares",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_mdnTTG"
+      ],
+      "settings": {
+        "subheading": "B-55 Brille",
+        "title": "Brillen, Zubehör und Ersatzteile",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "17177645491459ca95": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_8pJf7q": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "SRdpwy"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_8pJf7q"
+      ],
+      "settings": {
+        "include_horizontal_margins": true,
+        "include_vertical_margins": true
+      }
+    }
+  },
+  "order": [
+    "rich_text_VNrrEC",
+    "main",
+    "video_g6nnPM",
+    "featured_collections_73UzAC",
+    "video_g8jMVb",
+    "featured_collections_eUM3hT",
+    "17177645491459ca95"
+  ]
+}

@@ -1,0 +1,131 @@
+{% if localization.market.handle == 'asia' and settings.asia_shipping_thresold != blank and settings.asia_gift_thresold != blank %}
+
+      {% assign free_shipping_calculated_threshold = settings.asia_shipping_thresold %}
+      {%- assign threshold_in_cents = free_shipping_calculated_threshold -%}
+      {%- assign giftprice = settings.asia_gift_thresold -%}
+      {%- assign shipprice = free_shipping_calculated_threshold -%}    
+              
+      {%- if settings.freeproduct1 -%}
+        {% if giftprice > shipprice %}
+          {%- assign threshold_in_cents_outer = giftprice -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+        {% else %}
+          {%- assign threshold_in_cents_outer = free_shipping_calculated_threshold  -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+        {% endif %}
+      {%- else -%}
+          {%- assign threshold_in_cents_outer = free_shipping_calculated_threshold  -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+      {%- endif -%}
+      {%- if settings.freeproduct1 -%}
+          {%- assign threshold_in_cents_outer = giftprice  -%}
+          {%- assign threshold_in_cents1 = threshold_in_cents_outer  -%}
+      {% endif %}
+          {%- assign threshold_in_cents_outer =  shipprice -%}
+          {%- assign threshold_in_cents0 = threshold_in_cents_outer  -%}
+
+{% elsif localization.market.handle == 'europa' and settings.europa_shipping_thresold != blank and settings.europa_gift_thresold != blank %}
+
+      {% assign free_shipping_calculated_threshold = settings.europa_shipping_thresold %}
+      {%- assign threshold_in_cents = free_shipping_calculated_threshold -%}
+      {%- assign giftprice = settings.europa_gift_thresold -%}
+      {%- assign shipprice = free_shipping_calculated_threshold -%}    
+              
+      {%- if settings.freeproduct1 -%}
+        {% if giftprice > shipprice %}
+          {%- assign threshold_in_cents_outer = giftprice -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+        {% else %}
+          {%- assign threshold_in_cents_outer = free_shipping_calculated_threshold  -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+        {% endif %}
+      {%- else -%}
+          {%- assign threshold_in_cents_outer = free_shipping_calculated_threshold  -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+      {%- endif -%}
+      {%- if settings.freeproduct1 -%}
+          {%- assign threshold_in_cents_outer = giftprice  -%}
+          {%- assign threshold_in_cents1 = threshold_in_cents_outer  -%}
+      {% endif %}
+          {%- assign threshold_in_cents_outer =  shipprice -%}
+          {%- assign threshold_in_cents0 = threshold_in_cents_outer  -%}
+  
+{% elsif localization.market.handle == 'uk' and settings.uk_shipping_thresold != blank and settings.uk_gift_thresold != blank %}
+
+      {% assign free_shipping_calculated_threshold = settings.uk_shipping_thresold %}
+      {%- assign threshold_in_cents = free_shipping_calculated_threshold -%}
+      {%- assign giftprice = settings.uk_gift_thresold -%}
+      {%- assign shipprice = free_shipping_calculated_threshold -%}    
+              
+      {%- if settings.freeproduct1 -%}
+        {% if giftprice > shipprice %}
+          {%- assign threshold_in_cents_outer = giftprice -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+        {% else %}
+          {%- assign threshold_in_cents_outer = free_shipping_calculated_threshold  -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+        {% endif %}
+      {%- else -%}
+          {%- assign threshold_in_cents_outer = free_shipping_calculated_threshold  -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+      {%- endif -%}
+      {%- if settings.freeproduct1 -%}
+          {%- assign threshold_in_cents_outer = giftprice  -%}
+          {%- assign threshold_in_cents1 = threshold_in_cents_outer  -%}
+      {% endif %}
+          {%- assign threshold_in_cents_outer =  shipprice -%}
+          {%- assign threshold_in_cents0 = threshold_in_cents_outer  -%}
+  
+{% elsif localization.market.handle == 'schweiz' and settings.schweiz_shipping_thresold != blank and settings.schweiz_gift_thresold != blank %}
+
+      {% assign free_shipping_calculated_threshold = settings.schweiz_shipping_thresold %}
+      {%- assign threshold_in_cents = free_shipping_calculated_threshold -%}
+      {%- assign giftprice = settings.schweiz_gift_thresold -%}
+      {%- assign shipprice = free_shipping_calculated_threshold -%}    
+              
+      {%- if settings.freeproduct1 -%}
+        {% if giftprice > shipprice %}
+          {%- assign threshold_in_cents_outer = giftprice -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+        {% else %}
+          {%- assign threshold_in_cents_outer = free_shipping_calculated_threshold  -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+        {% endif %}
+      {%- else -%}
+          {%- assign threshold_in_cents_outer = free_shipping_calculated_threshold  -%}
+          {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+      {%- endif -%}
+      {%- if settings.freeproduct1 -%}
+          {%- assign threshold_in_cents_outer = giftprice  -%}
+          {%- assign threshold_in_cents1 = threshold_in_cents_outer  -%}
+      {% endif %}
+          {%- assign threshold_in_cents_outer =  shipprice -%}
+          {%- assign threshold_in_cents0 = threshold_in_cents_outer  -%}
+  
+{% else %}
+
+    {%- assign threshold_in_cents = free_shipping_calculated_threshold -%}
+    {%- assign giftprice = settings.tier_1.price -%}
+    {%- assign shipprice = settings.cart_free_shipping_threshold.price -%}
+                
+            
+    {%- if settings.freeproduct1 -%}
+      {% if giftprice > shipprice %}
+        {%- assign threshold_in_cents_outer = settings.tier_1.price -%}
+        {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+      {% else %}
+        {%- assign threshold_in_cents_outer = free_shipping_calculated_threshold  -%}
+        {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+      {% endif %}
+    {%- else -%}
+        {%- assign threshold_in_cents_outer = free_shipping_calculated_threshold  -%}
+        {%- assign threshold_in_cents = threshold_in_cents_outer | plus: settings.gift-margin-product.price -%}
+    {%- endif -%}
+    {%- if settings.freeproduct1 -%}
+        {%- assign threshold_in_cents_outer = settings.tier_1.price  -%}
+        {%- assign threshold_in_cents1 = threshold_in_cents_outer  -%}
+    {% endif %}
+        {%- assign threshold_in_cents_outer = settings.cart_free_shipping_threshold.price  -%}
+        {%- assign threshold_in_cents0 = threshold_in_cents_outer  -%}
+  
+{% endif %}

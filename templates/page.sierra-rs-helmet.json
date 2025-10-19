@@ -1,0 +1,631 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "slideshow_RiCA4C": {
+      "type": "slideshow",
+      "blocks": {
+        "image_Q9kMmQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_V3.jpg",
+            "mobile_image": "shopify://shop_images/Sierra_RS_Landingpage_Mobile.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_Q9kMmQ"
+      ],
+      "settings": {
+        "activate_search_bar": false,
+        "search_bar_background": "#000000",
+        "search_bar_border": "#000000",
+        "search_bar_style": "20px",
+        "section_height": "auto",
+        "transition_type": "sweep",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -30px; margin-bottom: -50px;}"
+      ],
+      "settings": {
+        "subheading": "High Performance ADVENTURE Helm",
+        "title": "SIERRA RS HELM",
+        "content": "<p>Maximale Aerodynamik trifft smarte Technik: Der SIERRA RS wurde für schnelle Kopfbewegungen bei hohen Geschwindigkeiten entwickelt. Großes Sichtfeld, starke Belüftung, Pinlock®, EQRS – und bereit für Bluetooth sowie den QUIN Smart Sensor. Dein smarter Begleiter – on- und offroad.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "boxed",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_product_ekRPbT": {
+      "type": "featured-product",
+      "blocks": {
+        "variant_picker_WdVU4K": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "enable_block_styling": false,
+            "block_background": "#ffffff",
+            "block_border": "#000000",
+            "block_font_color": "#000000",
+            "block_background_selected": "#000000",
+            "block_border_selected": "#000000",
+            "block_font_color_selected": "#ffffff",
+            "block_border_not_available": "#000000",
+            "block_font_color_not_available": "#000000",
+            "selector_mode": "block",
+            "color_mode": "variant_image",
+            "size_chart_page": "grossentabelle_full-face-helme_adult"
+          }
+        },
+        "buy_buttons_AMQmLh": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_payment_button": true,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "variant_picker_WdVU4K",
+        "buy_buttons_AMQmLh"
+      ],
+      "name": "Featured product",
+      "settings": {
+        "product": "oneal-sierra-rs-helm-echo",
+        "subheading": "",
+        "title": "",
+        "show_vendor": false,
+        "show_sku": false,
+        "show_taxes_included": true,
+        "show_product_rating": false,
+        "show_share_buttons": false,
+        "help_page": "",
+        "enable_video_autoplay": true,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "enable_image_zoom_icon": true,
+        "enable_image_zoom_click_mobile": false,
+        "enable_image_zoom_click_desktop": false,
+        "show_thumbnails_on_mobile": false,
+        "show_arrow_of_thumbnails_on_mobile": false,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "show_application_steps": false,
+        "application_steps_background": "#000000",
+        "application_steps_color": "#ffffff",
+        "font_size_application_steps": 10,
+        "application_steps_text_1": "",
+        "application_steps_text_2": "",
+        "application_steps_text_3": "",
+        "application_steps_text_4": ""
+      }
+    },
+    "rich_text_3FXXCV": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -50px; margin-bottom: -50px;}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "WARUM DER SIERRA RS HELM?",
+        "content": "<p>Die wichtigsten Features – für dich kompakt im Video zusammengefasst:</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_hywLKm": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=H4YjHArFIz0",
+        "image": "shopify://shop_images/oneal-sierra-rs-helmet-3d-yt-cover.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_qjamym": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "MAXIMALES SICHTFELD",
+        "content": "<p>Beim SIERRA RS haben wir bewusst auf ein besonders weites Sichtfeld geachtet – für eine bessere Wahrnehmung der Umgebung und mehr Sicherheit im Straßenverkehr:</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_mDEAzx": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal_sierra-rs_Wide-field-of-vision_6390bfea-fd92-4d95-bea9-c8df32bb90a6.gif",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_QRXJdB": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "SAFETY FIRST",
+        "content": "<p>Der SIERRA RS ist mit dem EQRS-Notfallsystem ausgestattet, Bluetooth-ready  und vorbereitet für den QUIN Smart Sensor.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_qPVqNK": {
+      "type": "image-with-text-block",
+      "name": "Image with text block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/oneal-quin-banner-link-teaser_v2.jpg",
+        "mobile_image": "shopify://shop_images/oneal-quin-banner-link-teaser_1800x1800_v2.jpg",
+        "image-size": true,
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Du bist allein, verletzt oder bewusstlos  nach einem Crash.</strong><br/>Das QUIN-System sorgt dafür, dass im Notfall automatisch Hilfe gerufen wird, wenn du selbst dazu nicht mehr in der Lage bist.</p>",
+        "button_text": "Informiere dich jetzt!",
+        "button_link": "shopify://pages/quin-system",
+        "background_type": "boxed",
+        "text_position": "right",
+        "text_alignment": "left",
+        "text_background": "#ffffff",
+        "text_color": "#0d0d0d",
+        "button_background": "#0ecfdb",
+        "button_text_color": "#ffffff",
+        "button_background-mobile": "#2fb1d6",
+        "button_text_color_mobile": "#ffffff"
+      }
+    },
+    "gallery_wAepQJ": {
+      "type": "gallery",
+      "blocks": {
+        "image_BFEcWj": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_Quin_05.jpg",
+            "caption": ""
+          }
+        },
+        "image_baUpiC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_YS_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_hbyjmn": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_Quin_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_hAhYV7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_05.jpg",
+            "caption": ""
+          }
+        },
+        "image_NWPpEB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_Quin_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_VrkYDE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_YS_03.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_BFEcWj",
+        "image_baUpiC",
+        "image_hbyjmn",
+        "image_hAhYV7",
+        "image_NWPpEB",
+        "image_VrkYDE"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_V8h6AY": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_CdwX4G": {
+          "type": "collection",
+          "settings": {
+            "collection": "sierra-rs-helme",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_CdwX4G"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 2,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_i9BpLD": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "SICHT NEU DEFINIERT",
+        "content": "<p>Mit integriertem Sonnenvisier und Pinlock® Max Vision gegen Beschlagen, setzt der SIERRA RS neue Standards in Komfort, Sicherheit und Technik:</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_ymArkL": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal_sierra-rs_pinlock.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_VEakkC": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -50px; margin-bottom: -30px;}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Der SIERRA RS ist die Antwort auf die Anforderungen moderner Adventure-Rider. Entwickelt für schnelle Kopfbewegungen bei hohen Geschwindigkeiten, sorgt sein aerodynamisches Design für Stabilität und Performance, während verstellbare Belüftungszonen für optimalen Luftstrom sorgen – on- und offroad. </p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_MrxLp8": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/Sierra_RS_Landing_page_key-shots_01.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "gallery_zrY7G9": {
+      "type": "gallery",
+      "blocks": {
+        "image_LUVgdw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_YS_04.jpg",
+            "caption": ""
+          }
+        },
+        "image_4gCPWt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_YS_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_C9aC9p": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_YS_05.jpg",
+            "caption": ""
+          }
+        },
+        "image_43rKQN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_R84dXe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_04.jpg",
+            "caption": ""
+          }
+        },
+        "image_FH9Wxg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Sierra_RS_Landing_page_mood-shots_03.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_LUVgdw",
+        "image_4gCPWt",
+        "image_C9aC9p",
+        "image_43rKQN",
+        "image_R84dXe",
+        "image_FH9Wxg"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_JhrDzG": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "Was unterscheidet den SIERRA vom SIERRA RS?",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_AFkweD": {
+      "type": "video",
+      "name": "Video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=p9PnxzDsfpE",
+        "image": "shopify://shop_images/oneal-vergleich-sierra-vs-sierra-rs.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_nWpXXw": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal-sierra-sierra-rs_side-by-side_de_d61e4372-43ec-48fb-88ab-f9cf2d3adac9.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "video_C9wj6g": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=6PmSvu0yxDU",
+        "image": "shopify://shop_images/Sierra_RS_YT_Thumbnail_V3.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_4nc3gr": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_cx4Mmj": {
+          "type": "collection",
+          "settings": {
+            "collection": "sierra-rs-featured-products",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_cx4Mmj"
+      ],
+      "settings": {
+        "subheading": "VERVOLLSTÄNDIGE DEINEN LOOK:",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_RiCA4C",
+    "rich_text_jMPQrF",
+    "featured_product_ekRPbT",
+    "rich_text_3FXXCV",
+    "video_hywLKm",
+    "rich_text_qjamym",
+    "image_with_text_overlay_mDEAzx",
+    "rich_text_QRXJdB",
+    "image_with_text_block_qPVqNK",
+    "gallery_wAepQJ",
+    "featured_collections_V8h6AY",
+    "rich_text_i9BpLD",
+    "image_with_text_overlay_ymArkL",
+    "rich_text_VEakkC",
+    "image_with_text_overlay_MrxLp8",
+    "gallery_zrY7G9",
+    "rich_text_JhrDzG",
+    "video_AFkweD",
+    "image_with_text_overlay_nWpXXw",
+    "video_C9wj6g",
+    "featured_collections_4nc3gr"
+  ]
+}

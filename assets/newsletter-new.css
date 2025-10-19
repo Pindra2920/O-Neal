@@ -1,0 +1,95 @@
+.custom-newsletter-new .right-side-newsletter-new h2.heading {
+    text-align: left;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 40px;
+    text-transform: capitalize;
+}
+
+.custom-newsletter-new .right-side-newsletter-new p {
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 23px;
+}
+
+.custom-newsletter-new form.form.newsletter__form .input-row .input input {
+    border-radius: 3px;
+    border: 1px solid #D0D0CE;
+}
+
+.custom-newsletter-new .newsletter__form .input-row {
+    grid-template-columns: 334px 152px;
+    gap: 28px;
+}
+
+.custom-newsletter-new form.form.newsletter__form .input-row .input button {
+    border-radius: 3px;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    width: 100%;
+    height: 50px;
+}
+
+.custom-newsletter-new .right-side-newsletter-new .content-box--right {
+    margin-inline: auto;
+    padding: 0;
+}
+
+.custom-newsletter-new .right-side-newsletter-new {
+    align-items: center;
+    display: flex;
+}
+
+@media (max-width:1366px) {
+    .custom-newsletter-new .newsletter__form .input-row {
+        grid-template-columns: 1fr 152px;
+        gap: 20px;
+    }
+}
+
+@media (max-width:999px) {
+    .custom-newsletter-new .newsletter__form .input-row {
+        grid-template-columns: 1fr 152px;
+        gap: 20px;
+    }
+    .custom-newsletter-new .right-side-newsletter-new {
+        padding: 45px;
+    }
+}
+
+@media (max-width:767px) {
+    .custom-newsletter-new {
+        grid-template-columns: 1fr;
+        position: relative;
+    }
+    .custom-newsletter-new .image-with-text-block--cover .image-with-text-block__image-wrapper {
+        position: unset
+    }
+    .custom-newsletter-new .image-with-text-block--cover .image-with-text-block__image {
+        aspect-ratio: 1 / 1.5;
+    }
+    .custom-newsletter-new .right-side-newsletter-new {
+        padding: 19px;
+        position: absolute;
+        margin: 85px 15px 85px;
+        width: calc(100% - 30px);
+    }
+    .custom-newsletter-new .right-side-newsletter-new h2.heading {
+        font-size: 40px;
+    }
+    .custom-newsletter-new .right-side-newsletter-new p {
+        font-size: 13px;
+    }
+    .custom-newsletter-new .newsletter__form .input-row {
+        grid-template-columns: 1fr 132px;
+        gap: 7px;
+        display: grid;
+    }
+    .custom-newsletter-new .newsletter__form .input-row .input {
+        margin: 0px !important;
+    }
+}

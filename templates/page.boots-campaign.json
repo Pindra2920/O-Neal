@@ -1,0 +1,257 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "slideshow_99WGMD": {
+      "type": "slideshow",
+      "blocks": {
+        "image_kDFJiq": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-boot-campaign-landingpage-desktop.jpg",
+            "mobile_image": "shopify://shop_images/oneal-boots-campaign-landingpage-mobile_e884616f-0cde-4951-8d7b-50bed0fd5a6c.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "https://www.youtube.com/watch?v=borzyePiArM&t=3s",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_kDFJiq"
+      ],
+      "settings": {
+        "activate_search_bar": false,
+        "search_bar_background": "#000000",
+        "search_bar_border": "#000000",
+        "search_bar_style": "20px",
+        "section_height": "auto",
+        "transition_type": "sweep",
+        "autoplay": false,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -30px; margin-bottom: -60px;}"
+      ],
+      "settings": {
+        "subheading": "ENJOY THE RIDE",
+        "title": "25% Rabatt auf MX, Enduro & Adventure Boots",
+        "content": "<p>Adventure, MX oder Enduro – unsere Stiefel liefern dir maximale Performance, Schutz und Komfort auf jedem Terrain. <strong>Nur für kurze Zeit erhältst du 25 % Rabatt auf alle O'NEAL Boots mit dem Code BOOTS25.</strong></p><p>Mach dich bereit für den Sommer – mit dem perfekten Mix aus Funktion, Style und sattem Preisvorteil.</p><p><br/></p>",
+        "button_text": "25% RABATT MIT DEM CODE: BOOTS25",
+        "button_link": "",
+        "background_type": "boxed",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_V8h6AY": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_CdwX4G": {
+          "type": "collection",
+          "settings": {
+            "collection": "boots",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_CdwX4G"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 20,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_3FXXCV": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -60px; margin-bottom: -120px;}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "Mehr als nur Schutz – das steckt in unseren Boots",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_GDwQ8Q": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -50px; margin-bottom: -50px;}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<ul><li><strong>Robuste Außensohle mit Metallverstärkung:<br/></strong>Alle Modelle verfügen über eine strapazierfähige Sohle mit integriertem Metall- oder Nylonverstärkung, die für Stabilität und Schutz sorgt.</li><li><strong>Verstärkter Knöchel-, Fuß- und Schaltzonenbereich:<br/></strong>Die Stiefel bieten Schutz in kritischen Bereichen wie Knöchel, Fuß und Schaltzone, um Verletzungen zu minimieren. </li><li><strong>Austauschbare Schnallenverschlüsse:<br/></strong>Alle Modelle sind mit robusten, leicht zu bedienenden und austauschbaren Schnallen ausgestattet, die einen sicheren Sitz gewährleisten.</li><li><strong>Atmungsaktives Innenfutter:<br/></strong>Ein perforiertes Innenfutter sorgt bei allen Modellen für eine gute Belüftung und erhöht den Tragekomfort. </li><li><strong>CE-Zertifizierung nach EN 13634:2017:</strong><br/>Die Stiefel erfüllen die europäische Norm für Motorradstiefel, was ihre Schutzfunktionen bestätigt.</li></ul>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_zrY7G9": {
+      "type": "gallery",
+      "blocks": {
+        "image_LUVgdw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/RMX-Adventure-Boot.jpg",
+            "caption": ""
+          }
+        },
+        "image_4gCPWt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Rider-PRO-Boot-Youth.jpg",
+            "caption": ""
+          }
+        },
+        "image_C9aC9p": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/RMX-PRO-Boot.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_LUVgdw",
+        "image_4gCPWt",
+        "image_C9aC9p"
+      ],
+      "custom_css": [
+        ".custom-gallery {display: flex; justify-content: center; gap: 20px; flex-wrap: nowrap; margin: 0 auto; /* falls container schmaler wird */}",
+        ".custom-gallery img {max-width: 30%; height: auto; object-fit: contain; display: block;}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_LNYzw4": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/999lazer-tested-and-approved.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "https://www.youtube.com/watch?v=borzyePiArM&t=3s",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_right",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 20
+      }
+    },
+    "featured_collections_4nc3gr": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_cx4Mmj": {
+          "type": "collection",
+          "settings": {
+            "collection": "boot-campaign-featured-products",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_cx4Mmj"
+      ],
+      "settings": {
+        "subheading": "VERVOLLSTÄNDIGE DEINEN LOOK:",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_99WGMD",
+    "rich_text_jMPQrF",
+    "featured_collections_V8h6AY",
+    "rich_text_3FXXCV",
+    "rich_text_GDwQ8Q",
+    "gallery_zrY7G9",
+    "image_with_text_overlay_LNYzw4",
+    "featured_collections_4nc3gr"
+  ]
+}

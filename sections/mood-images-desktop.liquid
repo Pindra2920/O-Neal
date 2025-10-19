@@ -1,0 +1,107 @@
+<link rel="stylesheet" href="{{ 'mood-images-desktop.css' | asset_url }}">
+
+
+<section class="mood-image-sec-pdp hidden-phone">
+  <div class="container">
+
+   
+
+
+<div class="parent-container">
+
+  
+  <div class="child-container" id="one">
+    <img loading="lazy" src="{{ section.settings.cl1_img_1 | img_url:"master" }}" width="100%" height="auto">
+    <img loading="lazy" src="{{ section.settings.cl1_img_2 | img_url:"master" }}" width="100%" height="auto">
+   
+  </div>
+    <div class="child-container" id="two">
+       <img loading="lazy" src="{{ section.settings.cl2_img_1 | img_url:"master" }}" width="100%" height="auto">
+      <img loading="lazy" src="{{ section.settings.cl2_img_2 | img_url:"master" }}" width="100%" height="auto">
+      
+      
+                                            
+  </div>
+      <div class="child-container" id="three">
+    <img loading="lazy" src="{{ section.settings.cl3_img_1 | img_url:"master" }}" width="100%" height="auto">
+        <img loading="lazy" src="{{ section.settings.cl3_img_2 | img_url:"master" }}" width="100%"  height="auto">
+      
+        
+        
+        
+  </div>
+  </div>
+
+
+  </div>
+</section>
+
+
+
+
+
+
+{% schema %}
+{
+"name": "mood images desktop",
+  "class": "shopify-section--mood-desk-section-pdp",
+"tag": "section",
+ 
+"settings": [
+
+  {
+    "type": "header",
+    "content": "Column 1 images"
+},
+{
+    "type": "image_picker",
+    "id": "cl1_img_1",
+    "label": "column 1 image 1"
+},
+{
+    "type": "image_picker",
+    "id": "cl1_img_2",
+    "label": "column 1 image 2"
+},
+
+{
+    "type": "header",
+    "content": "Column 2 images"
+},
+{
+    "type": "image_picker",
+    "id": "cl2_img_1",
+    "label": "column 2 image 1"
+},
+{
+    "type": "image_picker",
+    "id": "cl2_img_2",
+    "label": "column 2 image 2"
+},
+
+{
+    "type": "header",
+    "content": "Column 3 images"
+},
+{
+    "type": "image_picker",
+    "id": "cl3_img_1",
+    "label": "column 3 image 1"
+},
+{
+    "type": "image_picker",
+    "id": "cl3_img_2",
+    "label": "column 3 image 2"
+}
+
+
+
+],
+
+"presets": [
+{
+"name": "mood images desktop"
+}
+]
+}
+{% endschema %}

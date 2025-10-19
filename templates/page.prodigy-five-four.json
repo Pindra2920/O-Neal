@@ -1,0 +1,382 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_iFV9KA": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal-prodigy-five-four-LP-teaser.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -30px; margin-bottom: -50px;}"
+      ],
+      "settings": {
+        "subheading": "KEINE KOMPROMISSE:",
+        "title": "PRODIGY FIVE FOUR",
+        "content": "<p>Mit über 50 Jahren Renntechnologie und Entwicklung ist die PRODIGY-Linie die technisch fortschrittlichste Ausrüstung mit renninspirierten Grafiken und Funktionen, die auf die Bedürfnisse unserer Teamfahrer abgestimmt sind. Die PRODIGY-Linie ist die Krönung von 50 Jahren harter Arbeit und Hingabe, um den O'NEAL-Fahrern das Beste zu bieten, was es gibt.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "boxed",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_V8h6AY": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_CdwX4G": {
+          "type": "collection",
+          "settings": {
+            "collection": "prodigy-five-four-black-gray",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_CdwX4G"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 2,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_3FXXCV": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -50px; margin-bottom: -50px;}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "WARUM PRODIGY FIVE FOUR GEAR:",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_hywLKm": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=TWCavI8Z1p8",
+        "image": "shopify://shop_images/oneal-prodigy-five-four-video-teaser_final.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_mDEAzx": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal-prodigy-five-four-details_action.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "gallery_wAepQJ": {
+      "type": "gallery",
+      "blocks": {
+        "image_baUpiC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-prodigy-five-four-details_moods_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_hAhYV7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-prodigy-five-four-details_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_NWPpEB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-prodigy-five-four-details_03.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_baUpiC",
+        "image_hAhYV7",
+        "image_NWPpEB"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_ECPKtG": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal_prodigy_jersey_features-icon.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_GDwQ8Q": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -50px; margin-bottom: -50px;}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Hochwertige Materialien sorgen für unübertroffene Bewegungsfreiheit, während 4-Cell und Belüftungsöffnungen<br/> dafür sorgen, dass du auch unter den härtesten Bedingungen ein angenehmes Gefühl hast. Ob auf der Rennstrecke oder im Gelände, ein Set von PRODIGY FIVE FOUR ist eine komfortable und langlebige Ergänzung deines Arsenals.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_zrY7G9": {
+      "type": "gallery",
+      "blocks": {
+        "image_LUVgdw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-prodigy-five-four-details_moods_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_4gCPWt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-prodigy-five-four-details_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_C9aC9p": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-prodigy-five-four-details_moods_03.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_LUVgdw",
+        "image_4gCPWt",
+        "image_C9aC9p"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_E3rAjw": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal_prodigy_pants_features-icon.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_VEakkC": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -50px; margin-bottom: -30px;}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Die PRODIGY FIVE FOUR Kollektion wurde mit viel Liebe zum Detail entworfen, entwickelt und produziert und ist nur in sehr begrenzter Stückzahl erhältlich. Wenn du Teil dieses exklusiven Clubs sein willst, musst du schnell sein. Und wenn es gut genug für Julien Beaumer, Dylan Ferrandis, Marvin Musquin und Colt Nichols ist, dann ist es auch gut genug für uns... und alle anderen O'NEAL-Fahrer da draußen.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_LNYzw4": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal-prodigy-five-four-details_moods.jpg",
+        "subheading": "O'NEAL PRODIGY FIVE FOUR",
+        "title": "ENJOY THE RIDE.",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 20
+      }
+    },
+    "featured_collections_4nc3gr": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_cx4Mmj": {
+          "type": "collection",
+          "settings": {
+            "collection": "prodigy-five-four-featured",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_cx4Mmj"
+      ],
+      "settings": {
+        "subheading": "VERVOLLSTÄNDIGE DEINEN LOOK:",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_iFV9KA",
+    "rich_text_jMPQrF",
+    "featured_collections_V8h6AY",
+    "rich_text_3FXXCV",
+    "video_hywLKm",
+    "image_with_text_overlay_mDEAzx",
+    "gallery_wAepQJ",
+    "image_with_text_overlay_ECPKtG",
+    "rich_text_GDwQ8Q",
+    "gallery_zrY7G9",
+    "image_with_text_overlay_E3rAjw",
+    "rich_text_VEakkC",
+    "image_with_text_overlay_LNYzw4",
+    "featured_collections_4nc3gr"
+  ]
+}

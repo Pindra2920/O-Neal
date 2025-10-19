@@ -1,0 +1,337 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-banner": {
+      "type": "collection-banner",
+      "settings": {
+        "show_collection_image": true,
+        "show_breadcrumb": false,
+        "activate_search_bar": true,
+        "show_collection_title": true,
+        "show_collection_description": false,
+        "section_height": "small",
+        "text_width": "medium",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 0,
+        "quick_links": ""
+      }
+    },
+    "promotion_blocks_Lwbxqd": {
+      "type": "promotion-blocks",
+      "blocks": {
+        "image_f6n9eK": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/media-center23.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "Motocross",
+            "link_url": "shopify://collections/frauen-motocross",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_e9d9NP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mtbfrauen_0eeecfa3-68a7-4253-b13b-e333ff11b520.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "Mountainbike",
+            "link_url": "shopify://collections/frauen-mountainbike",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "image_f6n9eK",
+        "image_e9d9NP"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "section_size": "small",
+        "stack_on_mobile": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "cp_story_icon_slider_Qw8bEQ": {
+      "type": "CP-Story-icon-slider",
+      "blocks": {
+        "story_item_p7t93m": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motocross-testing",
+            "title": "Jerseys",
+            "icon": "shopify://shop_images/image_58.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_47yXee": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections",
+            "title": "Hosen",
+            "icon": "shopify://shop_images/image_57.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_4hP77Y": {
+          "type": "story-item",
+          "settings": {
+            "link": "",
+            "title": "",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_p6AxCc": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections",
+            "title": "Handschuhe",
+            "icon": "shopify://shop_images/image_55.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_MigyUJ": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections",
+            "title": "Jacken",
+            "icon": "shopify://shop_images/image_59_cf367e6b-ce28-437b-af0a-458fb61efafc.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_AGC4cN": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections",
+            "title": "Regen-bekleidung",
+            "icon": "shopify://shop_images/image_58_9546e060-7ad1-4d63-8ca4-560c97d1acbf.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_dKXgRz": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections",
+            "title": "Halswärmer",
+            "icon": "shopify://shop_images/image_57_debd3f50-842f-4767-b749-9dda2ea444cf.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_aBcD4V": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections",
+            "title": "Socken",
+            "icon": "shopify://shop_images/image_55_ddce830d-d236-42b7-95a4-2adcfee894ad.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_9H7QV6": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://products/oneal-promo-shirt-basic",
+            "title": "Casual",
+            "icon": "shopify://shop_images/image_59_3b44cae2-7cf1-4573-ac01-8e7715b9b20c.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_KR8xW6": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections",
+            "title": "Personalisierte Jerseys",
+            "icon": "shopify://shop_images/image_58_ba20e02d-0a2f-4abd-98ea-de1b0807add2.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "story_item_p7t93m",
+        "story_item_47yXee",
+        "story_item_4hP77Y",
+        "story_item_p6AxCc",
+        "story_item_MigyUJ",
+        "story_item_AGC4cN",
+        "story_item_dKXgRz",
+        "story_item_aBcD4V",
+        "story_item_9H7QV6",
+        "story_item_KR8xW6"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": ""
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "show_sort_by": true,
+        "products_per_page": 12,
+        "mobile_products_per_row": "2",
+        "desktop_products_per_row": 4,
+        "show_filters": true,
+        "show_filter_group_name": false,
+        "show_color_swatch": true,
+        "open_first_filter_group": true,
+        "filter_position": "drawer",
+        "show_model_view": false,
+        "checkfield_color": "#d3cec9",
+        "text_model_view": "Model View",
+        "model_view_image_order": 1,
+        "promotion_position": "top",
+        "promotion_height": "small"
+      }
+    },
+    "faq_NBnYxa": {
+      "type": "faq",
+      "blocks": {
+        "question_pRQdhU": {
+          "type": "question",
+          "settings": {
+            "title": "Wie und wie lange kann ich meine Ware zurücksenden?",
+            "answer": "<p>Natürlich kann es vorkommen, dass ein Produkt nicht so passt wie gewünscht. Deshalb hast du bei uns die Möglichkeit deine Bestellung nach Erhalt innerhalb von 30Tagen zurückzugeben. </p><p>Du kannst in den Bestellungen in deinem Kundenkonto den Artikel den du an uns zurücksenden möchtest auswählen und eine Rücksendung beantragen.</p><p>Die Kosten der Retoure belaufen sich auf 6,99€ und werden von der Rückerstattung abgezogen.</p><p>Diese Kosten beinhalten die Gebühren für den Rückversand und die Verwaltungskosten der Rücksendung.</p>"
+          }
+        },
+        "question_kaKfUq": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe Fragen zu einem Produkt oder meiner Bestellung. An wen kann ich mich wenden?",
+            "answer": "<p>Wir sind Mo - Fr von 09:00 Uhr - 18:00 Uhr für dich unter <a href=\"mailto:info@oneal-europe.com\" target=\"_blank\" title=\"mailto:info@oneal-europe.com\"><span style=\"text-decoration:underline\">info@oneal-europe.com</span></a>, per Chat oder per Telefon unter +49 7042-28900-0 erreichbar </p>"
+          }
+        },
+        "question_D9i8aF": {
+          "type": "question",
+          "settings": {
+            "title": "Welche Vorteile habe ich, wenn ich mich registriere oder zum Newsletter anmelde?",
+            "answer": "<p>Abonniere unseren Newsletter und erhalte 10% bei deinem nächsten Einkauf. Du bist immer Up to Date was unsere Produkte, Teamfahrer, Sonderangebote und exklusiven Giveaways angeht und kannst somit schneller davon profitieren</p>"
+          }
+        },
+        "question_4GMTxd": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich einen Artikel personalisieren lassen?",
+            "answer": "<p>Unserer beliebtesten Jerseys, kannst Du Dir mit Namen und Nummer personalisieren. Die Jerseys werden hier in Deutschland speziell für Dich produziert und kommen nach 2 Wochen bei Dir an.</p>"
+          }
+        },
+        "question_EQD3rB": {
+          "type": "question",
+          "settings": {
+            "title": "Wie werde ich gesponsert?",
+            "answer": "<p>Bewerbe Dich gerne für unser Sponsorship Programm. Wir freuen uns immer über talentierte und engagierte Athleten im Bereich Motocross und Mountainbike</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_pRQdhU",
+        "question_kaKfUq",
+        "question_D9i8aF",
+        "question_4GMTxd",
+        "question_EQD3rB"
+      ],
+      "settings": {
+        "show_navigation": false,
+        "image": "shopify://shop_images/b-zeromtb.jpg",
+        "title": "FAQ",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "newsletter_new_ThN9hA": {
+      "type": "newsletter-new",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/image_60_2.png",
+        "subheading": "Subscribe to our newsletter",
+        "content": "<p>Promotions, new products and sales. Directly to your inbox.</p>",
+        "text_position": "right",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_wBFU9h": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>O’NEAL bietet eine große Auswahl an Motocross- und Mountainbike-Bekleidung speziell für Frauen.</strong> Diese Produkte umfassen Jerseys, Hosen und Handschuhe, die alle auf die besonderen Bedürfnisse von Fahrerinnen zugeschnitten sind. Mit einer Reihe von Styles, Farben und Designs, die den Geschmack von Frauen treffen, bietet O’NEAL eine Ausrüstung, die nicht nur den nötigen Schutz und die nötige Leistung bietet, sondern dabei auch noch gut aussieht.</p><p></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "17192422143bc0b5ac": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_qfCWPG": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "TxayUQ"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_qfCWPG"
+      ],
+      "settings": {
+        "include_horizontal_margins": true,
+        "include_vertical_margins": true
+      }
+    }
+  },
+  "order": [
+    "collection-banner",
+    "promotion_blocks_Lwbxqd",
+    "cp_story_icon_slider_Qw8bEQ",
+    "main",
+    "faq_NBnYxa",
+    "newsletter_new_ThN9hA",
+    "rich_text_wBFU9h",
+    "17192422143bc0b5ac"
+  ]
+}

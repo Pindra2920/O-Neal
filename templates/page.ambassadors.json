@@ -1,0 +1,166 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "slideshow_kyAHGF": {
+      "type": "slideshow",
+      "blocks": {
+        "image_Pe43mT": {
+          "type": "image",
+          "settings": {
+            "text_position": "middle_center",
+            "subheading": "Tell your story",
+            "title": "Slide 1",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 30
+          }
+        }
+      },
+      "block_order": [
+        "image_Pe43mT"
+      ],
+      "settings": {
+        "activate_search_bar": false,
+        "search_bar_background": "#000000",
+        "search_bar_border": "#000000",
+        "search_bar_style": "20px",
+        "section_height": "auto",
+        "transition_type": "sweep",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_7Etgkw": {
+      "type": "multi-column",
+      "blocks": {
+        "item_iaLcpX": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/dylan-ferrandis.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "DYLAN FERRANDIS",
+            "content": "<p>Supercross / Motocross<br/>Birth Date: 5/31/1994 <br/>Residence: Clermont, FL </p>",
+            "link_text": "INSTAGRAM",
+            "link_url": "https://www.instagram.com/dylanferrandis/",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_9cm47J": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/marvin-musquin.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "MARVIN MUSQUIN",
+            "content": "<p>Supercross / Motocross<br/>Birth Date: 12/30/1989 <br/>Residence: Clermont, FL </p>",
+            "link_text": "INSTAGRAM",
+            "link_url": "https://www.instagram.com/marvinmusquin25/",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_x67BcH": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/julien-beaumer.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "JULIEN BEAUMER",
+            "content": "<p>Supercross / Motocross<br/>Birth Date: 05/12/2006<br/>Residence: Lake Havasu City</p>",
+            "link_text": "INSTAGRAM",
+            "link_url": "https://www.instagram.com/julienbeaumer29/",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_iMHAjE": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/colby-raha.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "COLBY RAHA",
+            "content": "<p>FREERIDE<br/>Birth Date: 08/30/1994<br/>Residence: Colton, CA</p>",
+            "link_text": "INSTAGRAM",
+            "link_url": "https://www.instagram.com/colbyraha/",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_iaLcpX",
+        "item_9cm47J",
+        "item_x67BcH",
+        "item_iMHAjE"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": false,
+        "subheading": "MEET THE TEAM",
+        "title": "O'NEAL AMBASSADORS",
+        "content": "",
+        "column_alignment": "center",
+        "mobile_item_size": "medium",
+        "desktop_item_size": "medium",
+        "spacing": "normal",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "slideshow_kyAHGF",
+    "multi_column_7Etgkw"
+  ]
+}

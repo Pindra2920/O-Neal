@@ -1,0 +1,39 @@
+{%- if product.metafields.custom.similar_products.value != blank and block.settings.redirect_variant_name != blank -%}
+  <div class="product-form__option-selector product-form__option-selector-custom-redirect">
+    <div class="product-form__option-info">
+      <span class="product-form__option-name">{{ block.settings.redirect_variant_name }}</span>
+    </div>
+    <div class="variant-swatch-list">
+          <div class="variant-swatch">
+              <label class="variant-swatch__item active">
+                <img
+                  class="variant-swatch__image"
+                  loading="lazy"
+                  sizes="(max-width: 740px) 64px, 72px"
+                  {%- render 'image-attributes',
+                    image: product.featured_media,
+                    sizes: '64,72,128,144,192,216'
+                  -%}
+                >
+              </label>
+           </div>
+        {%- for product_ in product.metafields.custom.similar_products.value -%}
+          {%- if product_.id != product.id -%}
+            <a href="{{ product_.url }}" class="variant-swatch">
+                <label class="variant-swatch__item">
+                  <img
+                    class="variant-swatch__image"
+                    loading="lazy"
+                    sizes="(max-width: 740px) 64px, 72px"
+                    {%- render 'image-attributes',
+                      image: product_.featured_media,
+                      sizes: '64,72,128,144,192,216'
+                    -%}
+                  >
+                </label>
+             </a>
+          {%- endif -%}
+        {%- endfor -%}
+    </div>
+  </div>
+{%- endif -%}

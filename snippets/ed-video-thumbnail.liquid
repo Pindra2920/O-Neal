@@ -1,0 +1,32 @@
+{% for video in product.metafields.standard.featured_video.value.sources %}
+    {% assign video_url = video.url %}
+{% endfor %}
+
+<ed-video-thumbnail class="ed-video-thumbnail"
+                    video-src="{{ video_url }}"
+                    autoplay="true"
+                    controls="true">
+    <div class="thumbnail-container btn-open">
+        {% if product.metafields.standard.featured_video_thumbnail != blank %}
+            <img src="{{ product.metafields.standard.featured_video_thumbnail.value | img_url: '100x' }}" alt=""/>
+            <div class="overlay" style="border-color:{{ color_video_story }};"></div>
+            <div class="play-btn">
+             
+<svg width="24" height="27" viewBox="0 0 24 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 13.5L0.749999 26.9234L0.75 0.0766048L24 13.5Z" fill="white"/>
+</svg>
+
+            </div>
+        {% else %}
+            <img class="test" src="{{ product.metafields.standard.featured_video.value.preview_image | img_url }}" alt=""/>
+            <div class="play-btn">
+             
+<svg width="24" height="27" viewBox="0 0 24 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 13.5L0.749999 26.9234L0.75 0.0766048L24 13.5Z" fill="white"/>
+</svg>
+
+            </div>
+        {% endif %}
+    </div>
+</ed-video-thumbnail>
+

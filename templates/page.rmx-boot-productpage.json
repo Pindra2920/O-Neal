@@ -1,0 +1,306 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_cKqBUB": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal-rmx-pro-teaser-lp_2024-04-12.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "fill",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_EbRiDp": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Der bewährte O'NEAL RMX PRO BOOT ist der perfekte MX-Stiefel für den universellen Offroad-Einsatz und bietet optimalen Schutz, Flexibilität und Stabilität. Entwickelt nach dem EN 13634:2017 Standard, setzt der O'NEAL RMX PRO Boot Maßstäbe in Sachen Leistung und Schutz bei Motocross-Stiefeln. Mach dich bereit für den ultimativen Ride!</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_product_C4KYBK": {
+      "type": "featured-product",
+      "blocks": {
+        "variant_picker_GJQL3w": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "enable_block_styling": false,
+            "block_background": "#ffffff",
+            "block_border": "#000000",
+            "block_font_color": "#000000",
+            "block_background_selected": "#000000",
+            "block_border_selected": "#000000",
+            "block_font_color_selected": "#ffffff",
+            "block_border_not_available": "#000000",
+            "block_font_color_not_available": "#000000",
+            "selector_mode": "dropdown",
+            "color_mode": "variant_image",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons_Kra4PX": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_payment_button": false,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "variant_picker_GJQL3w",
+        "buy_buttons_Kra4PX"
+      ],
+      "settings": {
+        "product": "oneal-rmx-pro-stiefel",
+        "subheading": "",
+        "title": "",
+        "show_vendor": false,
+        "show_sku": false,
+        "show_taxes_included": false,
+        "show_product_rating": false,
+        "show_share_buttons": false,
+        "help_page": "",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "enable_image_zoom": false,
+        "enable_image_zoom_icon": false,
+        "enable_image_zoom_click_mobile": false,
+        "enable_image_zoom_click_desktop": false,
+        "show_thumbnails_on_mobile": false,
+        "show_arrow_of_thumbnails_on_mobile": false,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "show_application_steps": false,
+        "application_steps_background": "#000000",
+        "application_steps_color": "#ffffff",
+        "font_size_application_steps": 10,
+        "application_steps_text_1": "",
+        "application_steps_text_2": "",
+        "application_steps_text_3": "",
+        "application_steps_text_4": ""
+      }
+    },
+    "video_cLKrg6": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=ZlIwgA7qFZw",
+        "image": "shopify://shop_images/oneal-rmx-pro-video-features_2024-04-15.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_YKVGPD": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal-rmx-pro-boot-features.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_F4bnxB": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>1. Zweikomponenten-Gummisohle für perfekten Halt, Langlebigkeit und Komfort<br/>2. Perfekt ausbalancierte Steifigkeit, die durch eine leichte MX-Außensohle mit eingearbeiteter Metall-, Nylon- und Fiberglasverstärkung erreicht wird.<br/>3. Integrierter Stahl-Schaft für ultimative Sicherheit und Stabilität.<br/>4. Ergonomisch vorgeformtes und gegen Schweiß behandeltes weiches PU-Fußbett.<br/>5. Erhöhter Schutz und Stabilität durch mehrere innere und äußere Verstärkungen um Fuß, Ferse und Wade<br/>6. Kunststoffteile sind aus speziell formuliertem Polymer gefertigt für verbesserte Stabilität, maximalen Halt und Abriebfestigkeit<br/>7. Hochgriffige Gummilasche zur Sicherung eines individuell festen Verschlusses<br/>8. Hitzeschutz aus hochwertigem Mikrofaser mit zusätzlicher Verstärkung für mehr Halt und erhöhte Steifigkeit<br/>9. Weicher technischer Gamaschen hält Wasser und Schmutz vom Schutzniveau des Stiefels fern.<br/></p><p>10. Leichte Oberkonstruktion kombiniert mit einer co-injizierten, starken und dauerhaften Schutzplatte am Schienbein<br/>11. Sicherer Sitz durch das selbstausrichtende Metallschnallen-Verschlusssystem mit vier verstellbaren und austauschbaren Schnallen<br/>12. Strukturierte Oberfläche für maximalen Schaltgriff<br/>13. Anatomisch geformte Fersenkappe und geformte Innenknöchelpolsterung bieten hervorragenden Komfort und zusätzlichen Schutz<br/>14. Erhöhter Schutz durch zusätzliche Zehenverstärkung<br/>15. Weiches und komfortables Innenfutter mit 3D-Mesh sorgt für hervorragenden Komfort & Belüftung<br/>16. Der RMX PRO Stiefel ist nach der europäischen Norm EN13634-2017 zertifiziert mit dem höchsten Schutzniveau</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_tjVUNK": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=l72-azUsE6I",
+        "image": "shopify://shop_images/oneal_2024_rmx-pro-boot_b2b.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_C6j7KP": {
+      "type": "gallery",
+      "blocks": {
+        "image_33G47C": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/mood4.jpg",
+            "caption": ""
+          }
+        },
+        "image_cAbK9L": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-rmx-pro-boot_moods_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_D3wGnN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-rmx-pro-boot_moods_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_3jHWk6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-rmx-pro-boot_moods_03.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_33G47C",
+        "image_cAbK9L",
+        "image_D3wGnN",
+        "image_3jHWk6"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_RWXaYJ": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_KAYYJL": {
+          "type": "collection",
+          "settings": {
+            "collection": "rmx-boot_produktkampgne_featuredproducts",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_KAYYJL"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>VERVOLLSTÄNDIGE DEINEN LOOK:</p>",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "image_with_text_overlay_cKqBUB",
+    "rich_text_EbRiDp",
+    "featured_product_C4KYBK",
+    "video_cLKrg6",
+    "image_with_text_overlay_YKVGPD",
+    "rich_text_F4bnxB",
+    "video_tjVUNK",
+    "gallery_C6j7KP",
+    "featured_collections_RWXaYJ"
+  ]
+}

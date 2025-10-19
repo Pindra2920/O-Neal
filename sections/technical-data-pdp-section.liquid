@@ -1,0 +1,191 @@
+<link rel="stylesheet" href="{{ 'technical-data-section.css' | asset_url }}">
+
+  {% assign metafields = "" | split: "/" %}
+  
+ 
+   {% assign metafields_mapping = "General:General,bagType:Bag Type,closures:Closures,straps:Straps,carryHandles:Carry Handles,Compartments:Compartments,mainCompartment:Main Compartment,sidePockets:Side Pockets,laptopCompartment:Laptop Compartment,frontPocket:Front Pocket,innerMeshPockets:Inner Mesh Pockets,additionalInsidePockets:Additional Inside Pockets,insideZipperPocket:Inside Zipper Pocket,outerRearZipperCompartment:Outer Rear Zipper Compartment,smallTopZippedPocketForValuableThings:Small Top Zipped Pocket For Valuable Things,zipperPocketForSmartphonesWithinTheBelt:Zipper Pocket For Smartphones Within The Belt,zipperPocketWithinTheBelt:Zipper Pocket Within The Belt,outerStrapsForExtraStorage:Outer Straps For Extra Storage,material:Material,bagMaterial:Bag Material,materialComposition:Material Composition,protection:Protection,bagProtection:Bag Protection,Other Features:Other Features,keyRing:Key Ring,integratedToolWrap:Integrated Tool Wrap,strapsForOpenAndFullFaceHelmets:Straps For Open And Full Face Helmets,fitsEveryModelOfONealMXAndMTBHelmet:Fits Every Model Of O'Neal MX And MTB Helmet,whistleIncorporatedIntoChestBuckle:Whistle Incorporated Into Chest Buckle,General:General,upper:Upper,outsole:Outsole,SoleReinforcements:Sole Reinforcements,InnerSoleFootbed:Inner Sole Footbed,RemovableFootbed:Removable Footbed,LiningVentilation:Lining Ventilation,ClosureSystem:Closure System,Quantitybuckles:Quantity Buckles,closureReplaceable:Closure Replaceable,protection:Protection,shinbone:Shinbone,Plastics:Plastics,toeGuard:Toe Guard,ankleSupport:Ankle Support,shiftZone:Shift Zone,heatShieldProtection:Heat Shield Protection,certification:Certification,CEstandard:CE Standard,Spare_Parts:Spare Parts,buckles:buckles,soleSpareParts:Sole Spare Parts,Construction:Construction,twoPartMagneticGoggle:Two Part Magnetic Goggle,frameDesign:Frame Design,outriggers:Outriggers,strap:strap,sizeAdjustableStrap:Size Adjustable Strap,foam:Foam,lens:Lens,lensType:Lens Type,LensFilterCategory:Lens Filter Category,singleLensAvailableSeparately:Single Lens Available Separately,doubleLensOptionSeparately:Double Lens Option Separately,material:material,uVProtection:UV Protection,allLensesExchangeableBetweenONealB20AndB30Goggle:All Lenses Exchangeable Between O'Neal B20 And B30 Goggle,TearOffPinsIntegrated:Tear Off Pins Integrated,Tear_offs:Tear offs,availableSeparately:Available Separately,Other Features:Other Features,gogglePouchIncluded:Goggle Pouch Included,removableNoseGuard:Removable Nose Guard,mudFlaps:Mud Flaps,ProPackAvailable:Pro Pack Available,Security:Security,securityNorm:Security Norm,Shell:Shell,shellConstruction:Shell Construction,helmetType:Helmet Type,outerShell:Outer Shell,eps:EPS,Weight:Weight,WeightMShell:Weight (M Shell),WeightLShell:Weight (L Shell),Helmet Features:Helmet Features,lockingSystem:Locking System,SpecialTechnology:Special Technology,Liner:Liner,MaterialandFunction:Material and Function,Ventilation:Ventilation,Peak:Peak,Replaceable:Replaceable,screws:Screws,heightAdjustableVisor:Height Adjustable Visor,Visor:Visor,replaceableVisor:Replaceable Visor,sunVisor:Sun Visor,pinlock30:Pinlock 30,Accessories:Accessories,includingHelmetDustbag:Including Helmet Dustbag,drinkingTubeHolder:Drinking Tube Holder,goproMount:GoPro Mount,reflectiveStickers:Reflective Stickers,integratedFlyProtection:Integrated Fly Protection,General:General,closure:Closure,adjustableWristClosure:Adjustable Wrist Closure,cuffs:Cuffs,fit:Fit,gloveSize:Glove Size,material:Material,gloveMaterial:Glove Material,materialComposition:Material Composition,membrane:Membrane,palm:Palm,function:Function,ventilation:Ventilation,outerMaterial:Outer Material,palmVentilation:Palm Ventilation,protection:Protection,knuckleProtector:Knuckle Protector,thermoplasticElastomerApplications:Thermoplastic Elastomer Applications,palmProtection:Palm Protection,doubleLayerThumbReinforcement:Double Layer Thumb Reinforcement,seamlessRolloverFingertips:Seamless Rollover Fingertips,Other Features:Other Features,touchscreenCompatible:Touchscreen Compatible,goggleWipeIntegrated:Goggle Wipe Integrated,reflectiveGraphics:Reflective Graphics,Jacket_general:Jacket General,closures:Closures,sizeAdjustable:Size Adjustable,sleeves:Sleeves,pockets:Pockets,size_&_Fit:Size & Fit,fit:Fit,material:Material,lining:Lining,jacketMaterial:Jacket Material,materialComposition:Material Composition,function:Function,ventilation:Ventilation,jacketVentilation:Jacket Ventilation,protection:Protection,protectorPockets:Protector Pockets,integratedProtectors:Integrated Protectors,removableProtectors:Removable Protectors,certification:Certification,certificates:Certificates,Other Features:Other Features,neckbraceCompatible:Neck Brace Compatible,zipsToConnectJacketAndPants:Zips To Connect Jacket And Pants,reflectiveDetails:Reflective Details,General:General,construction:Construction,cut:Cut,collar:Collar,tail:Tail,sleeveLength:Sleeve Length,pockets:Pockets,size & fit:Size & Fit,fit:Fit,jerseySize:Jersey Size,material:Material,jerseyMaterial:Jersey Material,materialComposition:Material Composition,function:Function,graphic:Graphic,ventilation:Ventilation,jerseyVentilation:Jersey Ventilation,protection:Protection,jerseyProtection:Jersey Protection,Other Features:Other Features,integratedGoggleSunglassesWipe:Integrated Goggle/Sunglasses Wipe,reflectiveStripesOnSleeve:Reflective Stripes On Sleeve,protection:Protection,construction:Construction,fixingAndClosure:Fixing And Closure,sizeAdjustable:Size Adjustable,upperArmProtectorRemovable:Upper Arm Protector Removable,protectors:Protectors,fit:Fit,material:Material,materialComposition:Material Composition,ventilation:Ventilation,protection:Protection,protection:Protection,certification:Certification,certification:Certification,Other Features:Other Features,neckbraceCompatible:Neck Brace Compatible,protector:Protector,construction:Construction,fixingAndClosure:Fixing And Closure,sizeAdjustable:Size Adjustable,protectors:Protectors,fit:Fit,fit:Fit,material:Material,materialComposition:Material Composition,function:Function,ventilation:Ventilation,ventilation:Ventilation,protection:Protection,protection:Protection,certification:Certification,certification:Certification,Other Features:Other Features,Pants_and_Shorts:Pants And Shorts,pantsLength:Pants Length,seams:Seams,fit:Fit,fit:Fit,material:Material,material:Material,materialComposition:Material Composition,function:Function,Ventilation_Pants:Ventilation (Pants),ventilation:Ventilation,Protection_Pants:Protection (Pants),protection:Protection,certification:Certification,certification:Certification,Other Features:Other Features,construction:Construction,protectorType:Protector Type,armLength:Arm Length,fixingAndClosure:Fixing And Closure,sizeAdjustable:Size Adjustable,protectorsIncluded:Protectors Included,additionalProtectorsAvailable:Additional Protectors Available,material:Material,material:Material,materialComposition:Material Composition,function:Function,ventilation:Ventilation,ventilation:Ventilation,protection:Protection,protection:Protection,certification:Certification,certification:Certification,combinationPossibilities:Combination Possibilities,combinationPossibilities:Combination Possibilities,Other Features:Other Features,construction:Construction,closures:Closures,hood:Hood,collar:Collar,cuffs:Cuffs,waistband:Waistband,pockets:Pockets,seams:Seams,hem:Hem,size:Size,fit:Fit,material:Material,rainwearMaterial:Rainwear Material,materialComposition:Material Composition,function:Function,ventilation:Ventilation,rainwearVentilation:Rainwear Ventilation,Possible_combinations:Possible Combinations,combinationPossibilities:Combination Possibilities,Other Features:Other Features,reflectivePrint:Reflective Print,General:General,shoesGeneral:Shoes General,closure:Closure,footBed:Footbed,sole:Sole,size_&_Fit:Size & Fit,fit:Fit,shoesSize:Shoes Size,material:Material,upper:Upper,lining:Lining,materialSole:Material Sole,function:Function,ventilation:Ventilation,shoeVentilation:Shoe Ventilation,protection:Protection,shoeProtection:Shoe Protection,Other Features:Other Features,additionalSideOutsideStitching:Additional Side Outside Stitching,fullyGussetedTongue:Fully Gusseted Tongue,reflectiveApplications:Reflective Applications,Type:Type,sockType:Sock Type,size & fit:Size & Fit,fit:Fit,socksSize:Socks Size,material:Material,materialComposition:Material Composition,function:Function,ventilation:Ventilation,ventilation:Ventilation,protection:Protection,protection:Protection,Other Features:Other Features" | split: "," %}
+
+  {% for variant in product.variants %}
+    {% for metafield_mapping in metafields_mapping %}
+      {% assign key_label = metafield_mapping | split: ":" %}
+      {% assign key = key_label[0] %}
+      {% assign label = key_label[1] %}
+      {% assign metafield_value = variant.metafields.custom[key] %}
+      {% if metafield_value != blank %}
+        {% assign metafield_entry = label | append: ":" | append: metafield_value %}
+        {% unless metafields contains metafield_entry %}
+          {% assign metafields = metafields | append: metafield_entry | append: "/" %}
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+  
+  {% assign metafields_array = metafields | split: "/" | uniq %}
+  {% assign index = 1 %}
+  
+  {% for item in metafields_array %}
+    {% assign name_value = item | split: ":" %}
+    {% if name_value.size == 2 %}
+    
+      {% assign index = index | plus: 1 %}
+    {% endif %}
+  {% endfor %}
+  
+
+ {% if index > 1 %}
+<section matchdata=".scroll-to-{{ section.settings.scroll-data }}tab-block"  class="sameclass-custom-map technical-section scroll-to-{{ section.settings.scroll-data }}">
+  <div class="container custom-cl-wrapper">
+    <div class="inner-cl-technical">
+<div class="header-technical  header-cooamn-tech-spec">
+ <h2 style="color:{{ section.settings.text-color }};">{{ section.settings.title }}</h2> 
+<p style="color:{{ section.settings.text-color }};">{{ section.settings.description }}</p>
+</div>
+
+      
+
+<div class="metafield-bulletpoints-tech">
+  {% assign metafields = "" | split: "/" %}
+  
+ 
+  {% assign metafields_mapping = "General:General,bagType:Bag Type,closures:Closures,straps:Straps,carryHandles:Carry Handles,Compartments:Compartments,mainCompartment:Main Compartment,sidePockets:Side Pockets,laptopCompartment:Laptop Compartment,frontPocket:Front Pocket,innerMeshPockets:Inner Mesh Pockets,additionalInsidePockets:Additional Inside Pockets,insideZipperPocket:Inside Zipper Pocket,outerRearZipperCompartment:Outer Rear Zipper Compartment,smallTopZippedPocketForValuableThings:Small Top Zipped Pocket For Valuable Things,zipperPocketForSmartphonesWithinTheBelt:Zipper Pocket For Smartphones Within The Belt,zipperPocketWithinTheBelt:Zipper Pocket Within The Belt,outerStrapsForExtraStorage:Outer Straps For Extra Storage,material:Material,bagMaterial:Bag Material,materialComposition:Material Composition,protection:Protection,bagProtection:Bag Protection,Other Features:Other Features,keyRing:Key Ring,integratedToolWrap:Integrated Tool Wrap,strapsForOpenAndFullFaceHelmets:Straps For Open And Full Face Helmets,fitsEveryModelOfONealMXAndMTBHelmet:Fits Every Model Of O'Neal MX And MTB Helmet,whistleIncorporatedIntoChestBuckle:Whistle Incorporated Into Chest Buckle,General:General,upper:Upper,outsole:Outsole,SoleReinforcements:Sole Reinforcements,InnerSoleFootbed:Inner Sole Footbed,RemovableFootbed:Removable Footbed,LiningVentilation:Lining Ventilation,ClosureSystem:Closure System,Quantitybuckles:Quantity Buckles,closureReplaceable:Closure Replaceable,protection:Protection,shinbone:Shinbone,Plastics:Plastics,toeGuard:Toe Guard,ankleSupport:Ankle Support,shiftZone:Shift Zone,heatShieldProtection:Heat Shield Protection,certification:Certification,CEstandard:CE Standard,Spare_Parts:Spare Parts,buckles:buckles,soleSpareParts:Sole Spare Parts,Construction:Construction,twoPartMagneticGoggle:Two Part Magnetic Goggle,frameDesign:Frame Design,outriggers:Outriggers,strap:strap,sizeAdjustableStrap:Size Adjustable Strap,foam:Foam,lens:Lens,lensType:Lens Type,LensFilterCategory:Lens Filter Category,singleLensAvailableSeparately:Single Lens Available Separately,doubleLensOptionSeparately:Double Lens Option Separately,material:material,uVProtection:UV Protection,allLensesExchangeableBetweenONealB20AndB30Goggle:All Lenses Exchangeable Between O'Neal B20 And B30 Goggle,TearOffPinsIntegrated:Tear Off Pins Integrated,Tear_offs:Tear offs,availableSeparately:Available Separately,Other Features:Other Features,gogglePouchIncluded:Goggle Pouch Included,removableNoseGuard:Removable Nose Guard,mudFlaps:Mud Flaps,ProPackAvailable:Pro Pack Available,Security:Security,securityNorm:Security Norm,Shell:Shell,shellConstruction:Shell Construction,helmetType:Helmet Type,outerShell:Outer Shell,eps:EPS,Weight:Weight,WeightMShell:Weight (M Shell),WeightLShell:Weight (L Shell),Helmet Features:Helmet Features,lockingSystem:Locking System,SpecialTechnology:Special Technology,Liner:Liner,MaterialandFunction:Material and Function,Ventilation:Ventilation,Peak:Peak,Replaceable:Replaceable,screws:Screws,heightAdjustableVisor:Height Adjustable Visor,Visor:Visor,replaceableVisor:Replaceable Visor,sunVisor:Sun Visor,pinlock30:Pinlock 30,Accessories:Accessories,includingHelmetDustbag:Including Helmet Dustbag,drinkingTubeHolder:Drinking Tube Holder,goproMount:GoPro Mount,reflectiveStickers:Reflective Stickers,integratedFlyProtection:Integrated Fly Protection,General:General,closure:Closure,adjustableWristClosure:Adjustable Wrist Closure,cuffs:Cuffs,fit:Fit,gloveSize:Glove Size,material:Material,gloveMaterial:Glove Material,materialComposition:Material Composition,membrane:Membrane,palm:Palm,function:Function,ventilation:Ventilation,outerMaterial:Outer Material,palmVentilation:Palm Ventilation,protection:Protection,knuckleProtector:Knuckle Protector,thermoplasticElastomerApplications:Thermoplastic Elastomer Applications,palmProtection:Palm Protection,doubleLayerThumbReinforcement:Double Layer Thumb Reinforcement,seamlessRolloverFingertips:Seamless Rollover Fingertips,Other Features:Other Features,touchscreenCompatible:Touchscreen Compatible,goggleWipeIntegrated:Goggle Wipe Integrated,reflectiveGraphics:Reflective Graphics,Jacket_general:Jacket General,closures:Closures,sizeAdjustable:Size Adjustable,sleeves:Sleeves,pockets:Pockets,size_&_Fit:Size & Fit,fit:Fit,material:Material,lining:Lining,jacketMaterial:Jacket Material,materialComposition:Material Composition,function:Function,ventilation:Ventilation,jacketVentilation:Jacket Ventilation,protection:Protection,protectorPockets:Protector Pockets,integratedProtectors:Integrated Protectors,removableProtectors:Removable Protectors,certification:Certification,certificates:Certificates,Other Features:Other Features,neckbraceCompatible:Neck Brace Compatible,zipsToConnectJacketAndPants:Zips To Connect Jacket And Pants,reflectiveDetails:Reflective Details,General:General,construction:Construction,cut:Cut,collar:Collar,tail:Tail,sleeveLength:Sleeve Length,pockets:Pockets,size & fit:Size & Fit,fit:Fit,jerseySize:Jersey Size,material:Material,jerseyMaterial:Jersey Material,materialComposition:Material Composition,function:Function,graphic:Graphic,ventilation:Ventilation,jerseyVentilation:Jersey Ventilation,protection:Protection,jerseyProtection:Jersey Protection,Other Features:Other Features,integratedGoggleSunglassesWipe:Integrated Goggle/Sunglasses Wipe,reflectiveStripesOnSleeve:Reflective Stripes On Sleeve,protection:Protection,construction:Construction,fixingAndClosure:Fixing And Closure,sizeAdjustable:Size Adjustable,upperArmProtectorRemovable:Upper Arm Protector Removable,protectors:Protectors,fit:Fit,material:Material,materialComposition:Material Composition,ventilation:Ventilation,protection:Protection,protection:Protection,certification:Certification,certification:Certification,Other Features:Other Features,neckbraceCompatible:Neck Brace Compatible,protector:Protector,construction:Construction,fixingAndClosure:Fixing And Closure,sizeAdjustable:Size Adjustable,protectors:Protectors,fit:Fit,fit:Fit,material:Material,materialComposition:Material Composition,function:Function,ventilation:Ventilation,ventilation:Ventilation,protection:Protection,protection:Protection,certification:Certification,certification:Certification,Other Features:Other Features,Pants_and_Shorts:Pants And Shorts,pantsLength:Pants Length,seams:Seams,fit:Fit,fit:Fit,material:Material,material:Material,materialComposition:Material Composition,function:Function,Ventilation_Pants:Ventilation (Pants),ventilation:Ventilation,Protection_Pants:Protection (Pants),protection:Protection,certification:Certification,certification:Certification,Other Features:Other Features,construction:Construction,protectorType:Protector Type,armLength:Arm Length,fixingAndClosure:Fixing And Closure,sizeAdjustable:Size Adjustable,protectorsIncluded:Protectors Included,additionalProtectorsAvailable:Additional Protectors Available,material:Material,material:Material,materialComposition:Material Composition,function:Function,ventilation:Ventilation,ventilation:Ventilation,protection:Protection,protection:Protection,certification:Certification,certification:Certification,combinationPossibilities:Combination Possibilities,combinationPossibilities:Combination Possibilities,Other Features:Other Features,construction:Construction,closures:Closures,hood:Hood,collar:Collar,cuffs:Cuffs,waistband:Waistband,pockets:Pockets,seams:Seams,hem:Hem,size:Size,fit:Fit,material:Material,rainwearMaterial:Rainwear Material,materialComposition:Material Composition,function:Function,ventilation:Ventilation,rainwearVentilation:Rainwear Ventilation,Possible_combinations:Possible Combinations,combinationPossibilities:Combination Possibilities,Other Features:Other Features,reflectivePrint:Reflective Print,General:General,shoesGeneral:Shoes General,closure:Closure,footBed:Footbed,sole:Sole,size_&_Fit:Size & Fit,fit:Fit,shoesSize:Shoes Size,material:Material,upper:Upper,lining:Lining,materialSole:Material Sole,function:Function,ventilation:Ventilation,shoeVentilation:Shoe Ventilation,protection:Protection,shoeProtection:Shoe Protection,Other Features:Other Features,additionalSideOutsideStitching:Additional Side Outside Stitching,fullyGussetedTongue:Fully Gusseted Tongue,reflectiveApplications:Reflective Applications,Type:Type,sockType:Sock Type,size & fit:Size & Fit,fit:Fit,socksSize:Socks Size,material:Material,materialComposition:Material Composition,function:Function,ventilation:Ventilation,ventilation:Ventilation,protection:Protection,protection:Protection,Other Features:Other Features" | split: "," %}
+
+  {% for variant in product.variants %}
+    {% for metafield_mapping in metafields_mapping %}
+      {% assign key_label = metafield_mapping | split: ":" %}
+      {% assign key = key_label[0] %}
+      {% assign label = key_label[1] %}
+      {% assign metafield_value = variant.metafields.custom[key] %}
+      {% if metafield_value != blank %}
+        {% assign metafield_entry = label | append: ":" | append: metafield_value %}
+        {% unless metafields contains metafield_entry %}
+          {% assign metafields = metafields | append: metafield_entry | append: "/" %}
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+  
+  {% assign metafields_array = metafields | split: "/" | uniq %}
+  {% assign index = 1 %}
+  
+  {% for item in metafields_array %}
+    {% assign name_value = item | split: ":" %}
+    {% if name_value.size == 2 %}
+      <div class="custom-outer-tech-wrap {% if index > 7 %}hidden-meta-{{ section.id }}{% endif %}">
+        <div class="meta-data-outer meta-data-outer-{{ index }}">
+          <span class="tech-data-left">{{ name_value[0] | replace: "[]", " " }}</span>
+          <span class="tech-data-right">{{ name_value[1] }}</span>
+        </div>
+      </div>
+      {% assign index = index | plus: 1 %}
+    {% endif %}
+  {% endfor %}
+  
+  {% if index > 7 %}
+    {% if section.settings.button_text != blank %}
+      <div class="button-wrapper">
+        <button target=".hidden-meta-{{ section.id }}" style="color:{{ section.settings.button-color }};background:{{ section.settings.button-bg }};" class="button toggle-metafields button--primary">{{ section.settings.button_text | escape }}</button>
+      </div>
+    {% endif %}
+  {% endif %}
+</div>
+
+
+
+
+
+
+      
+
+    </div> 
+
+  {% if section.settings.image_main %}  
+    <div class="tech-image-wrap">
+{{ section.settings.image_main | img_url:"master" | img_tag }}
+      
+    </div>
+{% endif %}
+
+
+  </div>
+</section>
+
+<style>
+  .metafield-bulletpoints-tech .hidden-meta-{{ section.id }} {
+    display:none;
+  }
+</style>
+
+
+{% endif %}
+
+{% schema %}
+{
+"name": "technical section",
+  "class": "shopify-section--technical-pdp",
+"tag": "section",
+ 
+"settings": [
+
+  {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Technische Daten"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Content",
+      "default": "REVOLUTIONÄRER MX-HELM, DER LEICHTIGKEIT, SICHERHEIT UND KOMFORT AUF EIN NEUES NIVEAU BRINGT."
+    },
+   {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+
+  
+{
+    "type": "image_picker",
+    "id": "image_main",
+    "label": "image"
+},
+ {
+    "type": "number",
+    "id": "scroll-data",
+    "label": "scroll data"
+},
+    {
+"type": "color",
+"id": "text-color",
+"label": "text color ",
+     "default":"#000"
+},
+  
+  {
+"type": "color",
+"id": "button-color",
+"label": "button  color",
+    "default":"#fff"
+},
+  {
+"type": "color",
+"id": "button-bg",
+"label": "button  background",
+    "default":"#000001"
+}
+
+],
+
+"presets": [
+{
+"name": "technical section"
+}
+]
+}
+{% endschema %}

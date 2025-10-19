@@ -1,0 +1,95 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "question_wKywhf": {
+          "type": "question",
+          "settings": {
+            "title": "Stiefel",
+            "answer": "<p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/bootsmanual.pdf?v=1734010349\" target=\"_blank\" title=\"Gebrauchsanleitung Boots\">Gebrauchsanleitung Boots</a></p>"
+          }
+        },
+        "question_ai3tNc": {
+          "type": "question",
+          "settings": {
+            "title": "Handschuhe",
+            "answer": "<p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/glovesmanual.pdf?v=1734010346\" target=\"_blank\" title=\"Gebrauchsanleitung Handschuhe\">Gebrauchsanleitung Handschuhe</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/SGX_Gloves_Manual_2025_420x297mm_print.pdf?v=1734010346\" target=\"_blank\" title=\"Gebrauchsanleitung SGX Glove\">Gebrauchsanleitung SGX Glove</a></p>"
+          }
+        },
+        "question_XqzHkG": {
+          "type": "question",
+          "settings": {
+            "title": "Brillen",
+            "answer": "<p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/gogglemanual.pdf?v=1734010350\" target=\"_blank\" title=\"Gebrauchsanleitung Brillen\">Gebrauchsanleitung Brillen</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/tearoffmanual.pdf?v=1734010348\" target=\"_blank\" title=\"Gebrauchsanleitung Tear Offs\">Gebrauchsanleitung Tear Offs</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/airflapsmanual.pdf?v=1734010348\" target=\"_blank\" title=\"Gebrauchsanleitung Airflaps\">Gebrauchsanleitung Airflaps</a></p>"
+          }
+        },
+        "question_X8de4d": {
+          "type": "question",
+          "settings": {
+            "title": "MTB Helme",
+            "answer": "<p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/eumtbmanual2025.pdf?v=1734010346\" target=\"_blank\" title=\"Gebrauchsanleitung MTB Helme\">Gebrauchsanleitung MTB Helme</a></p><p></p>"
+          }
+        },
+        "question_HGPwfG": {
+          "type": "question",
+          "settings": {
+            "title": "Motorrad Helme",
+            "answer": "<p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/mxmanualece2206.pdf?v=1734012654\" target=\"_blank\" title=\"Gebrauchsanleitung MX Helme\">Gebrauchsanleitung MX Helme</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/challengermanual.pdf?v=1734012656\" target=\"_blank\" title=\"Gebrauchsanleitung Challenger Helm\">Gebrauchsanleitung Challenger Helm</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/dsrsmanual.pdf?v=1734012655\" target=\"_blank\" title=\"Gebrauchsanleitung D-SRS Helm\">Gebrauchsanleitung D-SRS Helm</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/msrsmanual.pdf?v=1734012655\" target=\"_blank\" title=\"Gebrauchsanleitung M-SRS Helm\">Gebrauchsanleitung M-SRS Helm</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/asrsmanual.pdf?v=1734012655\" target=\"_blank\" title=\"Gebrauchsanleitung A-SRS Helm\">Gebrauchsanleitung A-SRS Helm</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/sierramanual.pdf?v=1734012654\" target=\"_blank\" title=\"Gebrauchsanleitung Sierra Helm\">Gebrauchsanleitung Sierra Helm</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/voltmanual.pdf?v=1734012654\" target=\"_blank\" title=\"Gebrauchsanleitung Volt Helm\">Gebrauchsanleitung Volt Helm</a></p>"
+          }
+        },
+        "question_U9aJr8": {
+          "type": "question",
+          "settings": {
+            "title": "Protektoren",
+            "answer": "<p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/bodyarmourvest.pdf?v=1734096519\" target=\"_blank\" title=\"Gebrauchsanleitung Oberkörperprotektoren\">Gebrauchsanleitung Oberkörperprotektoren</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/splitchestlite.pdf?v=1734096519\" target=\"_blank\" title=\"Gebrauchsanleitung Split Chest Lite\">Gebrauchsanleitung Split Chest Lite</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/progressionchestprotectorlite.pdf?v=1734096519\" target=\"_blank\" title=\"Gebrauchsanleitung Progression Chest Lite\">Gebrauchsanleitung Progression Chest Lite</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/pxrstoneshield.pdf?v=1734360709\" target=\"_blank\" title=\"Gebrauchsanleitung PXR Stoneshield\">Gebrauchsanleitung PXR Stoneshield</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/manual.pdf?v=1734360709\" target=\"_blank\" title=\"Gebrauchsanleitung TRON Neckbrace\">Gebrauchsanleitung TRON Neckbrace</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/limbprotectors.pdf?v=1734107875\" target=\"_blank\" title=\"Gebrauchsanleitung Knieprotektoren\">Gebrauchsanleitung Knieprotektoren</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/stoneshieldlimbprotectors.pdf?v=1734108096\" target=\"_blank\" title=\"Gebrauchsanleitung Knieschoner\">Gebrauchsanleitung Knieschoner</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/limbprotectors.pdf?v=1734107875\" target=\"_blank\" title=\"Gebrauchsanleitung Ellenbogenprotektoren\">Gebrauchsanleitung Ellenbogenprotektoren</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/stoneshieldlimbprotectors.pdf?v=1734108096\" target=\"_blank\" title=\"Gebrauchsanleitung Ellenbogenschoner\">Gebrauchsanleitung Ellenbogenschoner</a></p>"
+          }
+        },
+        "question_ArnYkB": {
+          "type": "question",
+          "settings": {
+            "title": "Zubehör",
+            "answer": "<p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/quinincludedmanual_860cd121-a1a2-44a0-a0d8-a14f5dd2d6bb.pdf?v=1734360657\" target=\"_blank\" title=\"Gebrauchsanleitung QUIN Smart Sensor\">Gebrauchsanleitung QUIN Smart Sensor</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/hydrationhoseguide_95ea2966-5ec5-4824-9080-11c09fa5c0c9.pdf?v=1734361014\" target=\"_blank\" title=\"Gebrauchsanleitung Trinkschlauchbefestigung\">Gebrauchsanleitung Trinkschlauchbefestigung</a></p><p><a href=\"https://cdn.shopify.com/s/files/1/0574/7100/8854/files/goprobooklet_a85d9c94-23e3-4b59-ae63-761ece18e2b2.pdf?v=1734361013\" target=\"_blank\" title=\"Gebrauchsanleitung GoPro Mount\">Gebrauchsanleitung GoPro Mount</a></p><p></p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_wKywhf",
+        "question_ai3tNc",
+        "question_XqzHkG",
+        "question_X8de4d",
+        "question_HGPwfG",
+        "question_U9aJr8",
+        "question_ArnYkB"
+      ],
+      "settings": {
+        "show_navigation": true,
+        "image": "shopify://shop_images/oneal-mtb-jobs_teaser_v2.jpg",
+        "title": "Gebrauchsanleitungen",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "faq"
+  ]
+}

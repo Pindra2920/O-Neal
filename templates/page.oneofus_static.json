@@ -1,0 +1,210 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_ULYHTb": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/oneofus.jpg",
+        "subheading": "",
+        "title": "#ONEOFUS",
+        "content": "<p>Entdecke unser Ambassador-Programm, das Crash Replacement und viele weitere spannende Themen. Werde Teil unserer Community und erlebe die Welt von O'NEAL!</p>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "promotion_blocks_wDLxPw": {
+      "type": "promotion-blocks",
+      "blocks": {
+        "image_ynKjwE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ambassador-programm.png",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "Ambassador Programm",
+            "link_url": "shopify://pages/ambassador-bewerbung",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_hpbF6g": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/crashreplacement.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "CRASH REPLACEMENT",
+            "link_url": "shopify://pages/crash-replacement",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_Byty9y": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/clubsponsoring_2fe35d8b-17f9-4451-8d37-d932690fd4ca.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "CLUB SPONSORING",
+            "link_url": "shopify://pages/club-sponsoring-bewerbung",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_NdAPLT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/karriere_cf6a2c89-2dfb-40d4-b5ed-b3ad485a9bb9.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "KARRIERE",
+            "link_url": "shopify://pages/karriere",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_GMJpQc": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ueberuns.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "ÜBER UNS",
+            "link_url": "shopify://pages/uber-uns",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_accyBV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/news_6d936f14-1864-4b3b-944a-525760789c8b.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "UPDATES",
+            "link_url": "shopify://pages/news",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "image_ynKjwE",
+        "image_hpbF6g",
+        "image_Byty9y",
+        "image_NdAPLT",
+        "image_GMJpQc",
+        "image_accyBV"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "section_size": "small",
+        "stack_on_mobile": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "17195659980232d778": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_9kHmJw": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "TxayUQ"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_9kHmJw"
+      ],
+      "settings": {
+        "include_horizontal_margins": true,
+        "include_vertical_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "image_with_text_overlay_ULYHTb",
+    "promotion_blocks_wDLxPw",
+    "17195659980232d778"
+  ]
+}

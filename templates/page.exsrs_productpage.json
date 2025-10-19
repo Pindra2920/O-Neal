@@ -1,0 +1,387 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_bNJrpQ": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/exsrs_mainbanner.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_7UmVaj": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Der brandneue EX-SRS Helmet ist der 1. Helm auf dem Markt mit integrierten AirflapsTM(zur Selbstmontage) und vollgepackt mit Funktionen für ganztägige Riding-Sessions. Der innovative EX-SRS Helmet ist perfekt für alle Bedingungen, Temperaturen und Herausforderungen. Du hast die vollständige Kontrolle für deine individuellen Bedürfnisse. <strong>Experience it!</strong></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_Jq6eG3": {
+      "type": "gallery",
+      "blocks": {
+        "image_6PkUCw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ONEAL_EX-SRS_features_airflaps.jpg",
+            "caption": "<p>AIRFLAPS<br/>1. Helm mit nahtlos integrierten Airflaps</p>"
+          }
+        },
+        "image_qtRfaT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ONEAL_EX-SRS_features_perfect_fit.jpg",
+            "caption": "<p>READY TO ENJOY THE RIDE<br/>Perfekte Passform und Komfort für lange Abenteuer</p>"
+          }
+        },
+        "image_iCRCJC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/ONEAL_EX-SRS_features_vents.jpg",
+            "caption": "<p>COOL BLEIBEN - WARM HALTEN<br/>Einstellbare und verschließbare Belüftungen</p>"
+          }
+        }
+      },
+      "block_order": [
+        "image_6PkUCw",
+        "image_qtRfaT",
+        "image_iCRCJC"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_RGnYKp": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://youtu.be/JPm-qRgfhfI",
+        "image": "shopify://shop_images/oneal-ex-srs-video-highlights-teaser_update.jpg",
+        "background_type": "full_width",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_FeTPxY": {
+      "type": "multi-column",
+      "blocks": {
+        "item_kQ4tyR": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "1",
+            "content": "<p>Helm mit 2 Außenschalen und 3 EPS für erhöhte Sicherheit und perfekte Passform</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_w8HBkj": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "2",
+            "content": "<p>Innovativ integrierte Airflaps™-Vorrichtung in der Helmschale zur optionalen Verwendung, Airflaps im Lieferumfang</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_bMm3EL": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "3",
+            "content": "<p>Maximierter Komfort durch vielfältige, einstellbare und verschließbare Lüftungskanäle für individuellen Luftstrom</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_rJzCPT": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "4",
+            "content": "<p>QUIN READY (Vorbereitet für die Aufnahme eines Quin Smart Safety Sensors)</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_eJ3J6g": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "5",
+            "content": "<p>Optimaler Komfort und perfekte Schweiß-Absorption durch das gepolstertes Innenfutter mit antibakterieller Polygiene® Behandlung, herausnehmbar und waschbar</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_WVQykh": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "6",
+            "content": "<p>Leichte und schnelle Wangenpolster-Entfernung durch das E.Q.R.S. System mit Notfall-Laschen</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_jqe9tm": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "7",
+            "content": "<p>Integrierte Loops für die optimale Trinkschlauchführung</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_WaVHaw": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "8",
+            "content": "<p>Mehr Sicherheit bei einem Sturz durch den mit Break-away Kunststoffschrauben befestigten, höhenverstellbaren Schirm</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_YFnFwE": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "9",
+            "content": "<p>GoPro® Halterung als optionales Ersatzteil erhältlich</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_tVYW9w": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "10",
+            "content": "<p>Gesichtsmaske für Wintereinsatz nachrüstbar</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_kQ4tyR",
+        "item_w8HBkj",
+        "item_bMm3EL",
+        "item_rJzCPT",
+        "item_eJ3J6g",
+        "item_WVQykh",
+        "item_jqe9tm",
+        "item_WaVHaw",
+        "item_YFnFwE",
+        "item_tVYW9w"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": true,
+        "subheading": "",
+        "title": "",
+        "content": "<p>10 GRÜNDE WARUM DU DICH FÜR DEN EX-SRS HELMET ENTSCHEIDEN SOLLTEST:</p>",
+        "column_alignment": "center",
+        "mobile_item_size": "medium",
+        "desktop_item_size": "medium",
+        "spacing": "normal",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_xUkqdR": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_Fj9KCJ": {
+          "type": "collection",
+          "settings": {
+            "collection": "exsrs-helm_produktkampagne",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_Fj9KCJ"
+      ],
+      "settings": {
+        "subheading": "EX-SRS Modellübersicht:",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": false,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_rjHUGb": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://youtu.be/XM4iYT2_sm0",
+        "background_type": "full_width",
+        "video_size": "small",
+        "autoplay": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_8ackqJ": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_VCahTT": {
+          "type": "collection",
+          "settings": {
+            "collection": "exsrs_helmet_produktkampagne_featuredproducts",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_VCahTT"
+      ],
+      "settings": {
+        "subheading": "VERVOLLSTÄNDIGE DEINEN LOOK:",
+        "title": "",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "image_with_text_overlay_bNJrpQ",
+    "rich_text_7UmVaj",
+    "gallery_Jq6eG3",
+    "video_RGnYKp",
+    "multi_column_FeTPxY",
+    "featured_collections_xUkqdR",
+    "video_rjHUGb",
+    "featured_collections_8ackqJ"
+  ]
+}

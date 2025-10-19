@@ -1,0 +1,98 @@
+{% assign allow_product = true %}
+{% assign allow_collection = true %}
+{% for entity in shop.metaobjects.exklusive_kategorie_und_produkte_fur_sponsoring.values %}
+  
+  {% if template.name == 'product' %}
+    {% for pd in entity.products.value %}
+      {% if pd.handle == product.handle %}
+        {% assign allow_product = false %}
+        {% for cus in entity.customer_tags.value %}
+          {% assign customer_tag = customer.tags | handle %}
+          {% assign meta_tags = cus | handle %}
+          {% if customer_tag contains meta_tags %}
+            {% assign allow_product = true %}
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+    {% endfor %}
+
+    {% for col in entity.collections.value %}
+      {% for p in col.products %}
+        {% if p.handle == product.handle %}
+          {% assign allow_collection = false %}
+          {% for cus in entity.customer_tags.value %}
+            {% assign customer_tag = customer.tags | handle %}
+            {% assign meta_tags = cus | handle %}
+            {% if customer_tag contains meta_tags %}
+              {% assign allow_collection = true %}
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+      {% endfor %}
+    {% endfor %}
+  {% endif %}
+
+  {% if template.name == 'collection' %}
+    {% for col in entity.collections.value %}
+      {% if col.handle == collection.handle %}
+        {% assign allow_collection = false %}
+        {% for cus in entity.customer_tags.value %}
+          {% assign customer_tag = customer.tags | handle %}
+          {% assign meta_tags = cus | handle %}
+          {% if customer_tag contains meta_tags %}
+            {% assign allow_collection = true %}
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+  
+{% endfor %}
+{% if template.name == 'product' %}
+  {% unless allow_product and allow_collection %}
+    <style>
+      body{
+        display: none !important;
+      }
+    </style>
+    <script>
+      window.location.href = "/";
+    </script>
+  {% endunless %}
+{% endif %}
+
+{% if template.name == 'collection' %}
+  {% unless allow_collection %}
+    <style>
+      body{
+        display: none !important;
+      }
+    </style>
+    <script>
+      window.location.href = "/";
+    </script>
+  {% endunless %}
+{% endif %}
+
+{% comment %} Navigation hide  {% endcomment %}
+{% assign show_link = false %}
+{% for entity in shop.metaobjects.exklusive_kategorie_und_produkte_fur_sponsoring.values %}
+  {% for cus in entity.customer_tags.value %}
+    {% if customer.tags contains cus %}
+      {% assign show_link = true %}
+    {% endif %}
+  {% endfor %}
+  {% if show_link == false %}
+    {% for col in entity.collections.value %}
+      <style>
+        .header a[href="{{col.url}}"]{
+           display: none !important;
+         }
+        .header li:has(> a[href="{{ col.url }}"]) {
+          display: none !important;
+        }
+      </style>
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+{% comment %} Navigation hide  {% endcomment %}

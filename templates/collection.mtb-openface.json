@@ -1,0 +1,199 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-banner": {
+      "type": "collection-banner",
+      "settings": {
+        "show_collection_image": true,
+        "show_breadcrumb": false,
+        "activate_search_bar": true,
+        "show_collection_title": true,
+        "show_collection_description": false,
+        "section_height": "small",
+        "text_width": "medium",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 0,
+        "quick_links": ""
+      }
+    },
+    "cp_story_icon_slider_Qw8bEQ": {
+      "type": "CP-Story-icon-slider",
+      "blocks": {
+        "story_item_p7t93m": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/defender-helme",
+            "title": "Defender",
+            "icon": "shopify://shop_images/defender.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_aBcD4V": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/trailfinder-helme",
+            "title": "Trailfinder",
+            "icon": "shopify://shop_images/trailfinder.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_p6AxCc": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/matrix-helme",
+            "title": "Matrix",
+            "icon": "shopify://shop_images/matrixhelm.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_47yXee": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/dirt-lid-helme",
+            "title": "Dirt LID",
+            "icon": "shopify://shop_images/dirt_lid.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "story_item_p7t93m",
+        "story_item_aBcD4V",
+        "story_item_p6AxCc",
+        "story_item_47yXee"
+      ],
+      "settings": {
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": ""
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "show_sort_by": true,
+        "products_per_page": 12,
+        "mobile_products_per_row": "2",
+        "desktop_products_per_row": 4,
+        "show_filters": true,
+        "show_filter_group_name": false,
+        "show_color_swatch": true,
+        "open_first_filter_group": true,
+        "filter_position": "drawer",
+        "show_model_view": false,
+        "checkfield_color": "#d3cec9",
+        "text_model_view": "Model View",
+        "model_view_image_order": 1,
+        "promotion_position": "top",
+        "promotion_height": "small"
+      }
+    },
+    "faq_NBnYxa": {
+      "type": "faq",
+      "blocks": {
+        "question_pRQdhU": {
+          "type": "question",
+          "settings": {
+            "title": "Wie und wie lange kann ich meine Ware zurücksenden?",
+            "answer": "<p>Natürlich kann es vorkommen, dass ein Produkt nicht so passt wie gewünscht. Deshalb hast du bei uns die Möglichkeit deine Bestellung nach Erhalt innerhalb von 100 Tagen zurückzugeben. </p><p>Wir haben dir ein Rücksendelabel direkt ins Paket gelegt, damit du alles aus Deutschland zurücksenden kannst. Für Rücksendelabels aus anderen Ländern melde dich gerne bei unserem Kundenservice und wir veranlassen alles.</p>"
+          }
+        },
+        "question_kaKfUq": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe Fragen zu einem Produkt oder meiner Bestellung. An wen kann ich mich wenden?",
+            "answer": "<p>Wir sind Mo - Fr von 09:00 Uhr - 18:00 Uhr für dich unter <a href=\"mailto:info@oneal-europe.com\" target=\"_blank\" title=\"mailto:info@oneal-europe.com\"><span style=\"text-decoration:underline\">info@oneal-europe.com</span></a>, per Chat oder per Telefon unter +49 7042-28900-0 erreichbar </p>"
+          }
+        },
+        "question_D9i8aF": {
+          "type": "question",
+          "settings": {
+            "title": "Welche Vorteile habe ich, wenn ich mich registriere oder zum Newsletter anmelde?",
+            "answer": "<p>Abonniere unseren Newsletter und erhalte 10% bei deinem nächsten Einkauf. Du bist immer Up to Date was unsere Produkte, Teamfahrer, Sonderangebote und exklusiven Giveaways angeht und kannst somit schneller davon profitieren</p>"
+          }
+        },
+        "question_4GMTxd": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich einen Artikel personalisieren lassen?",
+            "answer": "<p>Unserer beliebtesten Jerseys, kannst Du Dir mit Namen und Nummer personalisieren. Die Jerseys werden hier in Deutschland speziell für Dich produziert und kommen nach 2 Wochen bei Dir an.</p>"
+          }
+        },
+        "question_EQD3rB": {
+          "type": "question",
+          "settings": {
+            "title": "Wie werde ich gesponsert?",
+            "answer": "<p>Bewerbe Dich gerne für unser Sponsorship Programm. Wir freuen uns immer über talentierte und engagierte Athleten im Bereich Motocross und Mountainbike</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_pRQdhU",
+        "question_kaKfUq",
+        "question_D9i8aF",
+        "question_4GMTxd",
+        "question_EQD3rB"
+      ],
+      "settings": {
+        "show_navigation": false,
+        "image": "shopify://shop_images/b-zeromtb.jpg",
+        "title": "FAQ",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "newsletter_new_ThN9hA": {
+      "type": "newsletter-new",
+      "settings": {
+        "image": "shopify://shop_images/image_60_2.png",
+        "subheading": "Subscribe to our newsletter",
+        "content": "<p>Promotions, new products and sales. Directly to your inbox.</p>",
+        "text_position": "right",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_wBFU9h": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "Open Face Helme",
+        "content": "<h3>Open Face Helme von O’Neal: Qualität und Zuverlässigkeit für Mountainbiker</h3><p>Open Face Helme und Jethelme von O’Neal sind eine herausragende Wahl für Mountainbiker, die auf der Suche nach Qualität und Zuverlässigkeit sind. Unsere Helme sind speziell darauf ausgelegt, den hohen Anforderungen von All-Mountain- und Enduro-Fahrten gerecht zu werden, wobei Sicherheit an erster Stelle steht. Mit einem Fokus auf Innovation und modernste Technologie bieten O’Neal Helme eine ideale Kombination aus Schutz, Komfort und Stil.</p><h3>Überlegene Belüftungstechnologie für maximalen Komfort</h3><p>Ein wesentlicher Vorteil unserer Open Face Helme ist die überlegene Belüftungstechnologie. Die strategisch platzierten Belüftungsöffnungen sorgen dafür, dass dein Kopf auch bei intensiven Fahrten angenehm kühl bleibt. Dies ist besonders wichtig für lange Strecken, bei denen du sowohl bergauf als auch bergab unterwegs bist. Unsere Helme sind so konzipiert, dass sie eine optimale Luftzirkulation ermöglichen und gleichzeitig einen hervorragenden Schutz für deine Sicherheit bieten.</p><h3>Fortschrittliche Materialien für optimalen Schutz</h3><p>O’Neal Helme sind mit fortschrittlichen Materialien ausgestattet, die im Falle eines Sturzes den Aufprall effektiv abfedern. Unsere Modelle verfügen über verstellbare Visieroptionen, die zusätzlichen Schutz vor Sonne, Regen und Ästen bieten, ohne dein Sichtfeld einzuschränken. Das geringe Gewicht unserer Helme trägt dazu bei, Nacken- und Schultermüdigkeit zu reduzieren, sodass du länger und komfortabler unterwegs sein kannst.</p><h3>Vielseitigkeit für Gelände und Stadt</h3><p>Die Vielseitigkeit unserer Open Face Helme macht sie zur perfekten Wahl für Fahrer, die sowohl im Gelände als auch im urbanen Umfeld unterwegs sind. Sie bieten eine perfekte Balance zwischen Sicherheit, Schutz und Komfort, was sie zu einer ausgezeichneten Wahl für jeden Mountainbiker macht.</p><h3>O’Neal: Eine Marke für Qualität und Innovation</h3><p>Mit O’Neal entscheidest du dich für eine Marke, die sich durch Qualität, Innovation und ein hervorragendes Preis-Leistungs-Verhältnis auszeichnet. Unsere Open Face Helme ermöglichen es dir, dich voll und ganz auf dein Abenteuer zu konzentrieren, während du den Schutz und Komfort genießt, den du benötigst, um mit Zuversicht und Stil zu fahren.</p><p></p><p>Die Helme bestehen aus hochwertigen Materialien und modernster Technologie und sorgen dafür, dass du sicher bist, während du am Berg an deine Grenzen gehst.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "collection-banner",
+    "cp_story_icon_slider_Qw8bEQ",
+    "main",
+    "faq_NBnYxa",
+    "newsletter_new_ThN9hA",
+    "rich_text_wBFU9h"
+  ]
+}

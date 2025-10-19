@@ -1,0 +1,449 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "general": {
+    "meta": {
+      "page": "stránka {{ page }}"
+    },
+    "label": {
+      "color": "Barva",
+      "white": "bílý",
+      "size": "Velikost"
+    },
+    "breadcrumb": {
+      "title": "Lišta cesty",
+      "home": "začít"
+    },
+    "pagination": {
+      "previous_page": "Předchozí stránka",
+      "next_page": "Další strana",
+      "go_to_page": "Jdi na {{page}}"
+    },
+    "accessibility": {
+      "skip_to_content": "Přejděte přímo na obsah",
+      "close": "Zavřít",
+      "previous": "Zadní",
+      "next": "Dále",
+      "play_video": "přehrát video",
+      "go_to_slide": "Přejít na snímek {{num}}",
+      "delete": "Vymazat",
+      "show_product": "Zobrazit produkt {{title}}",
+      "star_reviews_info": "{{ rating_value }} z {{ rating_max }} hvězdiček"
+    },
+    "social": {
+      "facebook_share": "Sdílet na Facebooku",
+      "pinterest_pin": "Sdílejte na Pinterestu",
+      "twitter_tweet": "Tweetujte na Twitteru",
+      "email_share": "Sdílejte e-mailem",
+      "email_label": "e-mailem",
+      "follow_label": "Sledujte nás na {{ social_media }}"
+    },
+    "newsletter": {
+      "email": "Tvůj e-mail",
+      "subscribe": "Ušetřete nyní 10% slevu ",
+      "success": "Byli jste zaregistrováni k odběru našeho newsletteru."
+    },
+    "faq": {
+      "categories": "Kategorie"
+    },
+    "onboarding": {
+      "blog_post_category": "Kategorie příspěvku",
+      "blog_post_title": "Článek",
+      "product_vendor": "značka",
+      "product_title": "Název produktu",
+      "product_description": "Napište něco o vašem produktu.",
+      "collection_title": "Kategorie produktů"
+    }
+  },
+  "header": {
+    "general": {
+      "navigation": "navigace",
+      "newsletter": "Zpravodaj",
+      "login": "Přihlásit se",
+      "account": "účet",
+      "cart": "nákupní košík",
+      "language": "Jazyk",
+      "country": "Země/oblast"
+    }
+  },
+  "footer": {
+    "general": {
+      "language": "Jazyk",
+      "country": "Země/oblast",
+      "we_accept": "Přijímáme"
+    },
+    "newsletter": {
+      "email": "Tvůj e-mail",
+      "submit": "Ušetřete nyní 10% slevu ",
+      "success": "Byli jste zaregistrováni k odběru našeho newsletteru."
+    },
+    "cookie_bar": {
+      "accept": "Akceptovat",
+      "decline": "Odmítnout"
+    }
+  },
+  "cart": {
+    "general": {
+      "title": "nákupní košík",
+      "empty": "Váš nákupní košík je prázdný",
+      "start_shopping": "Nakupujte nyní",
+      "free_shipping": "Odemkli jste dopravu zdarma!",
+      "free_shipping_remaining_html": "Vše, co potřebujete, je {{ remaining_amount }} na dopravu zdarma. ",
+      "free": "Volný, uvolnit",
+      "no_more_stock": "Již není skladem",
+      "shipping_tax_note": "Poštovné a daně se počítají při pokladně",
+      "product": "produkt",
+      "quantity": "Dav",
+      "decrease_quantity": "Snižte množství",
+      "increase_quantity": "pro zvýšení částky",
+      "change_quantity": "Změňte množství",
+      "order_note": "Poznámka k objednávce",
+      "add_order_note": "Přiložená poznámka",
+      "edit_order_note": "Upravit poznámku",
+      "order_note_placeholder": "Jak vám můžeme pomoci?",
+      "order_note_save": "Zálohovat",
+      "delivery": "náklad",
+      "return": "se vrací",
+      "subtotal": "celkový",
+      "total": "Konečný součet",
+      "checkout": "PŘIDAT DO KOŠÍKU",
+      "go_to_cart": "Do košíku se zbožím",
+      "we_accept": "Přijímáme",
+      "item_added": "Produkt přidán do košíku!",
+      "item_added_short": "Přidáno do košíku!",
+      "view_cart": "Prohlédnout košík",
+      "item_count": {
+        "zero": "váš nákupní košík",
+        "one": "váš nákupní košík",
+        "other": "váš nákupní košík"
+      }
+    },
+    "shipping_estimator": {
+      "estimate_shipping": "Odhadované doručení",
+      "country": "země",
+      "province": "Země",
+      "zip_code": "Poštovní směrovací číslo",
+      "submit": "Poklad",
+      "no_results": "Omlouváme se, bohužel na Vaši adresu nedoručujeme.",
+      "one_result": "Pro vaši adresu existuje třída dopravy:",
+      "multiple_results": "Pro vaši adresu existuje několik tříd dopravy:",
+      "error": "Při načítání tříd dopravy došlo k jedné nebo více chybám:"
+    }
+  },
+  "collection": {
+    "general": {
+      "filters": "filtr",
+      "show_filters": "FILTR",
+      "all_products": "všechny produkty",
+      "view_results": "Zobrazit výsledky",
+      "apply_filters": "Použijte filtry",
+      "clear_filters": "reset filtru",
+      "price_range_to": "až do",
+      "price_filter_from": "Z",
+      "price_filter_to": " Až do",
+      "no_results_title": "Žádné výsledky",
+      "no_results_label": "Omlouváme se, vaše hledání nepřineslo žádné výsledky.",
+      "no_results_button": "reset filtru",
+      "empty_title": "Prázdná kategorie",
+      "empty_label": "Tato kategorie neobsahuje žádné produkty.",
+      "empty_button": "Kup nyní",
+      "sort_by": "seřazeno podle",
+      "products_count": {
+        "zero": "{{ count }} produktů",
+        "one": "{{ count }} produkt",
+        "other": "{{ count }} produktů"
+      }
+    },
+    "product": {
+      "sold_out": "Vyprodáno",
+      "discount_html": "Ušetříte <span class=\"ed-save-amount\">{{ savings }}</span>",
+      "from_price_html": " {{ price_min }}",
+      "add_to_cart": "+ Přidat do košíku",
+      "add_to_cart_short": "Přidat do košíku",
+      "quick_view": "Rychlý pohled",
+      "available_colors_count": {
+        "one": "{{ count }} dostupná barva",
+        "other": "Počet dostupných barev {{ count }}"
+      }
+    }
+  },
+  "password": {
+    "general": {
+      "powered_by": "Tento obchod provozuje",
+      "enter_password": "Vstupte s heslem",
+      "store_owner": "Majitel obchodu?",
+      "login": "Přihlaste se zde"
+    },
+    "password": {
+      "label": "Pro vstup do obchodu prosím zadejte heslo",
+      "input": "Heslo",
+      "submit": "Vstupte"
+    },
+    "newsletter": {
+      "success": "Byli jste zaregistrováni k odběru našeho newsletteru",
+      "email": "Tvůj e-mail",
+      "submit": "Ušetřete nyní 10% slevu "
+    }
+  },
+  "404": {
+    "general": {
+      "title": "Stránka nenalezena",
+      "description": "Omlouváme se, tato stránka neexistuje.",
+      "back_to_home": "Zpět na domovskou stránku"
+    }
+  },
+  "product": {
+    "general": {
+      "description": "Popis",
+      "reviews": "Hodnocení ( {{ rating_count }} )",
+      "regular_price": "Běžná cena",
+      "sale_price": "cenová nabídka",
+      "saving_price": "Ušetříš",
+      "view_in_space": "Zobrazit ve vaší oblasti",
+      "zoom": "Zvětšení",
+      "share": "Rozdělit",
+      "size_chart": "Jakou velikost potřebuji?",
+      "need_help": "Pro radu ohledně velikosti klikněte sem",
+      "view_details": "Podívejte se na detaily",
+      "include_taxes": "Včetně daní a nákladů na dopravu",
+      "reviews_count": {
+        "zero": "Zatím žádné hodnocení",
+        "one": "{{ count }} Hodnocení",
+        "other": "{{ count }} Recenze"
+      }
+    },
+    "form": {
+      "choose_options": "Vyberte možnosti",
+      "quantity": "Dav",
+      "variant": "varianta",
+      "unavailable": "Není dostupný",
+      "pre_order": "Předobjednávka",
+      "add_to_cart": "Přidat do košíku",
+      "add_to_cart_successful": "Dobrá volba!",
+      "sold_out": "Vyprodáno",
+      "in_stock": "Na skladě",
+      "oversell_stock": "Brzy opět skladem",
+      "empty_stock": "Brzy opět k dispozici",
+      "restock-meta": "Datum dalšího doplnění:",
+      "incoming_stock": "Opět skladem od {{ next_incoming_date }}",
+      "low_stock_with_quantity_count": {
+        "one": "Zbývá pouze {{count}}",
+        "other": "Zbývá pouze {{count}}"
+      },
+      "contact_us": "Kontaktujte nás"
+    }
+  },
+  "store_availability": {
+    "general": {
+      "view_store_info": "Zobrazit informace o prodejně",
+      "check_other_stores": "Ověřte si dostupnost v jiných obchodech",
+      "pick_up_available": "Odběr možný",
+      "pick_up_currently_unavailable": "Odběr momentálně není možný",
+      "pick_up_available_at": "Odběr možný z {{ location_name }}",
+      "pick_up_unavailable_at": "Vyzvednutí z {{ location_name }} v současné době není možné"
+    }
+  },
+  "list_collections": {
+    "general": {
+      "title": "Kategorie",
+      "empty": "Tento obchod nemá žádné kategorie.",
+      "back_to_home": "Zpět na domovskou stránku",
+      "products_count": {
+        "zero": "žádné produkty",
+        "one": "{{count}} produktu",
+        "other": "{{count}} produktů"
+      }
+    }
+  },
+  "blog": {
+    "general": {
+      "empty": "Tento blog zatím nemá žádné příspěvky",
+      "back_to_home": "Zpět na domovskou stránku",
+      "view": "Pohled",
+      "all_posts": "Všechny příspěvky"
+    }
+  },
+  "article": {
+    "general": {
+      "written_by": "Autor {{ author }}",
+      "share": "Rozdělit",
+      "next": "Dále",
+      "reading": "Čtete",
+      "tags": "značky",
+      "continue_reading": "pokračovat ve čtení",
+      "reading_time": {
+        "zero": "{{ count }} minut",
+        "one": "{{ count }} minuta",
+        "other": "{{ count }} minut"
+      }
+    },
+    "comments": {
+      "leave_comment": "napsat komentář",
+      "moderated": "Všechny komentáře jsou před publikováním zkontrolovány.",
+      "name": "Příjmení",
+      "email": "e-mailem",
+      "message": "Zprávy",
+      "submit": "Poslat",
+      "comment_sent": "Váš komentář byl odeslán. Jakmile to potvrdíme, bude zveřejněno!",
+      "comment_published": "Váš komentář byl zveřejněn.",
+      "comments_count": {
+        "zero": "{{ count }} komentářů",
+        "one": "{{ count }} Komentář",
+        "other": "{{ count }} komentářů"
+      }
+    }
+  },
+  "customer": {
+    "general": {
+      "title": "Můj účet"
+    },
+    "login": {
+      "title": "přihlásit se",
+      "instructions": "Zadejte prosím svou e-mailovou adresu a heslo:",
+      "email": "e-mailem",
+      "password": "Heslo",
+      "submit": "přihlásit se",
+      "forgot_password": "Zapomenuté heslo?",
+      "new_customer": "Nový zákazník?",
+      "create_account": "Vytvořit účet"
+    },
+    "recover_password": {
+      "title": "obnovit heslo",
+      "instructions": "Prosím zadejte svou e-mailovou adresu:",
+      "email": "e-mailem",
+      "submit": "Obnovit do základního nastavení",
+      "remember_password": "Pamatujete si své heslo?",
+      "back_to_login": "Zpět k přihlášení",
+      "success": "Do vaší doručené pošty byl odeslán e-mail s pokyny, jak obnovit heslo."
+    },
+    "activate_account": {
+      "title": "Aktivovat účet",
+      "instructions": "Pro vytvoření účtu zadejte heslo:",
+      "password": "Heslo",
+      "password_confirmation": "Potvrďte heslo",
+      "submit": "aktivovat",
+      "cancel": "zrušení"
+    },
+    "reset_password": {
+      "title": "obnovit heslo",
+      "instructions": "Zadejte nové heslo pro svůj účet:",
+      "password": "Heslo",
+      "password_confirmation": "Potvrďte heslo",
+      "submit": "Obnovit do základního nastavení"
+    },
+    "register": {
+      "title": "zaregistrovat se",
+      "instructions": "Vyplňte prosím pole níže:",
+      "first_name": "Jméno",
+      "last_name": "Příjmení",
+      "email": "e-mailem",
+      "password": "Heslo",
+      "submit": "Vytvořit účet",
+      "already_have_account": "Máte již účet?",
+      "login": "přihlásit se"
+    },
+    "orders": {
+      "title": "Objednávky",
+      "no_orders": "Ještě jste nezadali objednávku.",
+      "start_shopping": "Nakupujte nyní",
+      "back_to_orders": "Zpět k vašim objednávkám",
+      "number": "Číslo objednávky",
+      "order_name": "Objednat {{name}}",
+      "date": "datum",
+      "payment_status": "Status platby",
+      "fulfillment_status": "Stav dodání",
+      "view_details": "Zobrazit podrobnosti objednávky",
+      "cancelled_at": "Odvoláno dne: {{date}} . Důvod: {{reason}}",
+      "fulfillment_with_url_and_number_html": "Všechny produkty byly odeslány dne {{date}} . Sledujte zásilku pomocí čísla {{tracking_number}} nebo <a href=\"&lt;span%20class='notranslate'&gt;{{tracking_url}}&lt;/span&gt;\" target=\"_blank\">kliknutím sem</a> .",
+      "fulfillment_with_url_html": "Všechny produkty byly odeslány dne {{date}} . Sledujte doručení <a href=\"&lt;span%20class='notranslate'&gt;{{tracking_url}}&lt;/span&gt;\" target=\"_blank\">kliknutím sem</a> .",
+      "fulfillment_with_number_html": "Všechny produkty byly odeslány dne {{date}} . Sledujte zásilku pomocí čísla {{tracking_number}} .",
+      "fulfillment_html": "Všechny produkty byly odeslány dne {{date}} .",
+      "line_fulfillment_with_url_and_number_html": "Tento produkt byl odeslán {{date}} . Sledujte zásilku pomocí čísla {{tracking_number}} nebo <a href=\"&lt;span%20class='notranslate'&gt;{{tracking_url}}&lt;/span&gt;\" target=\"_blank\">kliknutím sem</a> .",
+      "line_fulfillment_with_url_html": "Tento produkt byl odeslán dne {{date}} . Sledujte doručení <a href=\"&lt;span%20class='notranslate'&gt;{{tracking_url}}&lt;/span&gt;\" target=\"_blank\">kliknutím sem</a> .",
+      "line_fulfillment_with_number_html": "Tento produkt byl odeslán {{date}} . Sledujte zásilku pomocí čísla {{tracking_number}} .",
+      "line_fulfillment_html": "Tento produkt byl odeslán dne {{date}} .",
+      "total": "Celkem",
+      "subtotal": "Mezisoučet",
+      "discount": "Sleva",
+      "shipping": "dodávka",
+      "total_duties": "Celní poplatky",
+      "refunded_amount": "Vrácená částka",
+      "tax_included": "Včetně daní",
+      "tax_excluded": "Plus daně",
+      "quantity": "Množství: {{quantity}}",
+      "shipping_address": "doručovací adresa",
+      "billing_address": "Fakturační adresa"
+    },
+    "addresses": {
+      "title": "Adresy",
+      "no_address": "Zatím jste neuložili žádné adresy.",
+      "add_new": "přidat novou adresu",
+      "edit": "Upravit",
+      "delete": "Vymazat",
+      "delete_confirm": "Opravdu chcete smazat tuto adresu?",
+      "save": "Zálohovat",
+      "default_address": "Výchozí adresa",
+      "address_count": "Adresa {{count}}",
+      "fill_address": "Vyplňte prosím pole níže:",
+      "first_name": "Jméno",
+      "last_name": "Příjmení",
+      "company": "společnost",
+      "phone": "Telefonní číslo",
+      "address1": "Adresa 1",
+      "address2": "Adresa 2",
+      "city": "Město",
+      "zip": "Poštovní směrovací číslo",
+      "country": "země",
+      "province": "Země",
+      "set_default": "Označit jako výchozí"
+    },
+    "logout": {
+      "title": "Odhlásit se"
+    }
+  },
+  "search": {
+    "general": {
+      "title": "Vyhledávání",
+      "terms": "Výsledky pro \" {{terms}} \"",
+      "search_placeholder": "Co hledáš?",
+      "no_results": "Nebyly nalezeny žádné výsledky.",
+      "new_search": "nové hledání",
+      "view_all_results": "zobrazit všechny výsledky",
+      "products": "produkty",
+      "articles": "Příspěvky na blogu",
+      "pages": "stránky",
+      "collections": "Kategorie"
+    }
+  },
+  "contact": {
+    "form": {
+      "name": "Příjmení",
+      "email": "e-mailem",
+      "message": "Zprávy",
+      "submit": "Poslat",
+      "successfully_sent": "Váš email byl odeslán."
+    }
+  },
+  "gift_card": {
+    "issued": {
+      "subtext": "Zde je váš dárkový poukaz!",
+      "illustration": "Ilustrace dárkový poukaz",
+      "disabled": "Váš dárkový poukaz byl deaktivován.",
+      "expired": "Platnost vašeho dárkového poukazu vypršela {{expiry}} .",
+      "expires_on": "Platnost vyprší {{expiry}}",
+      "redeem": "K uplatnění dárkového poukazu použijte tento kód při placení:",
+      "remaining_amount_html": "Zbývající částka: {{balance}} (z původní {{initial_value}} )",
+      "print": "lis",
+      "scan_qr_code": "Naskenujte tento QR kód:",
+      "add_to_apple_wallet": "Přidat do Apple Wallet",
+      "go_to_store": "Jděte do obchodu"
+    }
+  }
+}

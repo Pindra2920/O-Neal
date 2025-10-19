@@ -1,0 +1,199 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_NUYxJx": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "PRODUKTE",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "#f5f5f5",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "#f5f5f5",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_Lec9fW": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_PEEz7j": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-rmx-web.jpg",
+            "image_mobile": "shopify://shop_images/news-rmx-mobile.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "RMX PRO STIEFEL",
+            "content": "<p>Der RMX PRO Boot setzt neue Maßstäbe in Sachen Leistung und Schutz bei Motocross-Stiefeln!</p>",
+            "button_text": "mEHR LESEN",
+            "button_link": "shopify://pages/rmx-boot"
+          }
+        }
+      },
+      "block_order": [
+        "item_PEEz7j"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "#000000",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_y8awzP": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_7TriRq": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-exsrs-web.jpg",
+            "image_mobile": "shopify://shop_images/news-exsrs-mobile.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "EX-SRS HELM",
+            "content": "<p>Der innovative EX-SRS Helm ist perfekt für alle Bedingungen, Temperaturen und Herausforderungen.</p>",
+            "button_text": "mehr lesen",
+            "button_link": "shopify://pages/ex-srs-helmet_produktkampagne"
+          }
+        }
+      },
+      "block_order": [
+        "item_7TriRq"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "#000000",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_49KwMq": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_qhiY3E": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-sl1-web_c230e555-30c0-424c-90b2-41408dcae179.jpg",
+            "image_mobile": "shopify://shop_images/news-sl1-mobile_7e3b760c-c624-4279-8af1-96c968461d9b.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "SL1 HELM",
+            "content": "<p>Entfessle dein Abenteuer mit dem brandneuen O'NEAL SL1 Lightweight-Inmold-Full-Face-Enduro-Helm.</p>",
+            "button_text": "mehr lesen",
+            "button_link": "shopify://pages/sl1-helmet_produktkampagne"
+          }
+        }
+      },
+      "block_order": [
+        "item_qhiY3E"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "#000000",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_zKMqV8": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_yYTnY3": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-customjersey.jpg",
+            "image_mobile": "shopify://shop_images/news-customjersey.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "CUSTOM JERSEYS",
+            "content": "<p>Vollständig sublimiert mit Deinem Namen und Deiner Nummer, die in die Grafik eingebettet sind.</p>",
+            "button_text": "Mehr lesen",
+            "button_link": "shopify://pages/custom-jerseys"
+          }
+        }
+      },
+      "block_order": [
+        "item_yYTnY3"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "#000000",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "rich_text_NUYxJx",
+    "ed_image_with_text_Lec9fW",
+    "ed_image_with_text_y8awzP",
+    "ed_image_with_text_49KwMq",
+    "ed_image_with_text_zKMqV8"
+  ]
+}

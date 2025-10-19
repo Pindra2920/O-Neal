@@ -1,0 +1,206 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-banner": {
+      "type": "collection-banner",
+      "settings": {
+        "show_collection_image": true,
+        "show_breadcrumb": false,
+        "activate_search_bar": true,
+        "show_collection_title": true,
+        "show_collection_description": false,
+        "section_height": "small",
+        "text_width": "medium",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 0,
+        "quick_links": ""
+      }
+    },
+    "cp_story_icon_slider_Qw8bEQ": {
+      "type": "CP-Story-icon-slider",
+      "blocks": {
+        "story_item_p7t93m": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/adventure-helme",
+            "title": "Adventure Helme",
+            "icon": "shopify://shop_images/ONEAL_EX-SRS_features_vents.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_47yXee": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/street-helme",
+            "title": "Street Helme",
+            "icon": "shopify://shop_images/street-fullface.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_MigyUJ": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motorrad-kleidung",
+            "title": "Kleidung",
+            "icon": "shopify://shop_images/streetkleidung.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_AGC4cN": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motorrad-stiefel",
+            "title": "Stiefel",
+            "icon": "shopify://shop_images/stiefel.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_dKXgRz": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motorrad-accessories",
+            "title": "Accessories",
+            "icon": "shopify://shop_images/bags_0245b345-5378-4c05-8604-b0b53ed25a4a.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_aBcD4V": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motorrad-ersatzteile",
+            "title": "Ersatzteile",
+            "icon": "shopify://shop_images/streetmood.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "story_item_p7t93m",
+        "story_item_47yXee",
+        "story_item_MigyUJ",
+        "story_item_AGC4cN",
+        "story_item_dKXgRz",
+        "story_item_aBcD4V"
+      ],
+      "settings": {
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": ""
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "show_sort_by": true,
+        "products_per_page": 12,
+        "mobile_products_per_row": "2",
+        "desktop_products_per_row": 4,
+        "show_filters": true,
+        "show_filter_group_name": false,
+        "show_color_swatch": true,
+        "open_first_filter_group": true,
+        "filter_position": "drawer",
+        "show_model_view": false,
+        "checkfield_color": "#d3cec9",
+        "text_model_view": "Model View",
+        "model_view_image_order": 1,
+        "promotion_position": "top",
+        "promotion_height": "small"
+      }
+    },
+    "faq_NBnYxa": {
+      "type": "faq",
+      "blocks": {
+        "question_pRQdhU": {
+          "type": "question",
+          "settings": {
+            "title": "Wie und wie lange kann ich meine Ware zurücksenden?",
+            "answer": "<p>Natürlich kann es vorkommen, dass ein Produkt nicht so passt wie gewünscht. Deshalb hast du bei uns die Möglichkeit deine Bestellung nach Erhalt innerhalb von 100 Tagen zurückzugeben. </p><p>Wir haben dir ein Rücksendelabel direkt ins Paket gelegt, damit du alles aus Deutschland zurücksenden kannst. Für Rücksendelabels aus anderen Ländern melde dich gerne bei unserem Kundenservice und wir veranlassen alles.</p>"
+          }
+        },
+        "question_kaKfUq": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe Fragen zu einem Produkt oder meiner Bestellung. An wen kann ich mich wenden?",
+            "answer": "<p>Wir sind Mo - Fr von 09:00 Uhr - 18:00 Uhr für dich unter <a href=\"mailto:info@oneal-europe.com\" target=\"_blank\" title=\"mailto:info@oneal-europe.com\"><span style=\"text-decoration:underline\">info@oneal-europe.com</span></a>, per Chat oder per Telefon unter +49 7042-28900-0 erreichbar </p>"
+          }
+        },
+        "question_D9i8aF": {
+          "type": "question",
+          "settings": {
+            "title": "Welche Vorteile habe ich, wenn ich mich registriere oder zum Newsletter anmelde?",
+            "answer": "<p>Abonniere unseren Newsletter und erhalte 10% bei deinem nächsten Einkauf. Du bist immer Up to Date was unsere Produkte, Teamfahrer, Sonderangebote und exklusiven Giveaways angeht und kannst somit schneller davon profitieren</p>"
+          }
+        },
+        "question_4GMTxd": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich einen Artikel personalisieren lassen?",
+            "answer": "<p>Unserer beliebtesten Jerseys, kannst Du Dir mit Namen und Nummer personalisieren. Die Jerseys werden hier in Deutschland speziell für Dich produziert und kommen nach 2 Wochen bei Dir an.</p>"
+          }
+        },
+        "question_EQD3rB": {
+          "type": "question",
+          "settings": {
+            "title": "Wie werde ich gesponsert?",
+            "answer": "<p>Bewerbe Dich gerne für unser Sponsorship Programm. Wir freuen uns immer über talentierte und engagierte Athleten im Bereich Motocross und Mountainbike</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_pRQdhU",
+        "question_kaKfUq",
+        "question_D9i8aF",
+        "question_4GMTxd",
+        "question_EQD3rB"
+      ],
+      "settings": {
+        "show_navigation": false,
+        "image": "shopify://shop_images/street-fullface.jpg",
+        "title": "FAQ",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_wBFU9h": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "Motorradbekleidung für jeden Fahrstil entdecken",
+        "content": "<h1>Sicherheit an erster Stelle</h1><p>Bei O'Neal steht die Sicherheit unserer Kunden an oberster Stelle. Unsere Motorradbekleidung wird mit modernsten Technologien und Materialien entwickelt, um maximalen Schutz zu gewährleisten. Wir integrieren fortschrittliche <a href=\"https://www.oneal.eu/collections/motocross-protektoren\">Protektoren</a>, Schutzpolster und abriebfeste Stoffe, die den Fahrer bei einem Sturz optimal schützen. Unsere Produkte, einschließlich unserer robusten Stiefel und <a href=\"https://www.oneal.eu/collections/motocross-handschuhe\">Handschuhe</a>, werden rigorosen Tests unterzogen, um sicherzustellen, dass sie den höchsten Sicherheitsstandards entsprechen. Mit O'Neal können Sie sich darauf verlassen, dass Sie sicher und geschützt auf der Straße unterwegs sind.</p><h1>Material und Funktionen</h1><p>Die Wahl der richtigen Materialien ist entscheidend für die Qualität unserer Motorradbekleidung. O'Neal verwendet nur die besten Stoffe, darunter auch spezialisierte <a href=\"https://www.oneal.eu/collections/motocross-regenkleidung\">Regenbekleidung</a>, die sowohl langlebig als auch funktional sind. Unsere Kleidung ist mit atmungsaktiven, wasserabweisenden und winddichten Materialien ausgestattet, die den Motorradfahrer unter allen Bedingungen schützen. Zusätzlich bieten wir innovative Funktionen wie Belüftungssysteme und verstellbare Verschlüsse, die den Komfort und die Sicherheit erhöhen. Jedes Detail ist darauf ausgelegt, Ihre Fahrerfahrung zu verbessern.</p><h1>Komfort und Passform</h1><p>Komfort ist ein wesentlicher Bestandteil unserer Designphilosophie, insbesondere bei der Gestaltung der Motorradjacke. O'Neal Motorradbekleidung ist ergonomisch gestaltet, um eine perfekte Passform zu gewährleisten, die sich den Bewegungen des Fahrers anpasst, wobei der <a href=\"https://www.oneal.eu/collections/motorrad-full-face-helme\">Helm</a> auch eine harmonische Ergänzung bietet. Wir bieten eine breite Palette an Größen und Schnitten, um sicherzustellen, dass jeder Motorradfahrer die ideale Passform findet. Unsere Kleidung besteht aus leichtem und flexiblem Textil, sodass Sie sich frei und unbeschwert bewegen können, ohne auf Schutzkleidung verzichten zu müssen.</p><h1>Motorradbekleidung für jede Jahreszeit</h1><p>Unabhängig von der Jahreszeit bietet O'Neal die passende Motorradbekleidung, einschließlich spezialisierter Regenbekleidung und Handschuhe. Unsere Kollektionen umfassen sowohl isolierte Winterbekleidung als auch leichte Sommerausrüstung, die speziell entwickelt wurden, um den unterschiedlichen klimatischen Bedingungen gerecht zu werden. Mit abnehmbaren Innenfuttern und Belüftungssystemen können Sie Ihre Kleidung an wechselnde Wetterbedingungen anpassen und das ganze Jahr über komfortabel und geschützt fahren.</p><h1>Pflege und Wartung</h1><p>Die Langlebigkeit Ihrer motorradbekleidung hängt von der richtigen Pflege und Wartung ab. O'Neal bietet detaillierte Pflegeanleitungen, um sicherzustellen, dass Ihre Kleidung in bestem Zustand bleibt. Regelmäßiges Reinigen und die richtige Lagerung tragen dazu bei, die Funktionalität und das Aussehen Ihrer Ausrüstung zu erhalten. Unsere Produkte sind so konzipiert, dass sie pflegeleicht sind, damit Sie mehr Zeit auf der Straße und weniger Zeit mit der Wartung verbringen können.</p><h1>Stil und Design</h1><p>O'Neal kombiniert Funktionalität mit modernem Design, um stilvolle motorradbekleidung zu schaffen, die auf und neben dem Motorrad beeindruckt. Unsere Designer arbeiten kontinuierlich daran, die neuesten Trends und Technologien in unsere Kollektionen zu integrieren, um auch Männer- und <a href=\"https://www.oneal.eu/en/collections/frauen\">Frauen</a> spezifische Bedürfnisse, einschließlich der Auswahl der richtigen Motorradjacke und Motorradhose, anzusprechen. Mit einer Vielzahl von Farben und Designs können Sie Ihren persönlichen Stil zum Ausdruck bringen, ohne Kompromisse bei der Sicherheit einzugehen. Unsere Kleidung ist nicht nur ein Schutz, sondern auch ein Ausdruck Ihrer Individualität.</p><h1>Tipps zur Auswahl der richtigen Motorradbekleidung</h1><p>Die Wahl der richtigen Motorradbekleidung kann eine Herausforderung sein, aber mit O'Neal wird dieser Prozess vereinfacht. Achten Sie darauf, dass die schutzkleidung gut passt und den gewünschten Schutz durch Protektoren bietet. Berücksichtigen Sie die Wetterbedingungen, in denen Sie am häufigsten fahren, und wählen Sie entsprechend auch den passenden Helm und die richtigen Handschuhe aus. Investieren Sie in hochwertige Materialien und achten Sie auf zusätzliche Funktionen, die Ihren Komfort erhöhen. Lassen Sie sich von Experten beraten und probieren Sie verschiedene Modelle an, um die perfekte Ausrüstung für Ihre Bedürfnisse zu finden. Mit O'Neal sind Sie bestens gerüstet für jede Fahrt.</p><p></p><p><span style=\"text-decoration:underline\"><strong>Egal, ob du auf der Straße unterwegs bist oder die freie Natur erkundest, O’NEAL hat alles für dich.</strong></span></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "collection-banner",
+    "cp_story_icon_slider_Qw8bEQ",
+    "main",
+    "faq_NBnYxa",
+    "rich_text_wBFU9h"
+  ]
+}

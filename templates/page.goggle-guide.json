@@ -1,0 +1,732 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_F4LtbB": {
+      "type": "slideshow",
+      "blocks": {
+        "image_yQwAwX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal_2025_goggle-guide-landing-page_b-55.jpg",
+            "mobile_image": "shopify://shop_images/oneal_2025_goggle-guide-landing-page_b-55_mobile.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "rgba(0,0,0,0)",
+            "overlay_color": "rgba(0,0,0,0)",
+            "overlay_opacity": 0
+          }
+        },
+        "image_83X7D3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal_2025_goggle-guide-landing-page_b-33.jpg",
+            "mobile_image": "shopify://shop_images/oneal_2025_goggle-guide-landing-page_b-33_mobile.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "rgba(0,0,0,0)",
+            "overlay_opacity": 0
+          }
+        },
+        "image_kLCCgg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal_2025_goggle-guide-landing-page_b-22.jpg",
+            "mobile_image": "shopify://shop_images/oneal_2025_goggle-guide-landing-page_b-22_mobile.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "rgba(0,0,0,0)",
+            "overlay_opacity": 0
+          }
+        },
+        "image_7hTKjD": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal_2025_goggle-guide-landing-page_b-10.jpg",
+            "mobile_image": "shopify://shop_images/oneal_2025_goggle-guide-landing-page_b-10_mobile.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_yQwAwX",
+        "image_83X7D3",
+        "image_kLCCgg",
+        "image_7hTKjD"
+      ],
+      "settings": {
+        "activate_search_bar": false,
+        "search_bar_background": "#000000",
+        "search_bar_border": "#000000",
+        "search_bar_style": "20px",
+        "section_height": "auto",
+        "transition_type": "sweep",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_YTFe8T": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "Entdecke die neuen O'NEAL MX/MTB Brillen",
+        "title": "Performance auf höchstem Niveau",
+        "content": "<p>Drei neue Modelle, eine Mission: Maximales Sichtfeld und einfache Bedienung. Mit der B-55 und ihrer magnetischen Linsentechnologie, der B-33 sowie der B-22 mit optimaler Ventilation durch offenporige Belüftungen hast du stets einen klaren Durchblick. Dank Zubehör wie Tear-Offs und Ersatzscheiben bist du für alle Bedingungen gerüstet. Alle Modelle erfüllen die Norm EN 1938 für Motorradbrillen und übertreffen sämtliche CE- und ANSI-Normen.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_jRwVbm": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=zngbi_aGBXE",
+        "image": "shopify://shop_images/oneal_2025_goggles_B-55_cover.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_XtkdDh": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "O'NEAL B-55 Magnetic Lens Goggle",
+        "title": "Maximales Sichtfeld und schnelle Linsenwechsel",
+        "content": "<p>Die B-55 Brille mit magnetischer Linsentechnologie ermöglicht  einfachen Linsentausch für jede Bedingung. Optimaler Schutz dank kratzfestem, beschlagfreien 1,8-mm-Doppelglas mit 100% UV-Schutz. Ergonomische Passform, verstellbares 50-mm-Band mit Silikonstreifen – perfekter Komfort und Halt.<br/></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "boxed",
+        "text_width": "small",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_product_wTnrCL": {
+      "type": "featured-product",
+      "blocks": {
+        "variant_picker_dEQBEN": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "enable_block_styling": false,
+            "block_background": "#ffffff",
+            "block_border": "#000000",
+            "block_font_color": "#000000",
+            "block_background_selected": "#000000",
+            "block_border_selected": "#000000",
+            "block_font_color_selected": "#ffffff",
+            "block_border_not_available": "#000000",
+            "block_font_color_not_available": "#000000",
+            "selector_mode": "block",
+            "color_mode": "variant_image",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons_zb3Nnt": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_payment_button": false,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "variant_picker_dEQBEN",
+        "buy_buttons_zb3Nnt"
+      ],
+      "settings": {
+        "product": "oneal-b-55-goggle-cram",
+        "subheading": "",
+        "title": "",
+        "show_vendor": false,
+        "show_sku": false,
+        "show_taxes_included": false,
+        "show_product_rating": false,
+        "show_share_buttons": false,
+        "help_page": "",
+        "enable_video_autoplay": true,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "enable_image_zoom_icon": true,
+        "enable_image_zoom_click_mobile": false,
+        "enable_image_zoom_click_desktop": false,
+        "show_thumbnails_on_mobile": false,
+        "show_arrow_of_thumbnails_on_mobile": false,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "show_application_steps": false,
+        "application_steps_background": "#000000",
+        "application_steps_color": "#ffffff",
+        "font_size_application_steps": 10,
+        "application_steps_text_1": "",
+        "application_steps_text_2": "",
+        "application_steps_text_3": "",
+        "application_steps_text_4": ""
+      }
+    },
+    "featured_collections_ThUAPY": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_bfXptq": {
+          "type": "collection",
+          "settings": {
+            "collection": "b-55-lp",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_bfXptq"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h2><strong>B-55 Brillen, Zubehör und Ersatzteile</strong></h2>",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_wNzrL9": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=di4b0gH2uOE",
+        "image": "shopify://shop_images/oneal_2025_goggles_B-33_cover.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_QK6ezk": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "O'NEAL B-33 Goggle",
+        "title": "Die perfekte Brille für höchste Ansprüche!",
+        "content": "<p>Mit maximalem Sichtfeld, optimaler Belüftung und schlagfestem, kratzfestem 1,8 mm Glas bietet die B-33 Goggle herausragenden Schutz und Komfort. Das ergonomische Design sorgt für perfekten Sitz, während das verstellbare Brillenband und der dreilagig profilierte Schaumstoff für ungehinderten Komfort sorgen.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_product_RDCw6G": {
+      "type": "featured-product",
+      "blocks": {
+        "variant_picker_8M4LBh": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "enable_block_styling": false,
+            "block_background": "#ffffff",
+            "block_border": "#000000",
+            "block_font_color": "#000000",
+            "block_background_selected": "#000000",
+            "block_border_selected": "#000000",
+            "block_font_color_selected": "#ffffff",
+            "block_border_not_available": "#000000",
+            "block_font_color_not_available": "#000000",
+            "selector_mode": "block",
+            "color_mode": "variant_image",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons_wC9AVm": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_payment_button": false,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "variant_picker_8M4LBh",
+        "buy_buttons_wC9AVm"
+      ],
+      "settings": {
+        "product": "oneal-b-33-goggle-bold",
+        "subheading": "",
+        "title": "",
+        "show_vendor": false,
+        "show_sku": false,
+        "show_taxes_included": false,
+        "show_product_rating": false,
+        "show_share_buttons": false,
+        "help_page": "",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "enable_image_zoom_icon": false,
+        "enable_image_zoom_click_mobile": false,
+        "enable_image_zoom_click_desktop": false,
+        "show_thumbnails_on_mobile": false,
+        "show_arrow_of_thumbnails_on_mobile": false,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "show_application_steps": false,
+        "application_steps_background": "#000000",
+        "application_steps_color": "#ffffff",
+        "font_size_application_steps": 10,
+        "application_steps_text_1": "",
+        "application_steps_text_2": "",
+        "application_steps_text_3": "",
+        "application_steps_text_4": ""
+      }
+    },
+    "featured_collections_YqnCUH": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_Q39TCj": {
+          "type": "collection",
+          "settings": {
+            "collection": "b-22-and-b-33-lp",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_Q39TCj"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h2><strong>B-33 Brillen, Zubehör und Ersatzteile</strong></h2>",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_it7G8K": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=HzbO8uzwHgw",
+        "image": "shopify://shop_images/oneal_2025_goggles_B-22_cover.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_3CVx9R": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "O'NEAL B-22 Goggle",
+        "title": "Maximales Sichtfeld und beste Ventilation",
+        "content": "<p>Dank der offenporigen Belüftung bietet die B-22 Brille beste Atmung. Mit dem schlagfesten 1,8-mm-Glas, der Anti-Beschlag-Beschichtung und 100% UV-Schutz bist du für jede Trailsession bestens gerüstet. Der perfekte Sitz, das rutschfeste Band und austauschbare Gläser bieten dir Komfort und Schutz.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_product_AAjwkB": {
+      "type": "featured-product",
+      "blocks": {
+        "variant_picker_ApArpJ": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "enable_block_styling": false,
+            "block_background": "#ffffff",
+            "block_border": "#000000",
+            "block_font_color": "#000000",
+            "block_background_selected": "#000000",
+            "block_border_selected": "#000000",
+            "block_font_color_selected": "#ffffff",
+            "block_border_not_available": "#000000",
+            "block_font_color_not_available": "#000000",
+            "selector_mode": "block",
+            "color_mode": "variant_image",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons_kydCKH": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_payment_button": false,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "variant_picker_ApArpJ",
+        "buy_buttons_kydCKH"
+      ],
+      "settings": {
+        "product": "oneal-b-22-goggle-covert",
+        "subheading": "",
+        "title": "",
+        "show_vendor": false,
+        "show_sku": false,
+        "show_taxes_included": false,
+        "show_product_rating": false,
+        "show_share_buttons": false,
+        "help_page": "",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "enable_image_zoom_icon": false,
+        "enable_image_zoom_click_mobile": false,
+        "enable_image_zoom_click_desktop": false,
+        "show_thumbnails_on_mobile": false,
+        "show_arrow_of_thumbnails_on_mobile": false,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "show_application_steps": false,
+        "application_steps_background": "#000000",
+        "application_steps_color": "#ffffff",
+        "font_size_application_steps": 10,
+        "application_steps_text_1": "",
+        "application_steps_text_2": "",
+        "application_steps_text_3": "",
+        "application_steps_text_4": ""
+      }
+    },
+    "featured_collections_RpxRaG": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_LzkWtQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "b-22-goggles-and-equipment",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_LzkWtQ"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h2><strong>B-22 Brillen, Zubehör und Ersatzteile</strong></h2>",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_9z9R7j": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=Xzp9h58HWCU",
+        "image": "shopify://shop_images/oneal_2025_goggles_B-10_cover.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_cFfdFQ": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "O'NEAL B-10 Goggle",
+        "title": "Klassik trifft Performance!",
+        "content": "<p>MX- und MTB-Brille mit klassischem Rahmendesign, großem Sichtfeld und optimaler Belüftung. Kratzfestes Glas mit Anti-Beschlag-Beschichtung und 100% UV-Schutz. Ergonomischer Sitz, rutschfestes Band und dreilagiger Schaumstoff sorgen für Komfort, Schutz und perfekte Performance auf jeder Strecke!</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_product_AKGaad": {
+      "type": "featured-product",
+      "blocks": {
+        "variant_picker_mUq7C6": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "enable_block_styling": false,
+            "block_background": "#ffffff",
+            "block_border": "#000000",
+            "block_font_color": "#000000",
+            "block_background_selected": "#000000",
+            "block_border_selected": "#000000",
+            "block_font_color_selected": "#ffffff",
+            "block_border_not_available": "#000000",
+            "block_font_color_not_available": "#000000",
+            "selector_mode": "block",
+            "color_mode": "variant_image",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons_edVEzw": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_payment_button": true,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "variant_picker_mUq7C6",
+        "buy_buttons_edVEzw"
+      ],
+      "settings": {
+        "product": "oneal-b-10-brille-solid",
+        "subheading": "",
+        "title": "",
+        "show_vendor": false,
+        "show_sku": false,
+        "show_taxes_included": false,
+        "show_product_rating": false,
+        "show_share_buttons": false,
+        "help_page": "",
+        "enable_video_autoplay": false,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "enable_image_zoom_icon": false,
+        "enable_image_zoom_click_mobile": false,
+        "enable_image_zoom_click_desktop": false,
+        "show_thumbnails_on_mobile": false,
+        "show_arrow_of_thumbnails_on_mobile": false,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "show_application_steps": false,
+        "application_steps_background": "#000000",
+        "application_steps_color": "#ffffff",
+        "font_size_application_steps": 10,
+        "application_steps_text_1": "",
+        "application_steps_text_2": "",
+        "application_steps_text_3": "",
+        "application_steps_text_4": ""
+      }
+    },
+    "featured_collections_FVHXcA": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_WkzeDR": {
+          "type": "collection",
+          "settings": {
+            "collection": "b-10-goggle-and-parts",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_WkzeDR"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h2><strong>B-10 Brillen, Zubehör und Ersatzteile</strong></h2>",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_qypbih": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_HKXpbx": {
+          "type": "collection",
+          "settings": {
+            "collection": "b-10-youth-goggle-and-parts",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_HKXpbx"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h2><strong>B-10 Youth Brillen, Zubehör und Ersatzteile</strong></h2>",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "17177645491459ca95": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_8pJf7q": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "SRdpwy"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_8pJf7q"
+      ],
+      "settings": {
+        "include_horizontal_margins": true,
+        "include_vertical_margins": true
+      }
+    }
+  },
+  "order": [
+    "slideshow_F4LtbB",
+    "rich_text_YTFe8T",
+    "video_jRwVbm",
+    "rich_text_XtkdDh",
+    "featured_product_wTnrCL",
+    "featured_collections_ThUAPY",
+    "video_wNzrL9",
+    "rich_text_QK6ezk",
+    "featured_product_RDCw6G",
+    "featured_collections_YqnCUH",
+    "video_it7G8K",
+    "rich_text_3CVx9R",
+    "featured_product_AAjwkB",
+    "featured_collections_RpxRaG",
+    "video_9z9R7j",
+    "rich_text_cFfdFQ",
+    "featured_product_AKGaad",
+    "featured_collections_FVHXcA",
+    "featured_collections_qypbih",
+    "main",
+    "17177645491459ca95"
+  ]
+}

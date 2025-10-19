@@ -1,0 +1,585 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_cXACA4": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal-1srs-3srs-teaser-home_2024-02-26.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_E7x7AE": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -30px; margin-bottom: -50px;}"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Entdecke die Motocross-Helme 1SRS und 3SRS von O'NEAL, die für ultimative Sicherheit und Komfort entwickelt wurden. Sie verfügen über 2 ABS-Außenschalen, 2 EPS, mehrere Belüftungsöffnungen, ein Double-D-Sicherheitsverschluss und entsprechen der ECE 22.06 Sicherheitsnorm. Der 3SRS verfügt über einen Quin Smart Safety Sensor, ein abnehmbares E.Q.R.S.-Wangenpolster, abbrechbare Visierschrauben und eine optionale GoPro®-Halterung. </p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_HGCWVh": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_TWb4gh": {
+          "type": "collection",
+          "settings": {
+            "collection": "3srs-helmets",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_TWb4gh"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "3SRS",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_QxdBm6": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://youtu.be/yFeduahqfEU",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_4YbcXz": {
+      "type": "multi-column",
+      "blocks": {
+        "item_DPkEhF": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "1",
+            "content": "<p>Helm mit 2 Außenschalen und 2 EPS für erhöhte Sicherheit und perfekten Sitz</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_pWKh8a": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "2",
+            "content": "<p>Lasergeschnittene, vorgeformte Schaumstoffwangen für eine optimale Passform. Schweißabsorbierendes Komfort-Innenfutter, herausnehmbar und waschbar</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_t7RDQD": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "3",
+            "content": "<p>Einfaches und schnelles Entfernen der Wangenpolster mit dem E.Q.R.S.-System mit Notfallgurten</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_ra3CHj": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "4",
+            "content": "<p>Doppel-D-Sicherheitsverschluss mit einfacher Gurtverstellung für eine perfekte individuelle Passform</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_mrQqLx": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "5",
+            "content": "<p>QUIN READY (Pro Smart Sensor mit automatischer Crash-Erkennung, Notrufzentrale und vielem mehr</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_4GccwK": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "6",
+            "content": "<p>Mehrere Lüftungsöffnungen für optimale Belüftung und Kühlung</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_8jrxHV": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "7",
+            "content": "<p>Erfüllt die neuen ECE 22.06 Testnormen für mehr Sicherheit</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_fRRWdj": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "8",
+            "content": "<p>Die Schale ist aus hochwertigem ABS gefertigt</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_7iUFRx": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "9",
+            "content": "<p>Die Brille sitzt sicher auf dem Ridge auf der Rückseite der Schale</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_fDEcdJ": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "10",
+            "content": "<p>Airflaps™ kompatibel und GoPro® Halterung als optionales Ersatzteil erhältlich</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_DPkEhF",
+        "item_pWKh8a",
+        "item_t7RDQD",
+        "item_ra3CHj",
+        "item_mrQqLx",
+        "item_4GccwK",
+        "item_8jrxHV",
+        "item_fRRWdj",
+        "item_7iUFRx",
+        "item_fDEcdJ"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": true,
+        "subheading": "",
+        "title": "",
+        "content": "<p>10 GRÜNDE, WARUM DU DEN 3SRS HELM WÄHLEN SOLLTEST:</p>",
+        "column_alignment": "center",
+        "mobile_item_size": "medium",
+        "desktop_item_size": "medium",
+        "spacing": "normal",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_3e4fXX": {
+      "type": "gallery",
+      "blocks": {
+        "image_PdFUxN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-3srs-helmet-moods_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_cT76en": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-3srs-helmet-moods_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_Ptw3aw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-3srs-helmet-moods_03.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_PdFUxN",
+        "image_cT76en",
+        "image_Ptw3aw"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_wmdRQK": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_mDxiG9": {
+          "type": "collection",
+          "settings": {
+            "collection": "1srs-helmets",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_mDxiG9"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "1SRS",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_mNxmW7": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://youtu.be/QiTZoPhk_Qg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_3pyGAF": {
+      "type": "gallery",
+      "blocks": {
+        "image_fhkHA8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-1srs-helmet-moods_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_M4VxGy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-1srs-helmet-moods_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_Yc4z9m": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-1srs-helmet-moods_03.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_fhkHA8",
+        "image_M4VxGy",
+        "image_Yc4z9m"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_CYRmER": {
+      "type": "multi-column",
+      "blocks": {
+        "item_fNB7qE": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "1",
+            "content": "<p>Helm mit 2 Außenschalen und 2 EPS für erhöhte Sicherheit und perfekten Sitz</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_CAgUxY": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "2",
+            "content": "<p>Gepolstertes Komfort-Innenfutter, herausnehmbar, schweißabsorbierend und waschbar</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_JRcC9G": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "3",
+            "content": "<p>Doppel-D-Sicherheitsverschluss mit einfacher Gurtverstellung für eine perfekte individuelle Passform</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_8EEYFg": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "5",
+            "content": "<p>Mehrere Lüftungsöffnungen für optimale Belüftung und Kühlung</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_cLV7dp": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "6",
+            "content": "<p>Erfüllt die neuen ECE 22.06 Prüfstandards für mehr Sicherheit</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_qxFghA": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "7",
+            "content": "<p>Die Schale ist aus hochwertigem ABS gefertigt</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_wFb3wp": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "8",
+            "content": "<p>Airflaps™ kompatibel</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_fNB7qE",
+        "item_CAgUxY",
+        "item_JRcC9G",
+        "item_8EEYFg",
+        "item_cLV7dp",
+        "item_qxFghA",
+        "item_wFb3wp"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": true,
+        "subheading": "",
+        "title": "",
+        "content": "<p>8 GRÜNDE, WARUM DU DEN 1SRS HELM WÄHLEN SOLLTEST:</p>",
+        "column_alignment": "center",
+        "mobile_item_size": "medium",
+        "desktop_item_size": "medium",
+        "spacing": "normal",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_9UPU68": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_xz984U": {
+          "type": "collection",
+          "settings": {
+            "collection": "1srs-3srs_produktkampagne_feautedproducts",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_xz984U"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>VERVOLLSTÄNDIGE DEINEN LOOK:</p>",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "image_with_text_overlay_cXACA4",
+    "rich_text_E7x7AE",
+    "featured_collections_HGCWVh",
+    "video_QxdBm6",
+    "multi_column_4YbcXz",
+    "gallery_3e4fXX",
+    "featured_collections_wmdRQK",
+    "video_mNxmW7",
+    "gallery_3pyGAF",
+    "multi_column_CYRmER",
+    "featured_collections_9UPU68"
+  ]
+}

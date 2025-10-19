@@ -1,0 +1,389 @@
+<div class="container">
+  
+  <div class="page-header__text-wrapper text-container">
+        {% if section.settings.title != blank %}
+        <h1 class="heading h2">{{ section.settings.title | escape }}</h1>
+        {% endif %}
+        {% if section.settings.content != blank %}
+          {{ section.settings.content }}
+        {% endif %}
+      </div>
+
+
+
+ <div class="page-content page-content--small">
+ {%- assign newsletter_id = 'newsletter-' | append: section.id -%}
+
+{% form 'customer', class: 'newsletter-form' %}
+  
+    <!-- <input name="return_to" type="hidden" value="/pages/thank-you">  -->
+
+    {%- if form.errors -%}
+                    <div class="banner banner--error form__banner" id="login-form-error">
+                      <span class="banner__ribbon">{% render 'icon' with 'form-error' %}</span>
+                      <div class="banner__content">{{ form.errors | default_errors }}</div>
+                    </div>
+                  {%- endif -%}
+     
+    {%- if form.posted_successfully? -%}
+            <script>
+              window.addEventListener('DOMContentLoaded', () => {
+                if (history.scrollRestoration) {
+                  history.scrollRestoration = 'manual'; // Prevent the browser to scroll on captcha page
+                }
+
+                document.getElementById('shopify-section-{{ section.id }}').scrollIntoView();
+              });
+            </script>
+
+            <div class="form__banner banner banner--success">
+              <span class="banner__ribbon">{% render 'icon' with 'form-success' %}</span>
+              {{ section.settings.thank_you_text }}
+            </div>
+          {%- else -%}
+            {%- if form.errors -%}
+              <div class="form__banner banner banner--error">
+                <span class="banner__ribbon">{% render 'icon' with 'form-error' %}</span>
+                <p class="banner__content">Not {% comment %}{{ form.errors.messages['email'] }}{% endcomment %}</p>
+              </div>
+            {%- endif -%}
+
+    
+    <div class="input">
+       <input
+        type="email"
+        id="emailInput"
+        class="input__field"
+        name="contact[note][Second Email]"
+        required="required"
+        autocomplete="email"
+        {% if form.errors contains 'email' %}
+          aria-invalid="true" aria-describedby="register-form-error"
+        {% endif %}
+      >
+      <label for="emailInput" class="input__label">{{ section.settings.first_filed_label }}</label>
+      
+    </div>
+
+    
+    <div class="input">
+      {% if section.settings.fixed_tag_for_the_customer %}
+      <input type="text" name="contact[tags]" class="input__field fixed_val" value="{{ section.settings.fixed_tag_value | handleize }}">
+      <input type="hidden" name="contact[context]" value="{{ newsletter_id }}">
+      {% else %}
+      <input type="text" name="contact[tags]" class="input__field" id="tagInput" value="">
+      <label for="contact[tags]" class="input__label">{{ section.settings.second_filed_label | escape }}</label>
+      <input type="hidden" name="contact[context]" value="{{ newsletter_id }}">
+      
+      {% endif %}
+    </div>
+    
+
+    {% unless section.settings.hide_filed %}
+    <div class="input">
+      <input
+        type="email"
+        id="thirdInput"
+        class="input__field"
+        name="contact[email]"
+        required="required"
+        autocomplete="email"
+        {% if form.errors contains 'email' %}
+          aria-invalid="true" aria-describedby="register-form-error"
+        {% endif %}
+      >
+      <label for="contact[email]" class="input__label">{{ section.settings.third_filed_label }}</label>
+      
+    </div>
+    {% endunless %}
+
+    <div id="message" class="message"></div>
+
+
+    <span is="loader-button" class="form__submit button button--primary button--full" id="custom_message"> {{ section.settings.button_label | escape }}</span>
+      
+    <button type="submit" is="loader-button" id="loader-button" class="form__submit button button--primary button--full" style="display: none;">
+     {{ section.settings.button_label | escape }}
+    </button>
+      
+   
+  {%- endif -%}
+  {%- endform -%}
+
+
+
+
+   
+
+   
+</div>
+</div>
+
+<style>
+section.customer.tag .input label.input__label {
+    background-color: transparent;
+}
+section.customer.tag .input.password {
+    display: none;
+}
+section.customer.tag .input input:focus-within + label.input__label,
+section.customer.tag .is-filled~.input__label{
+    background-color: #000 !important;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 13px;
+    line-height: 14px;
+    margin-top: -2px;
+}
+section.customer.tag .page-header__text-wrapper.text-container {
+    text-align: center;
+}
+input.input__field.fixed_val {
+    pointer-events: none;
+}
+.form__banner.banner.banner--success p {
+    margin-top: 0;
+}
+.message {
+  margin-top: 10px;
+  font-weight: bold;
+}
+.success {
+   color: green;
+}
+.error {
+  color: red;
+}
+</style>
+<script>
+// var inputs = document.querySelectorAll('section.customer.tag .input input');
+// inputs.forEach(function(input) {
+//     if (input.value !== '') {
+//         console.log(input.value);
+//         input.classList.add('is-filled');
+//     }
+// });
+window.addEventListener('pageshow', function(event) {
+    // Your code here
+    var inputs = document.querySelectorAll('section.customer.tag .input input');
+    inputs.forEach(function(input) {
+        if (input.value !== '') {
+            console.log(input.value);
+            input.classList.add('is-filled');
+        }
+    });
+});
+
+ 
+ 
+
+// document.addEventListener('DOMContentLoaded', function() {
+//     // const clubs = [
+//     //     {
+//     //         "club_tag": "Club30-Hamburg",
+//     //         "email_adresse_clubinhaber": "lukas@psy-commerce.de"
+//     //     },
+//     //     {
+//     //         "club_tag": "Club40-Test",
+//     //         "email_adresse_clubinhaber": "test@psy-commerce.de"
+//     //     }
+//     // ];
+//     var clubs = {{shop.metaobjects.club_sponsoring.values | json}};
+//     console.log("---- Metaobjects Start Data------")
+//     console.log(clubs);
+//     console.log("---- Metaobjects End Data------")
+
+
+//     const emailInput = document.getElementById('emailInput');
+//     const tagInput = document.getElementById('tagInput');
+//     const thirdInput = document.getElementById('thirdInput'); // Assuming you have a third input field
+//     const messageElement = document.getElementById('message');
+
+//     emailInput.addEventListener('input', validateRegistration);
+//     tagInput.addEventListener('input', validateRegistration);
+//     thirdInput.addEventListener('input', validateRegistration); // Add event listener for third input
+
+//     function validateRegistration() {
+//         const enteredEmail = emailInput.value.trim().toLowerCase();
+//         const enteredTag = tagInput.value.trim();
+//         const enteredThird = thirdInput.value.trim();
+
+//         // Check if both emailInput and tagInput have values entered
+//         if (enteredEmail !== '' && enteredTag !== '') {
+//             // Check if entered email and tag match in the clubs array
+//             const foundClub = clubs.find(club =>
+//                 club.email_adresse_clubinhaber.toLowerCase() === enteredEmail &&
+//                 club.club_tag === enteredTag
+//             );
+
+//             // Display message based on foundClub
+//             if (foundClub) {
+//                 showMessage('Registration successful!', 'success');
+//                 $('button#loader-button').show();
+//                 //$('button#loader-button').attr('disabled', 'disabled');
+//             } else {
+//                 showMessage('Registration failed. Please check your Club email and tag.', 'error');
+//                 $('button#loader-button').hide();
+//                 //$('button#loader-button').removeAttr('disabled');
+//             }
+//         }
+//     }
+
+  
+//     function showMessage(message, type) {
+//         messageElement.innerText = message;
+//         messageElement.className = `message ${type}`;
+//     }
+
+   
+  
+// });
+
+
+document.addEventListener('DOMContentLoaded', function() {
+    var clubs = {{shop.metaobjects.club_sponsoring.values | json}};
+    console.log("---- Metaobjects Start Data------")
+    console.log(clubs);
+    console.log("---- Metaobjects End Data------")
+
+    const emailInput = document.getElementById('emailInput');
+    const tagInput = document.getElementById('tagInput');
+    const thirdInput = document.getElementById('thirdInput'); // Assuming you have a third input field
+    const messageElement = document.getElementById('message');
+    const loaderButton = document.getElementById('custom_message');
+      const otherButton = document.getElementById('loader-button');
+
+    emailInput.addEventListener('input', validateRegistration);
+    tagInput.addEventListener('input', validateRegistration);
+    thirdInput.addEventListener('input', validateRegistration); // Add event listener for third input
+
+    loaderButton.addEventListener('click', function(event) {
+        event.preventDefault(); // Prevent default form submission behavior
+
+        // Validate inputs
+        validateRegistration();
+
+        // You can optionally submit the form if validation passes
+        // Example:
+        // if (validateRegistration()) {
+        //     event.target.closest('form').submit();
+        // }
+    });
+
+    function validateRegistration() {
+        const enteredEmail = emailInput.value.trim().toLowerCase();
+        const enteredTag = tagInput.value.trim();
+        const enteredThird = thirdInput.value.trim();
+
+        // Check if both emailInput and tagInput have values entered
+        if (enteredEmail !== '' && enteredTag !== '') {
+            // Check if entered email and tag match in the clubs array
+            const foundClub = clubs.find(club =>
+                club.email_adresse_clubinhaber.toLowerCase() === enteredEmail &&
+                club.club_tag === enteredTag
+            );
+
+            // Display message based on foundClub
+            if (foundClub) {
+               // showMessage('Registration successful!', 'success');
+               // loaderButton.style.display = 'block'; // Show the loader button
+              //  loaderButton.removeAttribute('disabled'); // Enable the loader button
+               // return true; // Return true for validation success
+
+              if (otherButton) {
+                    otherButton.click(); // Simulate click event on otherButton
+                }
+              
+            } else {
+                showMessage('Registration failed. Please check your Club email and tag.', 'error');
+                loaderButton.style.display = 'none'; // Hide the loader button
+                loaderButton.setAttribute('disabled', 'disabled'); // Disable the loader button
+                return false; // Return false for validation failure
+            }
+        } else {
+            showMessage('', ''); // Clear any existing message
+            loaderButton.style.display = 'none'; // Hide the loader button
+            loaderButton.setAttribute('disabled', 'disabled'); // Disable the loader button
+            return false; // Return false if inputs are empty
+        }
+    }
+
+    function showMessage(message, type) {
+        messageElement.innerText = message;
+        messageElement.className = `message ${type}`;
+    }
+});
+
+
+</script>
+{% schema %}
+{
+  "name": "Club Customers",
+  "tag": "section",
+  "class": "customer tag",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Title",
+      "id": "title"
+    },
+    {
+      "type": "richtext",
+      "label": "Content",
+      "id": "content"
+    },
+    {
+      "type": "text",
+      "label": "First Filed Label",
+      "id": "first_filed_label"
+    },
+    {
+      "type": "text",
+      "label": "Second Filed Label",
+      "id": "second_filed_label"
+    },
+    {
+      "type": "checkbox",
+      "label": "Second Filed Fixed tag for the customer",
+      "id": "fixed_tag_for_the_customer"
+    },
+    {
+      "type": "text",
+      "label": "Fixed Tag Value",
+      "id": "fixed_tag_value"
+    },
+    {
+      "type": "checkbox",
+      "label": "Hide the third filed",
+      "id": "hide_filed"
+    },
+    {
+      "type": "text",
+      "label": "Third Filed Label",
+      "id": "third_filed_label"
+    },
+    {
+      "type": "text",
+      "label": "Button Label",
+      "id": "button_label"
+    },
+    {
+      "type": "richtext",
+      "label": "Thank you text",
+      "id": "thank_you_text"
+    }
+  ],
+  "blocks": [],
+  "presets": [
+    {
+      "name": "Club Customers"
+    }
+  ]
+}
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

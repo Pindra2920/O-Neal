@@ -1,0 +1,33 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "collection.motocross-helme.json",
+  "context": {
+    "market": "de"
+  },
+  "sections": {
+    "rich_text_wBFU9h": {
+      "settings": {
+        "title": "Unsere Motocross Helme",
+        "content": "<h1>Entdecke die Welt der O'NEAL Motocross-Helme</h1><p>Entdecke die Welt der Motocross-Helme mit unserer beeindruckenden Auswahl, die dich bei jedem off-road Einsatz und auf der Strecke mit maximaler Sicherheit und Zuverlässigkeit schützt. Unsere Helme sind nicht nur ein Schutzschild, sondern ein Statement, das Komfort und Stil vereint. Hergestellt aus den hochwertigsten Materialien und mit modernster Technologie ausgestattet, bieten sie maximalen Schutz und optimale Belüftung, damit du dich voll und ganz auf dein Abenteuer konzentrieren kannst.</p><h2>Vielfalt an Designs und Farben</h2><p>Unsere Kollektion umfasst eine Vielzahl von Designs, Farben und Grafiken, die deinen persönlichen Stil unterstreichen. Ob du gerade erst in die aufregende Welt des Motocross einsteigst, ein erfahrener Profi oder ein Enduro-Fahrer mit einem speziellen Fokus auf off-road Einsatz bist, wir haben den perfekten Crosshelm für jede Fahrerklasse. Lass dich von der Vielfalt inspirieren und finde den Helm mit dem passenden Visier, der nicht nur deinen Kopf schützt und deine Persönlichkeit unterstreicht, sondern auch die Passform optimieren kann, um höchsten Komfort zu bieten und Kopfverletzungen vermeiden zu können.</p><h2>Innovative Technologien für maximalen Schutz</h2><p>Unsere Helme sind mit innovativen Technologien ausgestattet, die den Schutz auf ein neues Level heben. Dazu gehört die bahnbrechende <a href=\"https://www.quin.design/\" title=\"https://www.quin.design/\">Quin-Technologie</a>, die in der Lage ist, bei einem Unfall automatisch Notfalldienste zu benachrichtigen. Diese intelligente Technologie sorgt dafür, dass du jederzeit sicher unterwegs bist und im Ernstfall schnell Hilfe erhältst. Mit solchen fortschrittlichen Features setzen wir neue Maßstäbe in der Sicherheit und bieten dir das Vertrauen, das du auf der Strecke brauchst.</p><h2>Erlebe den O’NEAL Unterschied</h2><p>Erlebe den O’NEAL Unterschied in Sachen Schutz und Stil. Unsere Helme sind mehr als nur Ausrüstung – sie sind ein Ausdruck deiner Leidenschaft und deines Mutes. Stöbere noch heute in unserer Kollektion und finde den Helm, der dich auf deinem nächsten Abenteuer begleitet.</p><p>Entdecke auch unsere <a href=\"https://www.oneal.eu/collections/motocross-jerseys\">Jerseys</a>, <a href=\"https://www.oneal.eu/collections/motocross-stiefel\">Boots</a> und <a href=\"https://www.oneal.eu/collections/motocross-protektoren\">Protektoren</a>, um dein Motocross-Erlebnis komplett zu machen. Mit der richtigen Ausrüstung bist du bestens gerüstet, um jede Herausforderung mit Stil und Sicherheit zu meistern. Entdecke die Welt der Motocross-Helme</p><p>Entdecke die Welt der Motocross-Helme mit unserer beeindruckenden Auswahl, die dich auf der Strecke sicher und zuverlässig schützt. Unsere Helme sind nicht nur ein Schutzschild, sondern ein Statement. Hergestellt aus den hochwertigsten Materialien und mit modernster Technologie ausgestattet, bieten sie maximalen Schutz und optimale Belüftung, damit du dich voll und ganz auf dein Abenteuer konzentrieren kannst.</p>",
+        "background_type": "full_width"
+      },
+      "blocks": {}
+    }
+  },
+  "order": [
+    "collection-banner",
+    "cp_story_icon_slider_Qw8bEQ",
+    "main",
+    "faq_NBnYxa",
+    "rich_text_wBFU9h",
+    "1724662617bf434ea4"
+  ]
+}

@@ -1,0 +1,828 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "slideshow_t97kNr": {
+      "type": "slideshow",
+      "blocks": {
+        "image_ej3jbm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025-landing-page-banner_453d1ec4-efe2-41db-89d9-ce0e167883eb.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_NWege7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025-landing-page-banner_02_78426446-99b7-42ee-bbdb-da1e55dc869e.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "rgba(0,0,0,0)",
+            "overlay_opacity": 0
+          }
+        },
+        "image_rwPfTm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025-landing-page-banner_03_eda142fd-af45-48dd-81bf-716280c6d703.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "rgba(0,0,0,0)",
+            "overlay_opacity": 0
+          }
+        },
+        "image_QjQKiV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025-landing-page-banner_04_5f64eda7-434e-4c0b-bd13-c84111eb93be.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_ej3jbm",
+        "image_NWege7",
+        "image_rwPfTm",
+        "image_QjQKiV"
+      ],
+      "settings": {
+        "activate_search_bar": false,
+        "search_bar_background": "#000000",
+        "search_bar_border": "#000000",
+        "search_bar_style": "20px",
+        "section_height": "auto",
+        "transition_type": "fade",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_BYiVya": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -30px; margin-bottom: -20px;}"
+      ],
+      "settings": {
+        "subheading": "Bereit für den nächsten Ride?",
+        "title": "O'NEAL 2025 MX Kollektion",
+        "content": "<p>Check die brandneue O'NEAL 2025 MX Kollektion! Mit komplett neu entwickelten Goggles, frischen Designs und angesagten Farben. Wir pushen ständig weiter, um dir das Beste an Style, Innovation und Performance zu liefern. </p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_dzbHN6": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_tFHt8A": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025-look-banner_prodigy_desktop.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mx-2025-look-banner_prodigy_mobile.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-10srs-carbon-helm-prodigy",
+            "product_1_horizontal_position": 39,
+            "product_1_vertical_position": 13,
+            "product_1_horizontal_position_mobile": 23,
+            "product_1_vertical_position_mobile": 13,
+            "product_2": "oneal-prodigy-jersey-five-four",
+            "product_2_horizontal_position": 33,
+            "product_2_vertical_position": 41,
+            "product_2_horizontal_position_mobile": 20,
+            "product_2_vertical_position_mobile": 41,
+            "product_3": "oneal-prodigy-hose-five-four",
+            "product_3_horizontal_position": 47,
+            "product_3_vertical_position": 71,
+            "product_3_horizontal_position_mobile": 36,
+            "product_3_vertical_position_mobile": 62
+          }
+        }
+      },
+      "block_order": [
+        "look_tFHt8A"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_EiAAJL": {
+      "type": "gallery",
+      "blocks": {
+        "image_MnakfT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_prodigy-moods-square_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_BAfHxD": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_prodigy-moods-square_03.jpg",
+            "caption": ""
+          }
+        },
+        "image_6emFAe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_prodigy-moods-square_01.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_MnakfT",
+        "image_BAfHxD",
+        "image_6emFAe"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_6xVwaM": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_JcNGfN": {
+          "type": "collection",
+          "settings": {
+            "collection": "oneal-prodigy-2025-collection",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_JcNGfN"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_UVraAK": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_4xa8D7": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025-look-banner_hardwear.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mx-2025-look-banner_hardwear_mobile.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-5srs-polyacrylite-helm-spike-1",
+            "product_1_horizontal_position": 61,
+            "product_1_vertical_position": 7,
+            "product_1_horizontal_position_mobile": 60,
+            "product_1_vertical_position_mobile": 19,
+            "product_2": "oneal-hardwear-air-jersey-slam-2",
+            "product_2_horizontal_position": 56,
+            "product_2_vertical_position": 41,
+            "product_2_horizontal_position_mobile": 56,
+            "product_2_vertical_position_mobile": 41,
+            "product_3": "oneal-hardwear-air-pants-slam-4",
+            "product_3_horizontal_position": 52,
+            "product_3_vertical_position": 64,
+            "product_3_horizontal_position_mobile": 51,
+            "product_3_vertical_position_mobile": 57
+          }
+        }
+      },
+      "block_order": [
+        "look_4xa8D7"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_Ef7URF": {
+      "type": "gallery",
+      "blocks": {
+        "image_4PabrE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_hardwear-moods-square_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_QWLNzN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_hardwear-moods-square_03.jpg",
+            "caption": ""
+          }
+        },
+        "image_TwBHyg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_hardwear-moods-square_02.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_4PabrE",
+        "image_QWLNzN",
+        "image_TwBHyg"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_bjk4HU": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_FQJWf7": {
+          "type": "collection",
+          "settings": {
+            "collection": "oneal-hardwear-2025-collection",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_FQJWf7"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_mydEwF": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_wBn8UK": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025-look-banner_mayhem_desktop.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mx-2025-look-banner_mayhem-hexx_mobile.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-5srs-polyacrylite-helm-spike-1",
+            "product_1_horizontal_position": 30,
+            "product_1_vertical_position": 13,
+            "product_1_horizontal_position_mobile": 16,
+            "product_1_vertical_position_mobile": 17,
+            "product_2": "oneal-mayhem-jersey-hexx-9",
+            "product_2_horizontal_position": 39,
+            "product_2_vertical_position": 33,
+            "product_2_horizontal_position_mobile": 30,
+            "product_2_vertical_position_mobile": 36,
+            "product_3": "oneal-mayhem-hose-hexx-9",
+            "product_3_horizontal_position": 47,
+            "product_3_vertical_position": 44,
+            "product_3_horizontal_position_mobile": 46,
+            "product_3_vertical_position_mobile": 40
+          }
+        }
+      },
+      "block_order": [
+        "look_wBn8UK"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_q8Whw9": {
+      "type": "gallery",
+      "blocks": {
+        "image_JPKVHe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_mayhem-hexx-moods-square_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_Gwecnh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_mayhem-hexx-moods-square_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_CWCDty": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_mayhem-hexx-moods-square_03.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_JPKVHe",
+        "image_Gwecnh",
+        "image_CWCDty"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_kKY3fR": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_y8Y7tq": {
+          "type": "collection",
+          "settings": {
+            "collection": "oneal-mayhem-2025-collection",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_y8Y7tq"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_mtcftW": {
+      "type": "shop-the-look",
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "shop_the_look_PNBYTr": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_cKHDTK": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025-look-banner_element-shocker_desktop.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mx-2025-look-banner_element-shocker_mobile.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-3srs-helm-solid-2",
+            "product_1_horizontal_position": 10,
+            "product_1_vertical_position": 24,
+            "product_1_horizontal_position_mobile": 9,
+            "product_1_vertical_position_mobile": 22,
+            "product_2": "oneal-element-jersey-shocker-3",
+            "product_2_horizontal_position": 25,
+            "product_2_vertical_position": 39,
+            "product_2_horizontal_position_mobile": 24,
+            "product_2_vertical_position_mobile": 31,
+            "product_3": "oneal-element-hose-shocker-3",
+            "product_3_horizontal_position": 41,
+            "product_3_vertical_position": 36,
+            "product_3_horizontal_position_mobile": 42,
+            "product_3_vertical_position_mobile": 31
+          }
+        }
+      },
+      "block_order": [
+        "look_cKHDTK"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_BifLJb": {
+      "type": "gallery",
+      "blocks": {
+        "image_3VaXbq": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_element-shocker-moods-square_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_7mtbyP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_element-shocker-moods-square_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_ahcDVH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_element-shocker-moods-square_03.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_3VaXbq",
+        "image_7mtbyP",
+        "image_ahcDVH"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_kpfAMf": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_474hmg": {
+          "type": "collection",
+          "settings": {
+            "collection": "oneal-element-shocker-2025-collection",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_474hmg"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_k9HVwb": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_E3PWaB": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025-look-banner_element-static_desktop.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mx-2025-look-banner_element-static_mobile.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-3srs-helm-static",
+            "product_1_horizontal_position": 22,
+            "product_1_vertical_position": 13,
+            "product_1_horizontal_position_mobile": 15,
+            "product_1_vertical_position_mobile": 22,
+            "product_2": "oneal-element-jersey-static-1",
+            "product_2_horizontal_position": 25,
+            "product_2_vertical_position": 38,
+            "product_2_horizontal_position_mobile": 20,
+            "product_2_vertical_position_mobile": 42,
+            "product_3": "oneal-element-hose-static-1",
+            "product_3_horizontal_position": 41,
+            "product_3_vertical_position": 44,
+            "product_3_horizontal_position_mobile": 37,
+            "product_3_vertical_position_mobile": 45
+          }
+        }
+      },
+      "block_order": [
+        "look_E3PWaB"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_ExMCQi": {
+      "type": "gallery",
+      "blocks": {
+        "image_BnUkAE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_element-static-moods-square_03.jpg",
+            "caption": ""
+          }
+        },
+        "image_Ue88QQ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_element-static-moods-square_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_kgR4hF": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_element-static-moods-square_02.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_BnUkAE",
+        "image_Ue88QQ",
+        "image_kgR4hF"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_bgW6Ma": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_3C3YJc": {
+          "type": "collection",
+          "settings": {
+            "collection": "oneal-element-static-2025-collection",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_3C3YJc"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_C4Ddba": {
+      "type": "shop-the-look",
+      "blocks": {
+        "look_UQDaBV": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025-look-banner_element-racewear_desktop.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mx-2025-look-banner_element-racewear_mobile.jpg",
+            "dot_type": "normal",
+            "product_1": "oneal-3srs-helm-attack-1",
+            "product_1_horizontal_position": 55,
+            "product_1_vertical_position": 8,
+            "product_1_horizontal_position_mobile": 72,
+            "product_1_vertical_position_mobile": 10,
+            "product_2": "oneal-element-jersey-racewear-9",
+            "product_2_horizontal_position": 50,
+            "product_2_vertical_position": 28,
+            "product_2_horizontal_position_mobile": 64,
+            "product_2_vertical_position_mobile": 29,
+            "product_3": "oneal-element-hose-racewear-9",
+            "product_3_horizontal_position": 38,
+            "product_3_vertical_position": 38,
+            "product_3_horizontal_position_mobile": 43,
+            "product_3_vertical_position_mobile": 40
+          }
+        }
+      },
+      "block_order": [
+        "look_UQDaBV"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_iDDYpd": {
+      "type": "gallery",
+      "blocks": {
+        "image_GPrCJd": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_element-racewear-moods-square_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_8rCVjd": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_element-racewear-moods-square_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_rtrC4L": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2025_element-racewear-moods-square_03.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_GPrCJd",
+        "image_8rCVjd",
+        "image_rtrC4L"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_tBYxJ9": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_QdL8Yg": {
+          "type": "collection",
+          "settings": {
+            "collection": "oneal-element-racewear-2025-collection",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_QdL8Yg"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_j37dLH": {
+      "type": "shop-the-look",
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "video_pCMR8d": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=C3sxjuqtlHk",
+        "image": "shopify://shop_images/oneal-mx-2025-key-visual-video.jpg",
+        "background_type": "full_width",
+        "video_size": "auto",
+        "autoplay": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "slideshow_t97kNr",
+    "rich_text_BYiVya",
+    "shop_the_look_dzbHN6",
+    "gallery_EiAAJL",
+    "featured_collections_6xVwaM",
+    "shop_the_look_UVraAK",
+    "gallery_Ef7URF",
+    "featured_collections_bjk4HU",
+    "shop_the_look_mydEwF",
+    "gallery_q8Whw9",
+    "featured_collections_kKY3fR",
+    "shop_the_look_mtcftW",
+    "shop_the_look_PNBYTr",
+    "gallery_BifLJb",
+    "featured_collections_kpfAMf",
+    "shop_the_look_k9HVwb",
+    "gallery_ExMCQi",
+    "featured_collections_bgW6Ma",
+    "shop_the_look_C4Ddba",
+    "gallery_iDDYpd",
+    "featured_collections_tBYxJ9",
+    "shop_the_look_j37dLH",
+    "video_pCMR8d"
+  ]
+}

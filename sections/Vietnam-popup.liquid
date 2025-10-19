@@ -1,0 +1,186 @@
+{% if section.settings.enable %}
+{% if localization.country.name == "Vietnam" %}
+   <div id="uniqueOverlay" class="unique-overlay"></div>
+    <div id="uniquePopup" class="unique-popup">
+        <button id="uniqueCloseBtn" class="unique-close-btn">  {%- render 'icon' with 'close' -%}</button>
+        <div class="unique-content">
+              {%- if section.settings.title != blank -%}
+            <h2 style="color:{{ section.settings.text-color }}" class="heading h5">{{ section.settings.title | escape }}</h2>
+          {%- endif -%}
+
+          {%- if section.settings.content != blank -%}
+           <div style="color:{{ section.settings.text-color }}" class="content-vietnam"> {{- section.settings.content -}}</div>
+          {%- endif -%}
+
+          {% if section.settings.buttonlink or section.settings.buttontitle %}
+              <button style="color:{{ section.settings.button_text_color }};background:{{ section.settings.button_background }}" type="submit" is="loader-button" class="button button--primary button--full"><a href="{{ section.settings.buttonlink }}">{{ section.settings.buttontitle }}</a></button>
+          {% endif %}
+        </div>
+    </div>
+    
+    <script>
+ $(document).ready(function() {
+    const $overlay = $('#uniqueOverlay');
+    const $popup = $('#uniquePopup');
+    const $closeBtn = $('#uniqueCloseBtn');
+
+    // Function to show the popup
+    function showPopup() {
+       setTimeout(function() {
+         $("html").addClass("lock-all")
+        $overlay.show();
+        $popup.show();
+          }, {{section.settings.apparition_delay | times:1000}});
+    }
+
+    // Function to hide the popup
+    function hidePopup() {
+       $("html").removeClass("lock-all")
+        $overlay.hide();
+        $popup.hide();
+    }
+
+    // Check if it's the user's first visit
+    if (!localStorage.getItem('firstVisitShown')) {
+      
+        showPopup();
+        localStorage.setItem('firstVisitShown', 'true');
+    }
+
+    // Close button click event
+    $closeBtn.on('click', hidePopup);
+
+    // Click outside popup to close
+    $overlay.on('click', hidePopup);
+});
+
+
+  
+    </script>
+
+
+<style>
+
+.unique-popup button.button.button--primary.button--full {
+    width: max-content;
+    padding: 0px 7%;
+}
+.unique-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+}
+
+.unique-popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 20px;
+    z-index: 1001;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+   
+}
+
+.unique-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.unique-content {
+    text-align: center;
+}
+
+</style>
+  {% endif %}
+  {% endif %}
+
+{% schema %}
+{
+  "name": "vietnam popup",
+  "class": "shopify-section-vitnam",
+  "settings": [
+
+
+    
+    {
+      "type": "checkbox",
+      "id": "enable",
+      "label": "Enable",
+      "default": false
+    },
+    {
+      "type": "range",
+      "id": "apparition_delay",
+      "min": 0,
+      "max": 15,
+      "step": 1,
+      "unit": "sec",
+      "label": "Delay until the popup appears",
+      "default": 5
+    },
+ 
+   
+ 
+   
+ 
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "vietnam popup"
+    },
+    {
+      "type": "richtext",
+      "id": "content",
+      "label": "Text",
+      "default": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>"
+    },
+     {
+      "type": "text",
+      "id": "buttontitle",
+      "label": "button title",
+      "default": "button"
+    },
+     {
+      "type": "url",
+      "id": "buttonlink",
+      "label": "button link"
+    
+    },
+      {
+      "type": "color",
+      "id": "text-color",
+      "label": "text-color",
+      "default": "#000000"
+    },
+        {
+      "type": "color",
+      "id": "button_background",
+      "label": "Button background",
+      "default": "#000"
+    },
+    {
+      "type": "color",
+      "id": "button_text_color",
+      "label": "Button text",
+      "default": "#fff"
+    },
+  
+    
+    
+  ]
+}
+{% endschema %}

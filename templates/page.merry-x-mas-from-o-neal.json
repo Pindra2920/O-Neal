@@ -1,0 +1,81 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_3pMDYW": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal-x-mas-2024_77ad9c10-93bb-492f-9242-0acd396cfd36.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "video_6GcahN": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "A Message from All of Us at O’NEAL",
+        "video_url": "https://www.youtube.com/watch?v=-xKUITEF0UQ",
+        "image": "shopify://shop_images/cover-x-mas-2025.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_pzwHDk": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Hello everyone!</p><p>This heartfelt message is for all our business partners, riders, colleagues, and friends. From all of us at O’NEAL, we wish you a Merry Christmas and a Happy New Year!</p><p>Thank you for your unwavering support, enthusiasm, and trust. Your contributions mean the world to us, and we couldn’t achieve our goals without you. Together, we’re building something truly remarkable.</p><p>Let’s gear up for an amazing 2025!</p><p>Warm wishes,<br/>The O’NEAL Team</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_3pMDYW",
+    "video_6GcahN",
+    "rich_text_pzwHDk"
+  ]
+}

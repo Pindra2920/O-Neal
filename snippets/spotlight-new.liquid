@@ -1,0 +1,28 @@
+
+{% if product.metafields.custom.spotlight_data != blank %}
+<product-item class="spotlight-new-custom">
+
+<div class="bundle-container-unique">
+    <div class="bundle-header-unique">
+        <h2 class="bundle-title-unique">{{ product.metafields.custom.spotlight_data.value[0]['main-title'] }}</h2>
+    </div>
+    <div class="bundle-content-unique">
+        <div class="bundle-items-unique">
+          {% if product.metafields.custom.spotlight_data.value[0]['image']  != blank  %}
+            <img src="{{ product.metafields.custom.spotlight_data.value[0]['image'] }}" alt="O'NEAL Bundle">
+            {% endif %}
+            <p class="bundle-description-unique">
+                {{ product.metafields.custom.spotlight_data.value[0]['title-1'] }} 
+                {% if product.metafields.custom.spotlight_data.value[0]['title-2']  != blank  %}
+              <br>
+                &<br>
+             {{ product.metafields.custom.spotlight_data.value[0]['title-2'] }}
+                  {% endif %}
+            </p>
+            <p class="bundle-savings-unique">Spare bis zu 60€ im Bundle</p>
+        </div>
+        <button class="bundle-button-unique"><a href="{{ product.url }}">mehr entdecken</a></button>
+    </div>
+</div>
+</product-item>
+{% endif %}

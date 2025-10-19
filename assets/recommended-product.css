@@ -1,0 +1,10 @@
+.shopify-section--product-recommendations product-recommendations.section {
+    margin-top: 0;
+}
+.shopify-section--product-recommendations product-recommendations.section .section__color-wrapper {
+    background: transparent !important;
+}
+.shopify-section--product-recommendations product-recommendations.section {
+    margin-top: 0;
+    margin-bottom: 100px;
+}

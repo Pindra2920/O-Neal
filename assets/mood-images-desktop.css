@@ -1,0 +1,22 @@
+.mood-image-sec-pdp .parent-container,.mood-image-sec-pdp .child-container {
+  display: flex;
+}
+.parent-container {
+  width: 100%;
+  justify-content: center;
+  gap: 30px 30px;
+}
+.child-container {
+  width: 100%;
+  height: auto;
+  gap: 30px 30px;
+  flex-direction: column;
+}
+.child-container img {
+  transition: all 1s ease-in-out 0s;
+
+}
+.child-container img:hover {
+
+ 
+}

@@ -1,0 +1,24 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "parent": "collection.motocross-hosen.json",
+  "context": {
+    "market": "de"
+  },
+  "sections": {
+    "rich_text_wBFU9h": {
+      "settings": {
+        "title": "O’NEAL: Dein Partner für hochwertige MX Hosen",
+        "content": "<p><strong>Ultimativer Schutz und Komfort</strong></p><p>Unsere MX- und Enduro-Hosen sind sorgfältig entworfen, um Fahrern die ultimative Kombination aus Schutz, Haltbarkeit und Komfort zu bieten. Mit einem tiefen Verständnis für die Bedürfnisse von Motocross-Enthusiasten haben wir es uns zur Aufgabe gemacht, Produkte zu entwickeln, die den höchsten Ansprüchen gerecht werden. Entdecke auch unsere <a href=\"https://www.oneal.eu/collections/motocross-protektoren\">Protektoren</a> für zusätzlichen Schutz auf der Strecke.</p><p><strong>Hochwertige Materialien für maximale Leistung im Motocross</strong></p><p>Unsere MX Hosen werden aus den besten Materialien gefertigt, die den rauen Bedingungen des Offroad-Einsatzes standhalten und gleichzeitig maximale Bewegungsfreiheit gewährleisten. Die innovativen Designs unserer Hosen sind nicht nur funktional, sondern auch stilvoll, sodass du auf der Strecke nicht nur durch deine Leistung, sondern auch durch dein Aussehen beeindruckst. Vervollständige dein Outfit mit unseren <a href=\"https://www.oneal.eu/collections/motocross-helme\">Helmen</a> und <a href=\"https://www.oneal.eu/collections/motocross-jerseys\">Jerseys</a>, die perfekt zu unseren Hosen passen.</p><p><strong>Entdecke die Motocross-Vielfalt von O’NEAL</strong></p><p>Tauche ein in die Welt von O’NEAL und entdecke die Vielfalt unserer MX und Enduro Bekleidung, die in verschiedenen Farben und Designs erhältlich sind, um deinem persönlichen Stil Ausdruck zu verleihen, und auch für <a href=\"https://www.oneal.eu/collections/kinder-motocross\">Kinder </a>geeignet sind. <strong>Stöbere noch heute in unserer umfangreichen Auswahl an Motocross-Hosen und finde die perfekte Hose und den passenden </strong><a href=\"/collections/motocross-helme\" title=\"Motocross Helme\"><strong>Helm</strong></a><strong>, die nicht nur deinen Anforderungen entsprechen, sondern auch deine Leidenschaft für den Sport widerspiegeln!</strong></p>"
+      },
+      "blocks": {}
+    }
+  }
+}

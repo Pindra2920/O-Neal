@@ -1,0 +1,69 @@
+.ed-text-with-icon .vertical-breather {
+    padding-block: 64px;
+}
+
+.ed-text-with-icon .text-with-icons__icon-wrapper {
+    margin-bottom: 20px;
+}
+
+.ed-text-with-icon .text-with-icons__item .text-with-icons__content-wrapper p {
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    margin-top: 0 !important;
+}
+
+.ed-text-with-icon .text-with-icons__item .text-with-icons__content-wrapper p.heading {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: normal;
+    margin-bottom: 14px;
+}
+
+@media (max-width: 1520px) {
+    .ed-text-with-icon .text-with-icons__item .text-with-icons__content-wrapper p.heading {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 999px) {
+    .ed-text-with-icon .text-with-icons__list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100% !important;
+        gap: 31px 26px;
+    }
+    .ed-text-with-icon .text-with-icons__list .text-with-icons__item {
+        display: flex;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        margin: 0 !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .ed-text-with-icon .vertical-breather {
+        padding-block: 23px;
+        padding-inline: 16px;
+    }
+    .ed-text-with-icon .text-with-icons__item .text-with-icons__content-wrapper p.heading {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+    .ed-text-with-icon .text-with-icons__item .text-with-icons__content-wrapper p {
+        font-size: 11px;
+    }
+    .ed-text-with-icon .text-with-icons__icon-wrapper {
+        margin-bottom: 6px;
+    }
+    .ed-text-with-icon .text-with-icons__icon-wrapper img.text-with-icons__custom-icon {
+        width: 32px;
+        height: 32px;
+    }
+    .shopify-section.shopify-section--text-with-icons {
+        margin-top: 50px;
+    }
+}

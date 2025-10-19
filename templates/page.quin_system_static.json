@@ -1,0 +1,285 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "slideshow_jpMGgX": {
+      "type": "slideshow",
+      "blocks": {
+        "image_EMVh3j": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-quin-lp-teaser_mtb_v3.jpg",
+            "mobile_image": "shopify://shop_images/oneal-quin-banner_startpage_1000x1400_mtb_v3.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_yWMHfH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-quin-lp-teaser_moto_v3.jpg",
+            "mobile_image": "shopify://shop_images/oneal-quin-banner_startpage_1000x1400_moto_v3.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_EMVh3j",
+        "image_yWMHfH"
+      ],
+      "settings": {
+        "activate_search_bar": false,
+        "search_bar_background": "#000000",
+        "search_bar_border": "#000000",
+        "search_bar_style": "20px",
+        "section_height": "auto",
+        "transition_type": "sweep",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_YPpFVX": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "Du bist allein, verletzt oder bewusstlos  nach einem Crash.",
+        "content": "<h1><strong>Das QUIN-System sorgt dafür, dass im Notfall automatisch Hilfe gerufen wird, wenn du selbst dazu nicht mehr in der Lage bist.</strong><br/></h1><p>O'NEAL Helme sind jetzt mit der intelligenten Sicherheitstechnologie von QUIN ausgestattet.</p><p>Dank dieser Technologie ist lebenswichtige Hilfe unterwegs, selbst wenn du sie nicht mehr rufen kannst.</p><p>Es werden automatisch deine Notfallkontakte alarmiert.</p><p>Das Notfallzentrum erhält den Alarm und schickt sofort Hilfe.*</p><p>Du benötigst hierfür nur den QUIN Device und die App.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "boxed",
+        "text_width": "fill",
+        "text_position": "left",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_headline_CDfPMR": {
+      "type": "ed-headline",
+      "settings": {
+        "subheading": "",
+        "title": "QUIN KOMPATIBLE HELME",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_headline_DqBHni": {
+      "type": "ed-headline",
+      "settings": {
+        "subheading": "",
+        "title": "WIE FUNKTIONIERT DER QUIN DEVICE?",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_8yWKeR": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=xbZPZ8NtGEE",
+        "image": "shopify://shop_images/video_cover_quin-explanation_v3.jpg",
+        "background_type": "full_width",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_headline_AcQFY7": {
+      "type": "ed-headline",
+      "settings": {
+        "subheading": "",
+        "title": "SO VERWENDEST DU DIE QUIN WITHIN APP",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_r8LYYB": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=BjzByldmhQ0",
+        "image": "shopify://shop_images/video_cover_app-explanation_v3.jpg",
+        "background_type": "full_width",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_L6RmK8": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_tgN3wH": {
+          "type": "collection",
+          "settings": {
+            "collection": "quin_landing-page_moto-mtb",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_tgN3wH"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 50,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_Ryb9eD": {
+      "type": "multi-column",
+      "blocks": {
+        "item_CrtXjH": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/app-store.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "",
+            "content": "<h6>App Store® ist eine in den USA und anderen Ländern eingetragene Marke von Apple Inc.</h6>",
+            "link_text": "",
+            "link_url": "https://apps.apple.com/de/app/quin-within/id6505097644",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_jzBPRJ": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/google-play.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "",
+            "content": "<h6>Google Play und das Google Play-Logo sind Marken von Google LLC.</h6>",
+            "link_text": "",
+            "link_url": "https://play.google.com/store/apps/details?id=design.quintessential.quinwithin&pcampaignid=web_share",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_CrtXjH",
+        "item_jzBPRJ"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": false,
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "column_alignment": "center",
+        "mobile_item_size": "small",
+        "desktop_item_size": "large",
+        "spacing": "normal",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_9t3had": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h5>*Im Notfall sendet Quin missionskritische Standort-, Gesundheits- und Sicherheitsdaten an den vertrauenswürdigen Personenkreis des Fahrers und an die lokalen Notfalldienste. Benachrichtigungen werden per SMS, E-Mail und Push-Benachrichtigung an Notfallkontakte gesendet. QuinPlus-Mitglieder erhalten zusätzlich Unterstützung durch ein Überwachungszentrum mit 5-Sterne-Service.</h5><h5><strong>Lokale Notfalldienste sind eine optionale Funktion der gebührenpflichtigen QuinPlus-Mitgliedschaft. Gesundheits- und Sicherheitsinformationen sind optional.</strong></h5>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "boxed",
+        "text_width": "fill",
+        "text_position": "left",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "slideshow_jpMGgX",
+    "rich_text_YPpFVX",
+    "ed_headline_CDfPMR",
+    "featured_collections_L6RmK8",
+    "ed_headline_DqBHni",
+    "video_8yWKeR",
+    "ed_headline_AcQFY7",
+    "video_r8LYYB",
+    "multi_column_Ryb9eD",
+    "rich_text_9t3had"
+  ]
+}

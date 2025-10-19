@@ -1,0 +1,291 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_HJiYzB": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/news_6d936f14-1864-4b3b-944a-525760789c8b.jpg",
+        "subheading": "",
+        "title": "NEWS",
+        "content": "<p>Dein digitales Magazin rund um Motocross und Mountainbike. Entdecke die neuesten Produkte, spannende Artikel, und Insider-Tipps für deinen Sport. </p>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "promotion_blocks_ApkTfN": {
+      "type": "promotion-blocks",
+      "blocks": {
+        "image_ycReg4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/news-produkte.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "Produkte",
+            "link_text": "Mehr Erfahren",
+            "link_url": "shopify://pages/news-produkte",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#000000",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_BMdTCf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/clubsponsoring_2fe35d8b-17f9-4451-8d37-d932690fd4ca.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "Athleten",
+            "link_text": "Mehr Erfahren",
+            "link_url": "shopify://pages/news-athleten",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#000000",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_U3FBiJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/news-insider_200f9bfc-05a3-4ba4-ac19-42752837efff.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "Insider",
+            "link_text": "Mehr Erfahren",
+            "link_url": "shopify://pages/news-insider",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#000000",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "image_ycReg4",
+        "image_BMdTCf",
+        "image_U3FBiJ"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "ENTDECKE UNSERE KATEGORIEN",
+        "section_size": "small",
+        "stack_on_mobile": true,
+        "background": "#f5f5f5",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_VECNj3": {
+      "type": "multi-column",
+      "blocks": {
+        "item_iUgtf6": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-rmx-web.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "RMX PRO STIEFEL",
+            "content": "<p>Der RMX PRO Boot setzt neue Maßstäbe in Sachen Leistung und Schutz bei Motocross-Stiefeln!</p>",
+            "link_text": "Mehr lesen",
+            "link_url": "shopify://pages/rmx-boot",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_y7Cfwc": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-exsrs-web.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "EX-SRS HELM",
+            "content": "<p>Der innovative EX-SRS Helm ist perfekt für alle Bedingungen, Temperaturen und Herausforderungen.</p>",
+            "link_text": "Mehr lesen",
+            "link_url": "shopify://pages/ex-srs-helmet_produktkampagne",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_rmCGCm": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-sl1-web_c230e555-30c0-424c-90b2-41408dcae179.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "SL1 HELM",
+            "content": "<p>Entfessle dein Abenteuer mit dem brandneuen O'NEAL SL1 Lightweight-Inmold-Full-Face-Enduro-Helm. </p>",
+            "link_text": "MEHR LESEN",
+            "link_url": "shopify://pages/sl1-helmet_produktkampagne",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_iUgtf6",
+        "item_y7Cfwc",
+        "item_rmCGCm"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": false,
+        "subheading": "",
+        "title": "AKTUELLE BEITRÄGE",
+        "content": "",
+        "column_alignment": "left",
+        "mobile_item_size": "large",
+        "desktop_item_size": "large",
+        "spacing": "loose",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_EhVabP": {
+      "type": "multi-column",
+      "blocks": {
+        "item_BAdaU9": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-1srs-3srs.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "1SRS - 3SRS HELM",
+            "content": "<p>Entdecke die Motocross-Helme 1SRS und 3SRS von O'NEAL, die für ultimative Sicherheit und Komfort entwickelt wurden.</p>",
+            "link_text": "Mehr Lesen",
+            "link_url": "shopify://pages/1srs-3srs-helmet",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_UYAxdC": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-customjersey.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "CUSTOM JERSEYS",
+            "content": "<p>Vollständig sublimiert mit Deinem Namen und Deiner Nummer, die in die Grafik eingebettet sind.</p>",
+            "link_text": "mehr lesen",
+            "link_url": "shopify://pages/custom-jerseys",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_kh8wq6": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/ONEAL_dream-book_print-98.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "O'NEAL DREAMBOOK",
+            "content": "<p>Entdecke das O'NEAL Dreambook: Atemberaubende Bilder unserer Athleten und exklusive Einblicke.</p>",
+            "link_text": "MEHR ERFAHREN",
+            "link_url": "shopify://pages/dreambook",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_JjwNed": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-quin.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "QUIN SYSTEM",
+            "content": "<p>Das IntelliQuin-System stattet den Benutzer mit wichtigen lebensrettenden Funktionen aus.</p>",
+            "link_text": "Mehr lesen",
+            "link_url": "shopify://pages/quin-system",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_BAdaU9",
+        "item_UYAxdC",
+        "item_kh8wq6",
+        "item_JjwNed"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": false,
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "column_alignment": "center",
+        "mobile_item_size": "large",
+        "desktop_item_size": "large",
+        "spacing": "loose",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "image_with_text_overlay_HJiYzB",
+    "promotion_blocks_ApkTfN",
+    "multi_column_VECNj3",
+    "multi_column_EhVabP"
+  ]
+}

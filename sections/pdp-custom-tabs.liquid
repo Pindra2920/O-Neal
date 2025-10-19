@@ -1,0 +1,129 @@
+<link rel="stylesheet" href="{{ 'pdp-tab.css' | asset_url }}">
+
+
+<section class="custom-tab-pdp">
+  <div class="container">
+
+     {%- if section.blocks.size > 1 -%}
+        
+                    {%- for block in section.blocks -%}
+                     
+                      <button style="display:none;" datascroll=".scroll-to-{{ block.settings.target }}"  type="button" class="scroll-to-{{ block.settings.target }}tab-block tab customcl-pdp tabs-nav__item heading heading--small {% if forloop.first %}active{% endif %}" >
+                        {{- block.settings.tab-title }}
+                      </button>
+                    {%- endfor -%}
+               
+          {%- endif -%}
+      
+
+  </div>
+</section>
+
+
+<script>
+  $(document).ready(function() {
+
+    // Select all elements with the class 'sameclass-custom-map'
+    $('.sameclass-custom-map').each(function() {
+      
+        // Check if the element has the 'match-data' attribute
+    datamatch = $(this).attr("matchdata");
+          
+            // Set the display style to 'block'
+            $(datamatch).css('display', 'block');
+        
+    });
+
+
+
+
+
+    
+    // Function to handle button click
+    function handleButtonClick(button) {
+        // Remove 'active' class from all buttons
+        $('.tab.customcl-pdp').removeClass('active');
+
+        // Add 'active' class to the clicked button
+        $(button).addClass('active');
+
+        // Get the target element to scroll to from the 'datascroll' attribute
+        var target = $(button).attr('datascroll');
+        
+        // Ensure the target element exists
+        var $targetElement = $(target);
+        if ($targetElement.length) {
+            // Scroll to the target element only if it's not the first time
+            if (!firstTime) {
+                $('html, body').animate({
+                    scrollTop: $targetElement.offset().top - 200
+                }, 500); // Adjust the duration as needed
+            } else {
+                firstTime = false; // Set firstTime to false after the first click
+            }
+        } else {
+            console.warn('Target element not found: ' + target);
+        }
+    }
+
+    var firstTime = true; // Flag to check if it's the first time a button is clicked
+
+    // Attach click event listener to all buttons with the specified class
+    $('.tab.customcl-pdp').on('click', function() {
+        handleButtonClick(this);
+    });
+
+    // Add 'active' class to the first button after 2 seconds
+    setTimeout(function() {
+        handleButtonClick($('.tab.customcl-pdp').first());
+    }, 2000);
+});
+
+</script>
+
+
+
+
+{% schema %}
+{
+"name": "pdp tab section",
+  "class": "shopify-section--pdp-pdp",
+"tag": "section",
+ 
+"settings": [
+
+
+
+],
+  "blocks": [
+{
+"type": "tab",
+"name": "tab",
+  
+"settings": [
+   {
+      "type": "text",
+      "id": "tab-title",
+      "label": "tab title",
+      "default": "Title"
+    },
+  {
+      "type": "number",
+      "id": "target",
+    "label":"target section data",
+      "info": "use any unique number for where you want to scroll  use same no on that section  field named as scroll data "
+    }
+ 
+  
+
+]
+}
+],
+
+"presets": [
+{
+"name": "Pdp tab section"
+}
+]
+}
+{% endschema %}

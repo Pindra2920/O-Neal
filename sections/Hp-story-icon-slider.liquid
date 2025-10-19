@@ -1,0 +1,173 @@
+
+<link rel="stylesheet" href="{{ 'hp-story-icon-slider.css' | asset_url }}">
+ <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.4.1/css/swiper.min.css'>
+ <script  src='https://cdnjs.cloudflare.com/ajax/libs/Swiper/6.8.4/swiper-bundle.min.js'></script>
+{% assign story_items_quantity = 0 %}
+{% for block in section.blocks %}
+    {% if block.type == 'story-item' and block.settings.link != blank %}
+        {% assign story_items_quantity = story_items_quantity | plus: 1 %}
+    {% endif %}
+{% endfor %}
+
+{% if story_items_quantity > 0 %}
+    <div class="hp-story comman-story-cl ed-section stories-wrapper stories-wrapper-{{ section.settings.section_story_icon_slider }}"
+         {% if section.settings.stories_bg_color != blank %}style="background-color: {{ section.settings.stories_bg_color }}"{% endif %}
+    >
+        <div class="inner">
+           <div class="swiper-container story-slider-hp"> <!-- Unique class added here -->
+            <div class="swiper-wrapper custom-nav-inner {% if story_items_quantity <= 4 %}center-items{% endif %}">
+                {% for block in section.blocks %}
+                    {% if block.type == 'story-item' and block.settings.link != blank %}
+                        <div class="swiper-slide story-item story-item-{{ section.settings.section_story_icon_slider }}">
+                            <a class="story-link" href="{{ block.settings.link }}">
+                                {% if section.settings.section_story_icon_slider == 'show_bubbles' %}
+                                <div class="image-wrapper">
+                                    {% if block.settings.svg_story_icon != blank %}
+                                        {{ block.settings.svg_story_icon }}
+                                    {% else %}
+                                        <img src="{{ block.settings.icon | img_url: 'master' }}"/>
+                                    {% endif %}
+                                </div>
+                                <div class="label-wrapper"
+                                     {% if block.settings.stories_text_color != blank %}style="color: {{ block.settings.stories_text_color }}"{% endif %}
+                                >
+                                    {{ block.settings.title }}
+                                </div>
+                                {% else %}
+                                    <div class="title__container"  {% if section.settings.stories_text_color != blank %}style="border-color: {{ block.settings.stories_text_color }}"{% endif %}>
+                                        <div class="label-wrapper"
+                                             {% if block.settings.stories_text_color != blank %}style="color: {{ block.settings.stories_text_color }}"{% endif %}
+                                        >
+                                            {{ block.settings.title }}
+                                        </div>
+                                    </div>
+                                {% endif %}
+                            </a>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </div>
+           </div>
+        </div>
+    </div>
+{% endif %}
+
+<style>
+
+    {% if section.settings.section_story_icon_slider == 'show__titles' %}
+    .stories-wrapper .inner:after {
+        width: 0 !important;
+    }
+    {% endif %}
+body {
+    overflow-x: hidden;
+}
+  .hp-story.collection-page-slider.ed-section.stories-wrapper.stories-wrapper-show_bubbles {
+    max-width: 100%;
+    overflow: visible;
+}
+</style>
+
+<script>
+    var swiper = new Swiper('.story-slider-hp', { // Using the unique class here
+        slidesPerView: 5, // Default slides for larger screens
+        spaceBetween: 10,
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+        freeMode: true,
+        breakpoints: {
+            1366: {
+                slidesPerView: 5, // 5 slides above 1366px
+            },
+            1000: {
+                slidesPerView: 4, // 4 slides between 1000px and 1366px
+            },
+            500: {
+                slidesPerView: 4, // 3 slides between 400px and 1000px
+            },
+            10: {
+                slidesPerView: 3.5, // 3.5 slides below 400px
+            }
+        }
+    });
+</script>
+
+
+
+
+{% schema %}
+{
+"name": "HP Story-Icon-Slider",
+  "class": "hp-story-icon-slider",
+"tag": "section",
+"settings": [
+{
+"type": "header",
+"content": "Stories"
+},
+{
+"type": "select",
+"id": "section_story_icon_slider",
+"label": "Style",
+"options": [
+{
+"value": "show_bubbles",
+"label": "Show bubbles"
+},
+{
+"value": "show_titles",
+"label": "Show titles"
+}
+]
+},
+{
+"type": "color",
+"id": "stories_bg_color",
+"label": "Background Color"
+}
+
+],
+"blocks": [
+{
+"type": "story-item",
+"name": "Story",
+"settings": [
+{
+"type": "url",
+"id": "link",
+"label": "Link"
+},
+{
+"type": "text",
+"id": "title",
+"label": "Title"
+},
+{
+"type": "image_picker",
+"id": "icon",
+"label": "Icon"
+},
+  {
+"type": "color",
+"id": "stories_text_color",
+"label": "Text Color",
+"default":"#000"
+},
+{
+"type": "html",
+"id": "svg_story_icon",
+"label": "SVG",
+"info": "If svg set it will override the image"
+}
+]
+}
+],
+"presets": [
+{
+"name": "Homepage Story-Icon-Slider"
+}
+]
+}
+{% endschema %}

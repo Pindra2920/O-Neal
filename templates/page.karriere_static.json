@@ -1,0 +1,335 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_ppcrTT": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/karriere_cf6a2c89-2dfb-40d4-b5ed-b3ad485a9bb9.jpg",
+        "subheading": "#oneofus – Werde ein Teil der O’NEAL Family",
+        "title": "WIR SUCHEN DICH!",
+        "content": "<p>O'NEAL ist daran interessiert, kontinuierlich und maßvoll zu wachsen. Daher suchen wir stets Menschen, die unser Team bereichern können.</p>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_fhbxci": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>O’NEAL ist eine der führenden Marken in der Motocross- und Mountainbike-Branche. Wir produzieren und vertreiben Bekleidung, Helme und Zubehör für den Offroad Bereich, im speziellen Motocross, Enduro und Mountainbike. Mit AZONIC runden wir unser Portfolio ab.</p><p><strong>#oneofus – Werde ein Teil der O’Neal Family </strong>und sende uns deine aussagekräftige Onlinebewerbung (Lebenslauf, kurzes Motivationsschreiben sowie relevante Zeugnisse) inklusive Angabe deines frühestmöglichen Eintrittstermins an: <a href=\"mailto:application@oneal-europe.com\" target=\"_blank\" title=\"mailto:application@oneal-europe.com\"><span style=\"text-decoration:underline\">application@oneal-europe.com</span></a></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_8kmVEL": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h1><em><strong>Momentan haben wir keine freien Stellen, freuen uns aber über Dein Interesse.</strong></em></h1>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_Kbi8fQ": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_Y6BTGg": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/oneal-mtb-jobs_teaser_01.jpg",
+            "image_mobile": "shopify://shop_images/oneal-mtb-jobs_teaser_01.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Buchhalter mit Schwerpunkt Debitoren- und Kreditorenbuchhaltung (all genders)",
+            "content": "",
+            "button_text": "MEHR ERFAHREN",
+            "button_link": "https://www.oneal-b2b.com/downloads/jobs/2025_02_24_oneal_stellenanzeige_buchhaltung.pdf"
+          }
+        }
+      },
+      "block_order": [
+        "item_Y6BTGg"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_DfBHXL": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_aH3zDr": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mtb-jobs_teaser.jpg",
+            "image_mobile": "shopify://shop_images/oneal-mtb-jobs_teaser.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "SENIOR Einkäufer / Supply Chain Manager (all genders)",
+            "content": "",
+            "button_text": "MEHR ERFAHREN",
+            "button_link": "https://www.oneal-b2b.com/downloads/jobs/2024_07_26_oneal_stellenanzeige_EK-Supply-Chain.pdf"
+          }
+        }
+      },
+      "block_order": [
+        "item_aH3zDr"
+      ],
+      "disabled": true,
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_yBdhwL": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_7yymyf": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/bild1-web.jpg",
+            "image_mobile": "shopify://shop_images/bild1-mobile.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Ausbildung Mediengestalter/in Digital & Print – Fachrichtung Printmedien (all genders)",
+            "content": "",
+            "button_text": "Mehr Erfahren",
+            "button_link": "https://www.oneal-b2b.com/downloads/jobs/2024_06_10_oneal_stellenanzeige_Ausbidlung_MG.pdf"
+          }
+        }
+      },
+      "block_order": [
+        "item_7yymyf"
+      ],
+      "disabled": true,
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_BtaYB9": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_VaeHXL": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mtb-jobs_teaser_01.jpg",
+            "image_mobile": "shopify://shop_images/oneal-mtb-jobs_teaser_01.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Human Resources Manager  (all genders)",
+            "content": "",
+            "button_text": "Mehr Erfahren",
+            "button_link": "https://www.oneal-b2b.com/downloads/jobs/2024_12_06_oneal_stellenanzeige_HR-manager.pdf"
+          }
+        }
+      },
+      "block_order": [
+        "item_VaeHXL"
+      ],
+      "disabled": true,
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_y3njFM": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_AQMrCd": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mtb-jobs_teaser_cdf89266-599c-47b3-a282-030b123c5902.jpg",
+            "image_mobile": "shopify://shop_images/oneal-mtb-jobs_teaser_cdf89266-599c-47b3-a282-030b123c5902.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "Demand Planner - Sales & Operations Planning (all genders)",
+            "content": "",
+            "button_text": "Mehr Erfahren",
+            "button_link": "https://www.oneal-b2b.com/downloads/jobs/2024_12_06_oneal_stellenanzeige_demand_planner.pdf"
+          }
+        }
+      },
+      "block_order": [
+        "item_AQMrCd"
+      ],
+      "disabled": true,
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_kPHhKF": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_9FcEDC": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mtb-jobs_teaser_v2.jpg",
+            "image_mobile": "shopify://shop_images/oneal-mtb-jobs_teaser_v2.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "IT-System-Administrator (all genders)",
+            "content": "",
+            "button_text": "Mehr Erfahren",
+            "button_link": "https://www.oneal-b2b.com/downloads/jobs/2024_11_22_oneal_stellenanzeige_it-admin.pdf"
+          }
+        }
+      },
+      "block_order": [
+        "item_9FcEDC"
+      ],
+      "disabled": true,
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_ie8x9a": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "Aussagekräftige Initiativbewerbungen sind willkommen und können an folgende E-Mail Adresse gesendet werden: application@oneal-europe.com",
+        "title": "",
+        "content": "<p>O'NEAL Europe GmbH & Co. KG<br/>Human Resources<br/>z. Hd. Benjamin Hertel<br/>Erich-Blum-Str. 33<br/>71665 Vaihingen/Enz<br/>Telefon: +49 (0)7042-289 00 – 56</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "image_with_text_overlay_ppcrTT",
+    "rich_text_fhbxci",
+    "rich_text_8kmVEL",
+    "ed_image_with_text_Kbi8fQ",
+    "ed_image_with_text_DfBHXL",
+    "ed_image_with_text_yBdhwL",
+    "ed_image_with_text_BtaYB9",
+    "ed_image_with_text_y3njFM",
+    "ed_image_with_text_kPHhKF",
+    "rich_text_ie8x9a"
+  ]
+}

@@ -1,0 +1,300 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_RL4Ebz": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/ueberuns.jpg",
+        "subheading": "SETTING THE BAR SINCE 1970",
+        "title": "50 YEARS FASTER",
+        "content": "<p>Seit der Entwicklung des Motorsports in den 1960er Jahren, ist O'NEAL einer der Vorreiter und Bahnbrecher im Bereich der MX Bekleidung.</p>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_UqqB3Q": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Gleichzeitig ist Jim O'NEAL seit der Geburtsstunde des Sports ein passionierter MX Fahrer. Nicht nur Jim, sondern auch seine Kumpels, sehnten sich nach besserer Ausstattung, die genau auf ihre Bedürfnisse zugeschnitten war. Genau dieses Verlangen nach höherer Leistung spornte Jim an, er wollte seinen Kumpels und auch sich selbst mehr ermöglichen. Aus demselben Motiv heraus, entschied sich O'NEAL in den späten 80ern dazu, in den Mountainbike Markt einzutreten und Produkte in Europa und den USA anzubieten.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_air474": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=EO5j6YcRILM",
+        "background_type": "full_width",
+        "video_size": "medium",
+        "autoplay": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_zKTWDb": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Seit Anfang an ist die Produktentwicklung ein zentraler Aspekt der O'NEAL Philosophie. O'NEAL ließ sich stark davon inspirieren, welche Fahrräder die Menschen fuhren und auf welchen Tracks sie unterwegs waren, um ihre Produkte perfekt darauf abzustimmen. Seit je her legte O'NEAL Wert auf innovative Produktionsprozesse und Werkstofftechniken, um allen Fahrern (und Fahrerinnen) die benötigte Unterstützung und Sicherheit zu garantieren, die Grenzen des Möglichen immer weiter nach oben zu verschieben.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "testimonials_WKRTtg": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_VNMNqd": {
+          "type": "testimonial",
+          "settings": {
+            "content": "UNSER INNOVATIVER ANSATZ BEI DER PRODUKTENTWICKLUNG HAT DIE BRANCHE MITGEPRÄGT.",
+            "author": "Jim O'Neal"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_VNMNqd"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "subheading": "",
+        "title": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_UwVjfB": {
+      "type": "gallery",
+      "blocks": {
+        "image_kpUATR": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/gallery1.jpg",
+            "caption": ""
+          }
+        },
+        "image_DdjXiT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/gallery2.jpg",
+            "caption": ""
+          }
+        },
+        "image_E6bPcL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/gallery4.jpg",
+            "caption": ""
+          }
+        },
+        "image_aVegcw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/gallery3.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_kpUATR",
+        "image_DdjXiT",
+        "image_E6bPcL",
+        "image_aVegcw"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_zTtUWV": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Auch heute spielt diese Philosophie in der O'NEAL Produktentwicklung eine sehr wichtige Rolle. Ein gutes Beispiel hierfür ist die von O'NEAL entwickelte IPX® (impact foam technology), die bei allen O'NEAL Protektoren zum Einsatz kommt. Highlight ist die IPX® ACells-Technologie. Das System besticht durch eine 360°-Dreh- und Axialbewegungsfähigkeit sowie Dämpfungseigenschaften und übertrifft die meisten anderen Technologien auf dem Markt. Die innovative Denkweise in unserer Produktentwicklung hat dazu beigetragen, die Industrie zu formen.<br/><br/>Ein erster Vorstoß im Bereich des Mountainbikings gelang O'NEAL in den 1980er Jahren mit der Markteinführung der Marke AZONIC und der ersten MTB-spezifischen Produktlinie für Bekleidung, Protektoren und Fahrradzubehör. Der Sport entwickelte sich weiter und die Fahrer pushten sich und ihre Bikes auf ein immerzu steigendes Niveau. O'NEAL’s Engagement im Mountainbike Sport, gepaart mit seinem Einsatz in der Produktentwicklung, war höchst erfolgreich. Stolz können wir sagen, dem Sport zu Wachstum und Beliebtheit verholfen zu haben.<br/><br/>Auch wenn der heutige Fokus mehr und mehr auf die Bedürfnisse des Enduro und Trail Ridings gelegt wird, bleibt O'NEAL seinen Wurzeln im Downhill und Freeride treu. Die Anpassung der O‘NEAL Produktpalette spiegelte in den letzten Jahren genau diese Entwicklung wider.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "testimonials_Ymqaka": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_Upg3VK": {
+          "type": "testimonial",
+          "settings": {
+            "content": "ES GING NICHT DARUM, GELD ZU VERDIENEN. UNS GING ES WIRKLICH DARUM, BESSERE PRODUKTE ZU ENTWICKELN, MIT DENEN WIR RENNEN FAHREN KÖNNEN.",
+            "author": "Jim O'Neal"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_Upg3VK"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "subheading": "",
+        "title": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_hp7mMp": {
+      "type": "image-with-text-block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/About_US.jpg",
+        "image-size": true,
+        "subheading": "",
+        "title": "",
+        "content": "<p>O'NEAL war die erste Marke, die dem MTB Markt den innovativen Fidlock® Magnetverschluss präsentierte. Die Reißverschluss-Funktionalität unserer \"zip-off\" Knieprotektoren wurde mit einem Innovationspreis ausgezeichnet.<br/><br/>Momentan repräsentieren internationale Downhill World Cup und Enduro Fahrer die Marke O'NEAL. Neben ihnen tragen bereits viele Nachwuchstalente unsere Produkte. O‘NEAL kennt die Bedürfnisse der Fahrer, die jeden Tag auf’s Neue das Maximum aus sich herausholen möchten. Wir unterstützen sie in dem, was sie am besten können und sind bemüht, den MX und MTB Sport in seiner Entwicklung voranzutreiben.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_position": "left",
+        "text_alignment": "center",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)",
+        "button_background-mobile": "rgba(0,0,0,0)",
+        "button_text_color_mobile": "rgba(0,0,0,0)"
+      }
+    },
+    "testimonials_iP3e7n": {
+      "type": "testimonials",
+      "blocks": {
+        "testimonial_rC8MFf": {
+          "type": "testimonial",
+          "settings": {
+            "content": "AUCH NACH ÜBER 50 JAHREN ÜBERSCHREITET O'NEAL IMMER NOCH GRENZEN UND SETZT KONTINUIERLICH NEUE STANDARDS.",
+            "author": "Jim O'NEAL"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_rC8MFf"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "subheading": "",
+        "title": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_JbyPVd": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/ueberuns2.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>O'NEAL bleibt seiner Philosophie treu (heute und in Zukunft) – das anhaltende Bestreben, immer hochwertigeres und innovativeres Equipment zu entwickeln, egal ob für Fahrer mit oder ohne Motor am Bike.</strong></p>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "image_with_text_overlay_RL4Ebz",
+    "rich_text_UqqB3Q",
+    "video_air474",
+    "rich_text_zKTWDb",
+    "testimonials_WKRTtg",
+    "gallery_UwVjfB",
+    "rich_text_zTtUWV",
+    "testimonials_Ymqaka",
+    "image_with_text_block_hp7mMp",
+    "testimonials_iP3e7n",
+    "image_with_text_overlay_JbyPVd"
+  ]
+}

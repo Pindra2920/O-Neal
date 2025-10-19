@@ -1,0 +1,57 @@
+<script>
+  var checkoutUrlElement = document.querySelector('#login-form-container [name="checkout_url"]');
+  if (checkoutUrlElement !== null) {
+      localStorage.setItem("currentCheckoutURL", checkoutUrlElement.value);
+      var currentLocationUrl = "/account";
+      checkoutUrlElement.value = currentLocationUrl;
+  }
+  {% if customer %}
+  var customerTags = {{ customer.tags | json }};
+  var discountMetaData = {{ shop.metaobjects.apply_discount.values | json }};
+
+      const applyDiscount = (discounts) => {
+          const miniCartForm = document.getElementById("mini-cart-form");
+          const discountInput = document.createElement("input");
+          discountInput.type = "hidden";
+          discountInput.name = "discount";
+          discountInput.id="cart_discount";
+          discountInput.value = discounts;
+         var cartDiscountField = document.getElementById('cart_discount');
+          if (cartDiscountField) {
+           cartDiscountField.parentNode.removeChild(cartDiscountField);
+          }
+          miniCartForm.appendChild(discountInput);
+          var currentCheckoutURLFromStorage = localStorage.getItem("currentCheckoutURL");
+          if (currentCheckoutURLFromStorage !== null) {
+            localStorage.removeItem("currentCheckoutURL");
+            if (miniCartForm) {
+              miniCartForm.submit();
+            }
+          }
+
+      };
+
+      function callApplyDiscount(from) {
+        console.log('calling',from);
+        let allDiscounts = [];
+
+        for (const item of discountMetaData) {
+          if (customerTags.includes(item.customer_tag)) {
+            allDiscounts.push(item.discount_code);
+          }
+        }
+
+        if (allDiscounts.length > 0) {
+          const discountsString = allDiscounts.join(',');
+          applyDiscount(discountsString);
+        }
+      }
+
+   callApplyDiscount("main");
+    document.documentElement.addEventListener("cart:refresh", function(){
+     setTimeout(function(){
+       callApplyDiscount("refresh");
+     },1000)
+    });
+  {% endif %}
+</script>

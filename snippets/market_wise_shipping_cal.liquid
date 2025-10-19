@@ -1,0 +1,112 @@
+{% if localization.market.handle == 'asia' and settings.asia_shipping_thresold != blank and settings.asia_shipping_price != blank %}
+
+    {% if settings.asia_shipping_thresold != blank %}
+        {% assign cart_free_shipping_threshold = settings.asia_shipping_thresold %}
+    {% else %}
+        {% assign cart_free_shipping_threshold = false %}
+    {% endif %}
+    {% assign cart_total_price = cart.total_price  %}
+    {% if settings.asia_shipping_price != blank %}
+        {% assign shipping_price = settings.asia_shipping_price %}
+    {% else %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+    {% if settings.calculation_of_free_shipping == false %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+    {% if cart_total_price >= cart_free_shipping_threshold and settings.asia_shipping_thresold != blank %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+  
+{% elsif localization.market.handle == 'europa' and settings.europa_shipping_thresold != blank and settings.europa_shipping_price != blank %}
+
+    {% if settings.europa_shipping_thresold != blank %}
+        {% assign cart_free_shipping_threshold = settings.europa_shipping_thresold %}
+    {% else %}
+        {% assign cart_free_shipping_threshold = false %}
+    {% endif %}
+    {% assign cart_total_price = cart.total_price  %}
+    {% if settings.europa_shipping_price != blank %}
+        {% assign shipping_price = settings.europa_shipping_price %}
+    {% else %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+    {% if settings.calculation_of_free_shipping == false %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+    {% if cart_total_price >= cart_free_shipping_threshold and settings.europa_shipping_thresold != blank %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+  
+{% elsif localization.market.handle == 'uk' and settings.uk_shipping_thresold != blank and settings.uk_shipping_price != blank %}
+
+    {% if settings.uk_shipping_thresold != blank %}
+        {% assign cart_free_shipping_threshold = settings.uk_shipping_thresold %}
+    {% else %}
+        {% assign cart_free_shipping_threshold = false %}
+    {% endif %}
+    {% assign cart_total_price = cart.total_price  %}
+    {% if settings.uk_shipping_price != blank %}
+        {% assign shipping_price = settings.uk_shipping_price %}
+    {% else %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+    {% if settings.calculation_of_free_shipping == false %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+    {% if cart_total_price >= cart_free_shipping_threshold and settings.uk_shipping_thresold != blank %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+  
+{% elsif localization.market.handle == 'schweiz' and settings.schweiz_shipping_thresold != blank and settings.schweiz_shipping_price != blank %}
+
+    {% if settings.schweiz_shipping_thresold != blank %}
+        {% assign cart_free_shipping_threshold = settings.schweiz_shipping_thresold %}
+    {% else %}
+        {% assign cart_free_shipping_threshold = false %}
+    {% endif %}
+    {% assign cart_total_price = cart.total_price  %}
+    {% if settings.schweiz_shipping_price != blank %}
+        {% assign shipping_price = settings.schweiz_shipping_price %}
+    {% else %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+    {% if settings.calculation_of_free_shipping == false %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+    {% if cart_total_price >= cart_free_shipping_threshold and settings.schweiz_shipping_thresold != blank %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+  
+{% else %}
+
+    {% comment %} CHECK FREE SHIPPING AMOUNT {% endcomment %}
+    {% if settings.cart_free_shipping_threshold != blank %}
+        {% assign cart_free_shipping_threshold = settings.cart_free_shipping_threshold.price | plus: 0 %}
+    {% else %}
+        {% assign cart_free_shipping_threshold = false %}
+    {% endif %}
+    {% comment %} END {% endcomment %}
+    
+    {% assign cart_total_price = cart.total_price  %}
+    
+    {% comment %} CHECK SHIPPING PRICE {% endcomment %}
+    {% if settings.shipping_price != blank %}
+        {% assign shipping_price = settings.shipping_price %}
+    {% else %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+    {% comment %} END {% endcomment %}
+    
+    {% comment %} CHECK IF CALCULATION IS ENABLED {% endcomment %}
+    {% if settings.calculation_of_free_shipping == false %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+    {% comment %} END {% endcomment %}
+    
+    {% comment %} IF FREE SHIPPING AMOUNT IS REACHED {% endcomment %}
+    {% if cart_total_price >= cart_free_shipping_threshold and settings.cart_free_shipping_threshold != blank %}
+        {% assign shipping_price = 0 %}
+    {% endif %}
+
+{% endif %}

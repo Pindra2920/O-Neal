@@ -1,0 +1,244 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_wheYzW": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/customjerseys.jpg",
+        "subheading": "#oneofus",
+        "title": "CUSTOM JERSEYS - BALD VERFÜGBAR",
+        "content": "<p>Eine Technologie, die zuvor nur den besten Werksfahrern vorbehalten war, ist nun für alle O'NEAL-Fahrer verfügbar! </p>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_a7TB6c": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Die customized Jerseys werden speziell für Dich direkt hier in Deutschland produziert! Vollständig sublimiert mit Deinem Namen und Deiner Nummer, die in die Grafik eingebettet sind. Dein Name und Nummer werden nicht wie bei herkömmlichen Jerseys nachträglich draufgedruckt, sondern voll sublimentiert. Das bedeutet, dass dein Name und Nummer tatsächlich Teil der Grafik sind. Genieße so den individuellen Look ohne das klebrige Gefühl von gedruckten Zahlen und Schriftzügen.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_GrpQiF": {
+      "type": "gallery",
+      "blocks": {
+        "image_gWKnzz": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/jersey1.jpg",
+            "caption": ""
+          }
+        },
+        "image_gcFnyF": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/jersey3.jpg",
+            "caption": ""
+          }
+        },
+        "image_MpyXT8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/jersey2.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_gWKnzz",
+        "image_gcFnyF",
+        "image_MpyXT8"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_rmiTqd": {
+      "type": "image-with-text-block",
+      "settings": {
+        "reveal_on_scroll": false,
+        "image": "shopify://shop_images/customjersey2.jpg",
+        "mobile_image": "shopify://shop_images/customjersey2-mobile.jpg",
+        "image-size": true,
+        "subheading": "",
+        "title": "PERFORMANCE DRIVEN",
+        "content": "<p>Wähle einfach dein O'NEAL-Jersey aus und gib deinen Namen und deine Nummer an. Dein individuelles, handgefertigtes Jersey wird dann in Deutschland gedruckt, produziert und handgenäht. Bitte beachte, dass Handarbeit und Qualität seine Zeit brauchen. Gib uns deswegen bitte 15 Werkstage Zeit, um dein individuelles Trikot zu produzieren und versenden.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_position": "left",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)",
+        "button_background-mobile": "rgba(0,0,0,0)",
+        "button_text_color_mobile": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_AGWYxG": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p>Das ultimative Race Jersey - Hole dir den gleichen Look wie unsere Werksprofis! Dein Name und deine Nummer sind in perfekter Größe auf dem Rücken sowie der Nackeninnenseite in unserer charakteristischen und exklusiven O’NEAL Raceteam-Schrift sublimentiert.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_zEH6z3": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_gqUChx": {
+          "type": "collection",
+          "settings": {
+            "collection": "custom-jerseys",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_gqUChx"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "Verfügbare Jerseys:",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_JWzBBb": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_KTiUfc": {
+          "type": "collection",
+          "settings": {
+            "collection": "custom-jerseys-adults",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_KTiUfc"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "Verfügbare Jerseys für Kinder:",
+        "content": "",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_EpXDyx": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://youtu.be/KYGQqykKRW4",
+        "background_type": "full_width",
+        "video_size": "medium",
+        "autoplay": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "image_with_text_overlay_wheYzW",
+    "rich_text_a7TB6c",
+    "gallery_GrpQiF",
+    "image_with_text_block_rmiTqd",
+    "rich_text_AGWYxG",
+    "featured_collections_zEH6z3",
+    "featured_collections_JWzBBb",
+    "video_EpXDyx"
+  ]
+}

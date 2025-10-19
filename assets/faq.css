@@ -1,0 +1,73 @@
+.shopify-section.shopify-section--faq section.section {
+    margin: 0px;
+}
+.shopify-section.shopify-section--faq section.section .section__color-wrapper {
+    background: transparent;
+}
+.shopify-section.shopify-section--faq .flex-main-faq .faq .faq__wrapper {
+    width: 100%;
+    max-width: unset;
+}
+.shopify-section.shopify-section--faq .flex-main-faq .faq .faq__wrapper button.collapsible-toggle {
+    padding-inline: 0;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 20px;
+    padding-bottom: 15px;
+}
+.shopify-section.shopify-section--faq .flex-main-faq header.section__header {
+    text-align: left;
+    margin-bottom: 20px;
+}
+.shopify-section.shopify-section--faq .flex-main-faq .faq .faq__wrapper button.collapsible-toggle span.animated-plus {
+    background: #f6f6f6;
+    width: 38px;
+    height: 38px;
+    border-radius: 100px;
+}
+.shopify-section.shopify-section--faq .flex-main-faq .second-part-faq {
+    display: flex;
+}
+.shopify-section.shopify-section--faq .flex-main-faq {
+    display: grid;
+    grid-template-columns: 1fr 613px;
+    gap: 45px;
+    padding-top: 20px;
+    margin-bottom: 100px;
+}
+
+@media (max-width: 767px) {
+    .shopify-section.shopify-section--faq .flex-main-faq {
+        grid-template-columns: 1fr;
+        margin-bottom: 50px;
+    }
+    .shopify-section.shopify-section--faq .flex-main-faq .faq .faq__wrapper button.collapsible-toggle {
+        font-size: 15px;
+        padding-block: 12px;
+    }
+    .shopify-section.shopify-section--faq .flex-main-faq .faq .faq__wrapper button.collapsible-toggle span.animated-plus {
+        width: 28px;
+        height: 28px;
+    }
+    .shopify-section--rich-text section.section .section__color-wrapper .content-box h3.heading.h2 {
+        font-size: 30px;
+    }
+    .shopify-section--rich-text section.section .section__color-wrapper .content-box p {
+        font-size: 15px;
+    }
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

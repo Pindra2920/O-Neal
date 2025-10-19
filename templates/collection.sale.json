@@ -1,0 +1,235 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-banner": {
+      "type": "collection-banner",
+      "settings": {
+        "show_collection_image": true,
+        "show_breadcrumb": false,
+        "activate_search_bar": true,
+        "show_collection_title": true,
+        "show_collection_description": false,
+        "section_height": "medium",
+        "text_width": "medium",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 0,
+        "quick_links": ""
+      }
+    },
+    "cp_story_icon_slider_Qw8bEQ": {
+      "type": "CP-Story-icon-slider",
+      "blocks": {
+        "story_item_4CtJdL": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/sale-helme",
+            "title": "Helme",
+            "icon": "shopify://shop_images/oneal-2srs-square_2024-07-05_05.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_p7t93m": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/sale-jerseys",
+            "title": "Jerseys",
+            "icon": "shopify://shop_images/mtbhose.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_47yXee": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/sale-hosen",
+            "title": "Hosen",
+            "icon": "shopify://shop_images/matrixpants.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_p6AxCc": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/sale-handschuhe",
+            "title": "Handschuhe",
+            "icon": "shopify://shop_images/revolution-2.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_9H7QV6": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/sale-schuhe",
+            "title": "Schuhe",
+            "icon": "shopify://shop_images/moodmx2.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_bdX9WV": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/sale-protektoren",
+            "title": "Protektoren",
+            "icon": "shopify://shop_images/ellbogen_6664ccd9-92e9-47c4-b86b-c034b12b66b3.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_aBcD4V": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/sale-accessories",
+            "title": "Accessories",
+            "icon": "shopify://shop_images/socks-2.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "story_item_4CtJdL",
+        "story_item_p7t93m",
+        "story_item_47yXee",
+        "story_item_p6AxCc",
+        "story_item_9H7QV6",
+        "story_item_bdX9WV",
+        "story_item_aBcD4V"
+      ],
+      "settings": {
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": ""
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "show_sort_by": true,
+        "products_per_page": 12,
+        "mobile_products_per_row": "2",
+        "desktop_products_per_row": 4,
+        "show_filters": true,
+        "show_filter_group_name": false,
+        "show_color_swatch": true,
+        "open_first_filter_group": true,
+        "filter_position": "drawer",
+        "show_model_view": false,
+        "checkfield_color": "#d3cec9",
+        "text_model_view": "Model View",
+        "model_view_image_order": 1,
+        "promotion_position": "top",
+        "promotion_height": "small"
+      }
+    },
+    "faq_NBnYxa": {
+      "type": "faq",
+      "blocks": {
+        "question_pRQdhU": {
+          "type": "question",
+          "settings": {
+            "title": "Forem ipsum dolor sit amet, consectetu?",
+            "answer": "<p>Yes, we ship all over the world. Shipping costs will apply, and will be added at checkout. We run discounts and promotions all year, so stay tuned for exclusive deals.</p>"
+          }
+        },
+        "question_kaKfUq": {
+          "type": "question",
+          "settings": {
+            "title": "Forem ipsum dolor sit amet, consectetu?",
+            "answer": "<p>It depends on where you are. Orders processed here will take 5-7 business days to arrive. Overseas deliveries can take anywhere from 7-16 days. Delivery details will be provided in your confirmation email.</p>"
+          }
+        },
+        "question_D9i8aF": {
+          "type": "question",
+          "settings": {
+            "title": "Forem ipsum dolor sit amet, consectetu?",
+            "answer": "<p>You can contact us through our contact page! We will be happy to assist you.</p>"
+          }
+        },
+        "question_4GMTxd": {
+          "type": "question",
+          "settings": {
+            "title": "Forem ipsum dolor sit amet, consectetu?",
+            "answer": "<p>Write content to help your customers to better understand your products or policies.</p>"
+          }
+        },
+        "question_EQD3rB": {
+          "type": "question",
+          "settings": {
+            "title": "Forem ipsum dolor sit amet, consectetu?",
+            "answer": "<p>Write content to help your customers to better understand your products or policies.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_pRQdhU",
+        "question_kaKfUq",
+        "question_D9i8aF",
+        "question_4GMTxd",
+        "question_EQD3rB"
+      ],
+      "disabled": true,
+      "settings": {
+        "show_navigation": false,
+        "image": "shopify://shop_images/oneal_2024_bike_matrix-split-helmet_matrix-fr-ride-jersey_matrix-shorts_dirt-knee-guard_mayhem-scarz-gloves_flow-spd-shoes_mtb-performance-sock-icon_2_2.png",
+        "title": "FAQ",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "newsletter_new_ThN9hA": {
+      "type": "newsletter-new",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/image_60_2.png",
+        "subheading": "Subscribe to our newsletter",
+        "content": "<p>Promotions, new products and sales. Directly to your inbox.</p>",
+        "text_position": "right",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_wBFU9h": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "title": "Headline SEO Text",
+        "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus. Maecenas eget condimentum velit, sit amet feugiat lectus. </p><p>Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Praesent auctor purus luctus enim egestas, ac scelerisque ante pulvinar. Donec ut rhoncus ex. Suspendisse ac rhoncus nisl, eu tempor urna. Curabitur vel bibendum lorem. Morbi convallis convallis diam sit amet lacinia. Aliquam in elementum tellus.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "collection-banner",
+    "cp_story_icon_slider_Qw8bEQ",
+    "main",
+    "faq_NBnYxa",
+    "newsletter_new_ThN9hA",
+    "rich_text_wBFU9h"
+  ]
+}

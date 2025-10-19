@@ -1,0 +1,144 @@
+{% if product.metafields.custom.material.value != empty and product.metafields.custom.material.value != blank %}
+<link rel="stylesheet" href="{{ 'specification-section.css' | asset_url }}">
+
+
+<section   matchdata=".scroll-to-{{ section.settings.scroll-data }}tab-block" class="sameclass-custom-map target{{ section.id }}css  sameclass-custom-map material-section activec   scroll-to-{{ section.settings.scroll-data }}">
+  <div class="container  custom-cl-wrapper">
+    <div class="inner-cl-material">
+<div class="header-material header-cooamn-tech-spec">
+ <h2 style="color:{{ section.settings.text-color }};">{{ section.settings.title }}</h2> 
+<p style="color:{{ section.settings.text-color }};">{{ section.settings.description }}</p>
+</div>
+{% assign material = product.metafields.custom.material.value %}
+{% assign material_count = material | size %}
+
+
+
+
+
+      <div class="metafield-material-spec">
+
+  <div  class="limit-show-3-spec">
+    
+        {% for value in product.metafields.custom.material.value %}
+          {% if forloop.index <=3 %}
+          
+     <div class="custom-spec-line"><span class="icon-spec-pdp">{%  render 'icon' with 'pdp-spec-icon' %}</span><span style="color:#000001" class="value-spec-pdp">{{ value }}</span></div>
+         
+            {% endif %}
+    {% endfor %}
+  </div>
+    {% if material_count > 3 %}
+          <div  style="display:none" class="after-3-sprc target{{ section.id }}">
+   {% for value in product.metafields.custom.material.value %}
+              {% if forloop.index > 3 %}
+      
+     <div  class="custom-spec-line"><span class="icon-spec-pdp">{%  render 'icon' with 'pdp-spec-icon' %}</span><span style="color:#000001" class="value-spec-pdp">{{ value }}</span></div>
+          
+            {% endif %}
+    {% endfor %}
+       </div>
+         {% endif %}
+       
+    
+      </div>
+      {% if material_count > 3 %}
+     {%- if section.settings.button_text != blank -%}
+              <div class="button-wrapper">
+                <button target=".target{{ section.id }}" style="color:{{ section.settings.button-color }};background:{{ section.settings.button-bg }};" class="custom-sepc-show-more button button--primary">{{ section.settings.button_text | escape }}</button>
+              </div>
+            {%- endif -%} 
+        {% endif %}
+
+     
+    </div>
+
+    {% if section.settings.image_main %} 
+    <div class="spec-image-wrap">
+
+         <img loading="lazy" src="{{ section.settings.image_main | img_url:"master"}}" alt="{{ product.title }}">
+      
+    </div>
+{% endif %}
+
+
+  </div>
+</section>
+
+
+{% endif %}
+
+
+
+{% schema %}
+{
+"name": "Material section",
+  "class": "shopify-section--Material-pdp",
+"tag": "section",
+ 
+"settings": [
+
+  {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Material"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Content",
+      "default": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit interdum, ac aliquet odio mattis.."
+    },
+   {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+
+  
+{
+    "type": "image_picker",
+    "id": "image_main",
+    "label": "image"
+},
+  {
+    "type": "number",
+    "id": "scroll-data",
+    "label": "scroll data"
+},
+
+    {
+"type": "color",
+"id": "text-color",
+"label": "text color ",
+     "default":"#000"
+},
+  
+  {
+"type": "color",
+"id": "button-color",
+"label": "button  color",
+    "default":"#fff"
+},
+  {
+"type": "color",
+"id": "button-bg",
+"label": "button  background",
+    "default":"#000001"
+}
+
+],
+
+"presets": [
+{
+"name": "Material section"
+}
+]
+}
+{% endschema %}

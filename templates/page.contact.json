@@ -1,0 +1,100 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_rETxxp": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/Kontaktiere_uns-Banner.jpg",
+        "subheading": "",
+        "title": "LASS UNS WISSEN, WIE WIR DIR HELFEN KÖNNEN",
+        "content": "<p>VON DER PRODUKTGARANTIE ÜBER DEN SERVICE BIS HIN ZU MEDIEN UND KOMMUNIKATION - UNSER TEAM IST IMMER BEREIT, DIR ZU HELFEN.</p>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_VMJfcU": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "#ONEOFUS",
+        "title": "Kontaktiere uns",
+        "content": "<p><strong>Gravity Sports Group</strong></p><p>O'Neal-Europe GmbH & Co KG<strong><br/></strong>Erich-Blum-Str. 33D-71665 Vaihingen/Enz<br/>Tel.: <a href=\"tel:00497042289000\" target=\"_blank\">+49-7042-289000</a>/<a href=\"tel:004970429499102\" target=\"_blank\">+49-7042-949-9102<br/></a>Fax: +49-7042-2890079<br/><a href=\"mailto:info@oneal-europe.com\">info@oneal-europe.com</a></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_RiazRR": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_jPi7mi": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/Small-Kontaktiere-uns.jpg",
+            "image_mobile": "shopify://shop_images/Small-Kontaktiere-uns-MOBILE.jpg",
+            "tab_label": "Item",
+            "subheading": "AN FOLGENDEN WERKTAGEN, DIE MIT BUNDESDEUTSCHEN FEIERTAGEN ZUSAMMENFALLEN, HABEN WIR GESCHLOSSEN. An DIESEN TAGEN IST UNSER CUSTOMER SERVICE NICHT ERREICHBAR UND ES WERDEN KEINE SENDUNGEN BEARBEITET.",
+            "title": "BETRIEBSFERIEN IN 2025",
+            "content": "<p>Mi, 01.01.2025 – Neujahr<br/>Mo, 06.01.2025 – Heilige Drei Könige <br/>Fr, 18.04.2025 – Karfreitag<br/>Mo, 21.04.2025 – Ostermontag<br/>Do, 01.05.2025 – Tag der Arbeit<br/>Do, 29.05.2025 – Christi Himmelfahrt<br/>Mo, 09.06.2025 – Pfingstmontag<br/>Do, 19.06.2025 – Fronleichnam<br/>Fr, 03.10.2025 – Tag der Deutschen Einheit<br/>Mi, 24.12.2025 – Heiligabend<br/>Do, 25.12.2025 – 1. Weihnachtstag <br/>Fr, 26.12.2025 – 2. Weihnachtstag<br/>Mi, 31.12.2025 – Silvester</p>",
+            "button_text": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_jPi7mi"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_rETxxp",
+    "rich_text_VMJfcU",
+    "ed_image_with_text_RiazRR"
+  ]
+}

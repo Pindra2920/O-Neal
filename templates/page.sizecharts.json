@@ -1,0 +1,142 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_QbdE3Q": {
+      "type": "video",
+      "settings": {
+        "subheading": "test",
+        "title": "test",
+        "video_url": "",
+        "background_type": "boxed",
+        "video_size": "small",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_fPft6r": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=vEdRDrPwPdM",
+        "background_type": "boxed",
+        "video_size": "small",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_4R7NTJ": {
+      "type": "multi-column",
+      "blocks": {
+        "item_MmbwpD": {
+          "type": "item",
+          "settings": {
+            "image": "{{ page.metafields.custom.content_page_video.value }}",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "",
+            "content": "",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_jxcpQF": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal_athletes_andy-schuster_profile.png",
+            "image_width": 94,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "Andi Schuster",
+            "content": "<h4>KARRIEREERFOLGE                    <br/>2nd Place Australien Bike-Trial Championships 2009 (ELITE)<br/>2nd Place German Bike-Trials Championships 2005 (EXPERTS) with regular MTB<br/>2015 Guest appearance in TV Total Stefan Raab<br/>                                </h4>",
+            "link_text": "mehr lesen",
+            "link_url": "",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_9Qb9WE": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal_athletes_boris_profile.png",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "Boris Maillard",
+            "content": "<h4>KARRIEREERFOLGE<br/>2021 German MX1 Champs 2nd                               <br/>2016 German SX1 Cup 5th<br/>2014 German MX Masters 6th             </h4>",
+            "link_text": "mehr lesen",
+            "link_url": "",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_MmbwpD",
+        "item_jxcpQF",
+        "item_9Qb9WE"
+      ],
+      "custom_css": [],
+      "settings": {
+        "reveal_on_scroll": false,
+        "stack_items": true,
+        "subheading": "Subheading",
+        "title": "Athleten",
+        "content": "",
+        "column_alignment": "center",
+        "mobile_item_size": "large",
+        "desktop_item_size": "large",
+        "spacing": "loose",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "video_QbdE3Q",
+    "video_fPft6r",
+    "multi_column_4R7NTJ"
+  ]
+}

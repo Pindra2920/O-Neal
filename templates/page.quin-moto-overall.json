@@ -1,0 +1,153 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "video_HgGcmE": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=OBlnf8U5izQ",
+        "image": "shopify://shop_images/oneal-quin-banner-moto-teaser_1920x1080_v3.jpg",
+        "background_type": "boxed",
+        "video_size": "large",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "slideshow_jpMGgX": {
+      "type": "slideshow",
+      "settings": {
+        "activate_search_bar": false,
+        "search_bar_background": "#000000",
+        "search_bar_border": "#000000",
+        "search_bar_style": "20px",
+        "section_height": "auto",
+        "transition_type": "sweep",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_YPpFVX": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "Du bist allein, verletzt oder bewusstlos  nach einem Crash?",
+        "content": "<p>Das QUIN-System sorgt dafür, dass im Notfall automatisch Hilfe gerufen wird, wenn du selbst dazu nicht mehr in der Lage bist.*</p>",
+        "button_text": "Informiere dich jetzt!",
+        "button_link": "shopify://pages/quin-system",
+        "background_type": "boxed",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "#2fb1d6",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_headline_CDfPMR": {
+      "type": "ed-headline",
+      "settings": {
+        "subheading": "",
+        "title": "QUIN KOMPATIBLE MOTORRAD HELME",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_L6RmK8": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_tgN3wH": {
+          "type": "collection",
+          "settings": {
+            "collection": "quin_landing-page_moto",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_tgN3wH"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 50,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_37yRkD": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h5>*Im Notfall sendet Quin missionskritische Standort-, Gesundheits- und Sicherheitsdaten an den vertrauenswürdigen Personenkreis des Fahrers und an die lokalen Notfalldienste. Benachrichtigungen werden per SMS, E-Mail und Push-Benachrichtigung an Notfallkontakte gesendet. QuinPlus-Mitglieder erhalten zusätzlich Unterstützung durch ein Überwachungszentrum mit 5-Sterne-Service.</h5><h5><strong>Lokale Notfalldienste sind eine optionale Funktion der gebührenpflichtigen QuinPlus-Mitgliedschaft. Gesundheits- und Sicherheitsinformationen sind optional.</strong></h5>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "boxed",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "#2fb1d6",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "video_HgGcmE",
+    "main",
+    "rich_text_jMPQrF",
+    "slideshow_jpMGgX",
+    "rich_text_YPpFVX",
+    "ed_headline_CDfPMR",
+    "featured_collections_L6RmK8",
+    "rich_text_37yRkD"
+  ]
+}

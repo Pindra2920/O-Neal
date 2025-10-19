@@ -1,0 +1,495 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "7e57fcd9-a2af-4b1d-b789-b7f61f67d00e": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "enable_block_styling": true,
+            "block_background": "#f5f5f5",
+            "block_border": "#0d0d0d",
+            "block_font_color": "#0d0d0d",
+            "block_background_selected": "#000000",
+            "block_border_selected": "#000000",
+            "block_font_color_selected": "#ffffff",
+            "block_border_not_available": "#0d0d0d",
+            "block_font_color_not_available": "#0d0d0d",
+            "selector_mode": "block",
+            "color_mode": "variant_image",
+            "size_chart_page": "{{ product.metafields.custom.gr_entabelle_seite.value }}",
+            "redirect_variant_name": "Style:"
+          }
+        },
+        "be84d8e9-e042-48ed-952a-49c8bf2bcd04": {
+          "type": "social_proof_banner",
+          "disabled": true,
+          "settings": {
+            "social_proof_background": "#2e9e7b",
+            "social_proof_text": "#ffffff",
+            "margin": 0,
+            "social_proof_box_style": "10px",
+            "ppl_social_proof": "matiamu",
+            "enable_insta_checkmark": true,
+            "text_social_proof": "und 53.000 andere sind beigeistert von uns",
+            "enable_text_bold": false
+          }
+        },
+        "custom_jerseys_options_WTMPYM": {
+          "type": "Custom-Jerseys-Options",
+          "settings": {
+            "label": "Name",
+            "type": "text",
+            "required": true,
+            "allow_long_text": false,
+            "checked_value": "Yes",
+            "unchecked_value": "No"
+          }
+        },
+        "custom_jerseys_options_TpJyHb": {
+          "type": "Custom-Jerseys-Options",
+          "settings": {
+            "label": "Number",
+            "type": "text",
+            "required": false,
+            "allow_long_text": false,
+            "checked_value": "Yes",
+            "unchecked_value": "No"
+          }
+        },
+        "description_tab_eeHBeb": {
+          "type": "description-tab",
+          "settings": {
+            "title": "Beschreibung"
+          }
+        },
+        "tab_eAWbhA": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "title": "Beschreibung",
+            "answer": "<p>Write content to help your customers to better understand your products or policies.</p>"
+          }
+        },
+        "tab_UgMtTP": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "title": "Lieferumfang",
+            "answer": ""
+          }
+        },
+        "55b78893-f828-4f07-8560-bb3458268c59": {
+          "type": "inventory",
+          "settings": {
+            "inventory_high_color": "#000000",
+            "inventory_low_color": "#f6a429",
+            "inventory_out_of_stock_color": "#2e2e2e",
+            "low_inventory_threshold": 2,
+            "text_in_stock": "in 1-3 Werktagen bei Dir zu Hause"
+          }
+        },
+        "136a629f-7d9f-49d0-8277-16d8527be548": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": false,
+            "show_payment_button": false,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)",
+            "show_qty_discount": true,
+            "qty_discount_title": "Menge auswählen:",
+            "qty_discount_badge_color": "",
+            "qty_discount_font_color": ""
+          }
+        },
+        "acb910ed-5b5d-441c-92c5-c6971ba33cd2": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image_alignment": "center",
+            "image_width": 500,
+            "image_width_mobile": 500
+          }
+        },
+        "17b0625f-9813-4703-950f-bbbd5e86c545": {
+          "type": "store_benefits",
+          "settings": {
+            "benefits_background": "rgba(0,0,0,0)",
+            "benefits_text_color": "#000001",
+            "remove_margins": true,
+            "benefits_border_style": "0",
+            "benefits_text_font_weight": false,
+            "benefit_svg_1": "",
+            "benefit_texte_1": "GRATIS VERSAND AB 100€ (DE)",
+            "benefit_svg_2": "",
+            "benefit_texte_2": "EINFACHE RÜCKSENDUNG",
+            "font_size_desktop": 22,
+            "icon_size_desktop": 40,
+            "font_size_mobile": 10,
+            "icon_size_mobile": 30
+          }
+        },
+        "badge_NGRfkN": {
+          "type": "badge",
+          "disabled": true,
+          "settings": {
+            "color_badge": "#e9e9e9",
+            "color_badge_text": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "7e57fcd9-a2af-4b1d-b789-b7f61f67d00e",
+        "be84d8e9-e042-48ed-952a-49c8bf2bcd04",
+        "custom_jerseys_options_WTMPYM",
+        "custom_jerseys_options_TpJyHb",
+        "description_tab_eeHBeb",
+        "tab_eAWbhA",
+        "tab_UgMtTP",
+        "55b78893-f828-4f07-8560-bb3458268c59",
+        "136a629f-7d9f-49d0-8277-16d8527be548",
+        "acb910ed-5b5d-441c-92c5-c6971ba33cd2",
+        "17b0625f-9813-4703-950f-bbbd5e86c545",
+        "badge_NGRfkN"
+      ],
+      "settings": {
+        "show_vendor": false,
+        "show_sku": true,
+        "show_taxes_included": true,
+        "show_product_rating": false,
+        "show_sticky_add_to_cart": true,
+        "show_title_sticky_add_to_cart": true,
+        "show_variant_selection_sticky_add_to_cart": true,
+        "show_price_sticky_add_to_cart": true,
+        "show_share_buttons": false,
+        "help_page": "",
+        "enable_video_autoplay": true,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "enable_image_zoom_icon": false,
+        "enable_image_zoom_click_mobile": false,
+        "enable_image_zoom_click_desktop": false,
+        "color_video_story": "#0d0d0d",
+        "show_thumbnails_on_mobile": false,
+        "show_arrow_of_thumbnails_on_mobile": true,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide",
+        "show_application_steps": false,
+        "application_steps_background": "#0d0d0d",
+        "application_steps_color": "#f5f5f5",
+        "font_size_application_steps": 12,
+        "application_steps_text_1": "It is a long established fact that a reader will be",
+        "application_steps_text_2": "It is a long established fact that a reader will be",
+        "application_steps_text_3": "It is a long established fact that a reader",
+        "application_steps_text_4": "It is a long established fact that a reader will",
+        "enable_social_proof": false,
+        "social_proof_background": "#ffffff",
+        "social_proof_text": "#000000",
+        "social_proof_box_style": "0",
+        "social_proof_image_1": "shopify://shop_images/d6b2a2e6dcd5e667938fccd7e0781475.jpg",
+        "social_proof_image_2": "shopify://shop_images/60d6f37cd2e7f614fc63a8fd266bccb3.jpg",
+        "ppl_social_proof": "Max, Jan",
+        "enable_insta_checkmark": true,
+        "text_social_proof": "und 213.000+ weitere tragen Unsere Helme",
+        "enable_text_bold": false,
+        "enable_popular_variants": true,
+        "popular_variants_badge": "#de2a2a",
+        "popular_variants_badge_color": "#f5f5f5",
+        "popular_variants_text": "Bestseller",
+        "enable_buy_box": false,
+        "buy_box_border_color": "",
+        "buy_box_bg_color": "",
+        "buy_box_border_radius": 3,
+        "update_prices_on_qty_change": false,
+        "enable-upsell-product": true,
+        "upsell-title": "Vervollständige Dein Set",
+        "upsell-product-1": "{{ product.metafields.custom.upsell_buy_box.value }}"
+      }
+    },
+    "pdp_custom_tabs_yWHdgQ": {
+      "type": "pdp-custom-tabs",
+      "blocks": {
+        "tab_3pBae4": {
+          "type": "tab",
+          "name": "Spezifikationen",
+          "settings": {
+            "tab-title": "Spezifikationen",
+            "target": 1
+          }
+        },
+        "tab_KpwwR7": {
+          "type": "tab",
+          "name": "Technische Details",
+          "settings": {
+            "tab-title": "Technische Details",
+            "target": 2
+          }
+        },
+        "tab_bJgEGF": {
+          "type": "tab",
+          "name": "Material",
+          "settings": {
+            "tab-title": "Material",
+            "target": 3
+          }
+        },
+        "tab_d3zpzc": {
+          "type": "tab",
+          "name": "Videos",
+          "settings": {
+            "tab-title": "Videos",
+            "target": 4
+          }
+        }
+      },
+      "block_order": [
+        "tab_3pBae4",
+        "tab_KpwwR7",
+        "tab_bJgEGF",
+        "tab_d3zpzc"
+      ],
+      "settings": {}
+    },
+    "spezifikation_section_pdp_Ny8FbR": {
+      "type": "Spezifikation-section-pdp",
+      "settings": {
+        "title": "Spezifikation",
+        "description": "",
+        "button_text": "Mehr erfahren",
+        "button_link": "#",
+        "image_main": "{{ product.metafields.custom.spezifikation_bild_.value }}",
+        "scroll-data": 1,
+        "text-color": "#000000",
+        "button-color": "#ffffff",
+        "button-bg": "#000001"
+      }
+    },
+    "technical_data_pdp_section_iiyEAx": {
+      "type": "technical-data-pdp-section",
+      "settings": {
+        "title": "Technische Daten",
+        "description": "",
+        "button_text": "Mehr erfahren",
+        "button_link": "#",
+        "image_main": "{{ product.metafields.custom.technische_daten_bild.value }}",
+        "scroll-data": 2,
+        "text-color": "#000000",
+        "button-color": "#ffffff",
+        "button-bg": "#000001"
+      }
+    },
+    "material_section_pdp_VAgxWq": {
+      "type": "material-section-pdp",
+      "name": "Material section",
+      "settings": {
+        "title": "Material",
+        "description": "",
+        "button_text": "",
+        "button_link": "",
+        "scroll-data": 3,
+        "text-color": "#000000",
+        "button-color": "#ffffff",
+        "button-bg": "#000001"
+      }
+    },
+    "video_section_pdp_Bai8tK": {
+      "type": "Video-section-pdp",
+      "blocks": {
+        "block_MAGnJJ": {
+          "type": "block",
+          "settings": {
+            "video-url": "https://cdn.shopify.com/videos/c/o/v/bc1e9daebcbf4736b8f0929a0743aed8.mp4",
+            "title": "MTB KOLLEKTION 2025",
+            "description": "Die MTB Kollektion 2025 hat einiges an Updates in den Bereichen Gear, Helme, Protektion und Zubehör in petto – und das mit brandneuen Designs und Farben."
+          }
+        },
+        "block_gcJ9xa": {
+          "type": "block",
+          "settings": {
+            "video-url": "https://cdn.shopify.com/videos/c/o/v/55e57e590bd841099cb95f49af8e59ee.mp4",
+            "title": "PRODIGY FIVE FIVE",
+            "description": "Die PRODIGY-Linie ist die Krönung von 50 Jahren harter Arbeit und Hingabe, um den O'NEAL-Fahrern das Beste zu bieten, was es gibt."
+          }
+        },
+        "block_zqFD8J": {
+          "type": "block",
+          "settings": {
+            "video-url": "https://cdn.shopify.com/videos/c/o/v/8ddda40b71554fa98edc24e7244d6471.mov",
+            "title": "UNSERE JÜNGSTEN RIDER",
+            "description": "Seit über 50 Jahren stellt O'NEAL die beste Ausrüstung und den sichersten Schutz für Kinder her. Egal, ob sie nur zum Spaß fahren oder schon kleine Profis sind."
+          }
+        }
+      },
+      "block_order": [
+        "block_MAGnJJ",
+        "block_gcJ9xa",
+        "block_zqFD8J"
+      ],
+      "settings": {
+        "heading": "50 YEARS FASTER | SETTING THE BAR SINCE 1970",
+        "scroll-data": 4,
+        "text-color": "#000000"
+      }
+    },
+    "mood_images_desktop_3VViyJ": {
+      "type": "mood-images-desktop",
+      "settings": {
+        "cl1_img_1": "shopify://shop_images/03.jpg",
+        "cl1_img_2": "shopify://shop_images/01.jpg",
+        "cl2_img_1": "shopify://shop_images/gallery3.jpg",
+        "cl2_img_2": "shopify://shop_images/05_1e1c41c3-6462-45d4-ab34-62441dd41465.jpg",
+        "cl3_img_1": "shopify://shop_images/04.jpg",
+        "cl3_img_2": "shopify://shop_images/02.jpg"
+      }
+    },
+    "mood_images_section_mobile_HaCHf7": {
+      "type": "mood-images-section-mobile",
+      "settings": {
+        "cl1_img_1": "shopify://shop_images/mobile.jpg",
+        "cl2_img_1": "shopify://shop_images/01.jpg",
+        "cl2_img_2": "shopify://shop_images/05.jpg",
+        "cl3_img_1": "shopify://shop_images/04.jpg",
+        "cl3_img_2": "shopify://shop_images/02.jpg"
+      }
+    },
+    "ed_text_with_icons_bPgz4D": {
+      "type": "ed-text-with-icons",
+      "blocks": {
+        "item_ChiNwz": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-box",
+            "custom_icon": "shopify://shop_images/Group.svg",
+            "custom_icon_width": 50,
+            "title": "CRASH REPLACEMENT",
+            "title-mobile": "Crash Replacement",
+            "content": "<p>Dein O’NEAL Helm ist kaputt gegangen oder du bist damit gestürzt? Wir sind für dich da! </p>"
+          }
+        },
+        "item_m6D9pR": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-phone",
+            "custom_icon": "shopify://shop_images/Group_4362cdbb-d18a-4597-97af-ecf362c10bc4.svg",
+            "custom_icon_width": 50,
+            "title": "SCHNELLER VERSAND",
+            "title-mobile": "SCHNELLER VERSAND",
+            "content": "<p>Deine Bestellung verlässt unser Lager in der Regel bereits am darauffolgenden Tag.</p>"
+          }
+        },
+        "item_EQTGVi": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-email",
+            "custom_icon": "shopify://shop_images/Thumbs_up_Like.svg",
+            "custom_icon_width": 50,
+            "title": "Kontaktiere uns",
+            "title-mobile": "Kontaktiere uns",
+            "content": "<p>Du hast Fragen zum Produkt oder zum Versand? Kein Problem wir helfen gerne! </p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_ChiNwz",
+        "item_m6D9pR",
+        "item_EQTGVi"
+      ],
+      "settings": {
+        "background": "#f6f6f6",
+        "text_color": "#000001",
+        "text_position": "left"
+      }
+    },
+    "57677b04-6df3-46a3-b9a3-9de98ca9cc32": {
+      "type": "product-recommendations",
+      "settings": {
+        "subheading": "",
+        "title": "Das wird Dir auch gefallen",
+        "recommendations_count": 4,
+        "products": "{{ product.metafields[\"shopify--discovery--product_recommendation\"].complementary_products.value }}",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "newsletter_new_BT3z3a": {
+      "type": "newsletter-new",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/image_60_1.png",
+        "subheading": "Subscribe to our newsletter",
+        "content": "<p>Promotions, new products and sales. Directly to your inbox.</p>",
+        "text_position": "right",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "product-content": {
+      "type": "product-content",
+      "disabled": true,
+      "settings": {
+        "enable_desktop_accordion": false
+      }
+    },
+    "17192418197add698e": {
+      "type": "apps",
+      "blocks": {
+        "klaviyo_email_marketing_sms_form_embed_block_LFUzMk": {
+          "type": "shopify://apps/klaviyo-email-marketing-sms/blocks/form-embed-block/2632fe16-c075-4321-a88b-50b567f42507",
+          "settings": {
+            "formId": "TxayUQ"
+          }
+        }
+      },
+      "block_order": [
+        "klaviyo_email_marketing_sms_form_embed_block_LFUzMk"
+      ],
+      "settings": {
+        "include_horizontal_margins": true,
+        "include_vertical_margins": true
+      }
+    },
+    "custom_liquid_dPhqGe": {
+      "type": "custom-liquid",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "liquid": "<script type=\"text/javascript\">\nvar _learnq = _learnq || [];\n\tdocument.getElementById(\"AddToCart\").addEventListener('click',function (){\n \t\t_learnq.push(['track', 'Added to Cart', item]);\n\t});</script>",
+        "add_vertical_spacing": false,
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "pdp_custom_tabs_yWHdgQ",
+    "spezifikation_section_pdp_Ny8FbR",
+    "technical_data_pdp_section_iiyEAx",
+    "material_section_pdp_VAgxWq",
+    "video_section_pdp_Bai8tK",
+    "mood_images_desktop_3VViyJ",
+    "mood_images_section_mobile_HaCHf7",
+    "ed_text_with_icons_bPgz4D",
+    "57677b04-6df3-46a3-b9a3-9de98ca9cc32",
+    "newsletter_new_BT3z3a",
+    "product-content",
+    "17192418197add698e",
+    "custom_liquid_dPhqGe"
+  ]
+}

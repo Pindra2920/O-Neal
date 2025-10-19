@@ -1,0 +1,254 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-banner": {
+      "type": "collection-banner",
+      "settings": {
+        "show_collection_image": true,
+        "show_breadcrumb": false,
+        "activate_search_bar": true,
+        "show_collection_title": true,
+        "show_collection_description": false,
+        "section_height": "small",
+        "text_width": "medium",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 0,
+        "quick_links": ""
+      }
+    },
+    "cp_story_icon_slider_Qw8bEQ": {
+      "type": "CP-Story-icon-slider",
+      "blocks": {
+        "story_item_p7t93m": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kinder-motocross-helme",
+            "title": "Helme",
+            "icon": "shopify://shop_images/mxkidshelm_077afb70-9f3e-433b-bcb5-254015bad9ac.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_47yXee": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kinder-motocross-brillen",
+            "title": "Brillen",
+            "icon": "shopify://shop_images/b-30_3e9a11ae-af46-4998-9548-de77683da240.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_p6AxCc": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kinder-motocross-kleidung",
+            "title": "Jerseys",
+            "icon": "shopify://shop_images/kidsjersey_fce2ddd5-1901-4e3e-8b81-d173093d4e7d.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_MigyUJ": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kinder-motocross-hosen",
+            "title": "Hosen",
+            "icon": "shopify://shop_images/kidsmxpants.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_AGC4cN": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kinder-motocross-handschuhe",
+            "title": "Handschuhe",
+            "icon": "shopify://shop_images/kidsgloves_9b4e9e9b-79a3-4918-ba03-b994afac0414.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_dKXgRz": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motocross-kinder-protektoren",
+            "title": "Protektoren",
+            "icon": "shopify://shop_images/kidsprotector_1ebf2f6b-f052-4785-ad24-07418282b427.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_aBcD4V": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kinder-motocross-stiefel",
+            "title": "Stiefel",
+            "icon": "shopify://shop_images/KIDS.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_9H7QV6": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kinder-motocross-socken",
+            "title": "Socken",
+            "icon": "shopify://shop_images/socks-2.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_KR8xW6": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kinder-motocross-ersatzteile",
+            "title": "Ersatzteile",
+            "icon": "shopify://shop_images/grips_3f296127-5c9f-4fbe-9b48-0a448c1e1913.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "story_item_p7t93m",
+        "story_item_47yXee",
+        "story_item_p6AxCc",
+        "story_item_MigyUJ",
+        "story_item_AGC4cN",
+        "story_item_dKXgRz",
+        "story_item_aBcD4V",
+        "story_item_9H7QV6",
+        "story_item_KR8xW6"
+      ],
+      "settings": {
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": ""
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "show_sort_by": true,
+        "products_per_page": 12,
+        "mobile_products_per_row": "2",
+        "desktop_products_per_row": 4,
+        "show_filters": true,
+        "show_filter_group_name": false,
+        "show_color_swatch": true,
+        "open_first_filter_group": true,
+        "filter_position": "drawer",
+        "show_model_view": false,
+        "checkfield_color": "#d3cec9",
+        "text_model_view": "Model View",
+        "model_view_image_order": 1,
+        "promotion_position": "top",
+        "promotion_height": "small"
+      }
+    },
+    "faq_NBnYxa": {
+      "type": "faq",
+      "blocks": {
+        "question_pRQdhU": {
+          "type": "question",
+          "settings": {
+            "title": "Wie und wie lange kann ich meine Ware zurücksenden?",
+            "answer": "<p>Natürlich kann es vorkommen, dass ein Produkt nicht so passt wie gewünscht. Deshalb hast du bei uns die Möglichkeit deine Bestellung nach Erhalt innerhalb von 30Tagen zurückzugeben. </p><p>Du kannst in den Bestellungen in deinem Kundenkonto den Artikel den du an uns zurücksenden möchtest auswählen und eine Rücksendung beantragen.</p><p>Die Kosten der Retoure belaufen sich auf 6,99€ und werden von der Rückerstattung abgezogen.</p><p>Diese Kosten beinhalten die Gebühren für den Rückversand und die Verwaltungskosten der Rücksendung.</p>"
+          }
+        },
+        "question_kaKfUq": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe Fragen zu einem Produkt oder meiner Bestellung. An wen kann ich mich wenden?",
+            "answer": "<p>Wir sind Mo - Fr von 09:00 Uhr - 18:00 Uhr für dich unter <a href=\"mailto:info@oneal-europe.com\" target=\"_blank\" title=\"mailto:info@oneal-europe.com\"><span style=\"text-decoration:underline\">info@oneal-europe.com</span></a>, per Chat oder per Telefon unter +49 7042-28900-0 erreichbar </p>"
+          }
+        },
+        "question_D9i8aF": {
+          "type": "question",
+          "settings": {
+            "title": "Welche Vorteile habe ich, wenn ich mich registriere oder zum Newsletter anmelde?",
+            "answer": "<p>Abonniere unseren Newsletter und erhalte 10% bei deinem nächsten Einkauf. Du bist immer Up to Date was unsere Produkte, Teamfahrer, Sonderangebote und exklusiven Giveaways angeht und kannst somit schneller davon profitieren</p>"
+          }
+        },
+        "question_4GMTxd": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich einen Artikel personalisieren lassen?",
+            "answer": "<p>Unserer beliebtesten Jerseys, kannst Du Dir mit Namen und Nummer personalisieren. Die Jerseys werden hier in Deutschland speziell für Dich produziert und kommen nach 2 Wochen bei Dir an.</p>"
+          }
+        },
+        "question_EQD3rB": {
+          "type": "question",
+          "settings": {
+            "title": "Wie werde ich gesponsert?",
+            "answer": "<p>Bewerbe Dich gerne für unser Sponsorship Programm. Wir freuen uns immer über talentierte und engagierte Athleten im Bereich Motocross und Mountainbike</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_pRQdhU",
+        "question_kaKfUq",
+        "question_D9i8aF",
+        "question_4GMTxd",
+        "question_EQD3rB"
+      ],
+      "settings": {
+        "show_navigation": false,
+        "image": "shopify://shop_images/kidsmxpants.jpg",
+        "title": "FAQ",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "newsletter_new_ThN9hA": {
+      "type": "newsletter-new",
+      "settings": {
+        "image": "shopify://shop_images/image_60_2.png",
+        "subheading": "Subscribe to our newsletter",
+        "content": "<p>Promotions, new products and sales. Directly to your inbox.</p>",
+        "text_position": "right",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_wBFU9h": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<p><strong>Statte deinen jungen Rider mit der Motocross-Ausrüstung von O’NEAL für Kinder aus.</strong> Unsere Kollektion umfasst eine Vielzahl an strapazierfähiger und bequemer Ausrüstung wie Helme, Handschuhe, Trikots, Hosen und Schutzkleidung. Alle Produkte sind mit der neuesten Technologie ausgestattet, damit dein Kind sicher und bequem auf der Motocross-Strecke unterwegs ist.</p><p><span style=\"text-decoration:underline\"><strong>Vertraue darauf, dass die Marke O’NEAL die beste Motocross-Ausrüstung für dein Kind bietet.</strong></span></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "collection-banner",
+    "cp_story_icon_slider_Qw8bEQ",
+    "main",
+    "faq_NBnYxa",
+    "newsletter_new_ThN9hA",
+    "rich_text_wBFU9h"
+  ]
+}

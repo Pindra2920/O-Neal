@@ -1,0 +1,72 @@
+{%- case text_size_class -%}
+    {%- when 'small' -%}
+        {%- assign text_size_class = 'text--xsmall' -%}
+    {%- when 'normal' -%}
+        {%- assign text_size_class = 'text--small' -%}
+    {%- when 'large' -%}
+        {%- assign text_size_class = '' -%}
+{%- endcase -%}
+
+<div id="text-banner-widget">
+    <div class="widget-wrapper {{ text_size_class }}">
+        <a target='_blank' style='text-decoration: none; color: black;'
+           href="{{ settings.widget_link }}">
+            <strong class="keyword" style="color: {{ settings.text_color }}">{{ settings.keyword }}</strong> <span class="js-reviewStarHeader" style="color: {{ settings.text_color }}"></span>
+        </a>
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+<path d="M0 10.0004C0 15.5227 4.47734 20 9.99959 20C15.5227 20 20 15.5227 20 10.0004C20 4.47734 15.5227 0 9.99959 0C4.47734 0 0 4.47734 0 10.0004ZM6.96002 11.8089C7.065 11.4767 6.94853 11.1142 6.66885 10.9051C5.92905 10.3523 4.46914 9.26225 3.48903 8.53065C3.34714 8.42485 3.28973 8.24031 3.3455 8.07218C3.40127 7.90486 3.55792 7.79168 3.73426 7.79168H7.53496C7.88846 7.79168 8.20258 7.56531 8.31331 7.22903C8.61267 6.32438 9.20812 4.52573 9.60344 3.33402C9.6584 3.1667 9.81505 3.05352 9.99221 3.0527C10.1685 3.0527 10.3252 3.16588 10.3818 3.3332C10.7804 4.52573 11.3832 6.32684 11.6859 7.23149C11.7974 7.56613 12.1107 7.79168 12.4634 7.79168C13.3623 7.79168 15.0945 7.79168 16.2731 7.79168C16.4495 7.79168 16.6061 7.90404 16.6619 8.07135C16.7177 8.23867 16.6611 8.42321 16.52 8.52901C15.5423 9.26553 14.0824 10.3654 13.3434 10.9215C13.0662 11.1306 12.9506 11.4923 13.0556 11.8245C13.341 12.7267 13.9135 14.5352 14.3006 15.7564C14.3547 15.9278 14.2916 16.114 14.1448 16.2165C13.9988 16.319 13.8019 16.3149 13.66 16.2059C12.6775 15.4521 11.243 14.3506 10.4917 13.774C10.1964 13.5477 9.78552 13.5485 9.49108 13.7757C8.74636 14.3514 7.33156 15.4456 6.35801 16.1985C6.21612 16.3084 6.01927 16.3133 5.87246 16.2108C5.72483 16.1074 5.66168 15.9213 5.71581 15.7507C6.10293 14.5253 6.67459 12.7136 6.96002 11.8089Z" fill="white"/>
+</svg>
+    </div>
+</div>
+
+{% if settings.star_color != blank %}
+    <style>
+        #text-banner-widget .fa-star {
+            color: {{ settings.star_color }} !important;
+        }
+    </style>
+{% endif %}
+
+{% if settings.show_not_reviews_amount %}
+
+    <style>
+        .ed-reviews-amount {
+            display: none;
+        }
+    </style>
+
+{% endif %}
+
+<script>
+
+   $(document).ready(function () {
+    (async function () {
+        const reviewStarHeader = $('.js-reviewStarHeader');
+
+        try {
+            let reviewsioUrlKey = '{{ store_id }}';
+            const revsData = await fetch('https://api.reviews.io/reviews?store=' + reviewsioUrlKey).then(data => data.json()).then(resp => resp);
+            
+            const { total_reviews, average_rating } = revsData.stats;
+            const edMinusReviews = {{ settings.minus_amount }};
+            const sumReviews = total_reviews - edMinusReviews;
+            let edReviewString = 'Bewertungen';
+            var reviewsIoRating = parseFloat(revsData.average_rating);
+            var roundedRating = Math.ceil(reviewsIoRating * 10) / 10;
+            
+            let ratingHtml = '';
+            for (var i = 1; i <= 5; i++) {
+                if (Math.round(reviewsIoRating) >= i) {
+                    ratingHtml += '<i class="fa fa-star"></i>';
+                }
+            }
+          $(".js-reviewStarHeader").html('<span class="announs-review">'+ratingHtml+'</span>'+'<strong>' + revsData.average_rating +'</strong>' +'<span class="custom-rste-text">basierend auf </span><strong>' + revsData.review_count / 1000 + '</strong><span class="end-text">Bewertungen</span>' );
+            // reviewStarHeader.html(ratingHtml + '<span class="review-count-main">' + roundedRating + '</span>');
+        } catch (err) {
+            // handle error
+            console.error(err);
+        }
+    })();
+});
+
+</script>

@@ -1,0 +1,185 @@
+{% if section.settings.activate_additional_announcement_bar %}
+    <style>
+        {% if section.settings.show_additional_announcement_bar == 'index' %}
+            {% unless template == 'index' %}
+                .ed-additional-announcement-bar {
+                    display: none !important;
+                }
+            {% endunless %}
+        {% endif %}
+        .ed-additional-announcement-bar .ed-announcement-bar-list {
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 32px;
+            padding: 0 !important;
+        }
+        .countdown__main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        span.countdown__text {
+            margin-right: 5px;
+        }
+
+      
+.clipboard {
+  position: relative;
+}
+/* You just need to get this field */
+.copy-input {
+     background: transparent;
+  width: 100%;
+  cursor: pointer;
+
+  border:none;
+
+
+ 
+}
+.copy-input:focus {
+  outline:none;
+}
+
+.copy-btn {
+  width:40px;
+  background-color: #eaeaeb;
+  font-size: 18px;
+  padding: 6px 9px;
+  border-radius: 5px;
+  border:none;
+  color:#6c6c6c;
+  margin-left:-50px;
+  transition: all .4s;
+}
+.copy-btn:hover {
+  transform: scale(1.3);
+  color:#1a1a1a;
+  cursor:pointer;
+}
+
+.copy-btn:focus {
+  outline:none;
+}
+
+.copied {
+ 
+ 
+  opacity:0;
+  position:fixed;
+	bottom: 50%;
+	left: 0;
+	right: 0;
+	margin: auto;
+
+ 
+  
+ 
+  transition: .4s opacity;
+}
+/* You just need to get this field */
+
+
+    </style>
+
+    <div class="countdown__main ed-additional-announcement-bar" style="background-color: {{ section.settings.background_additional_announcement_bar }}; color: {{ section.settings.text_color_additional_announcement_bar }};">
+        <div class="ed-announcement-bar-list">
+            <div class="ed-announcement-bar-item">
+                {% if section.settings.text_additional_announcement_bar %}
+                  
+                     
+                   
+                        <div class="countdown js-countdown" data-date="{{ section.settings.date }}" data-time="{{ section.settings.time }}" data-completed="show_text">
+                            <div class="countdown__bg">
+                                <span class="countdown__bg-overlay" style="background-color: rgba(var(--color-overlay), 0.7)"></span>
+                            </div>
+                            <div class="container countdown__container">
+                                <div class="countdown__wrapper">
+                                    <div style="display:none" class="countdown__main">
+                                        <span class="countdown__text">{{ section.settings.text_additional_announcement_bar }}</span>
+                                      <div class="clipboard">
+<input onclick="copy()" style="color: {{ section.settings.text_color_additional_announcement_bar }};" class="copy-input" value='"{{ section.settings.Code_coupoan }}"' id="copyClipboard" readonly>
+
+</div>
+<div id="copied-success" class="copied">
+  <span>kopiert!</span>
+</div>
+                                        <span class="countdown__timer"></span>
+                                    </div>
+                                    <div style="display:none" class="countdown__end-info">{{ section.settings.text_additional_announcement_bar_after }}</div>
+                                </div>
+                            </div>
+                        </div>
+                  
+                {% endif %}
+            </div>
+        </div>
+    </div>
+{% endif %}
+<script>
+  function copy() {
+  let copyText = document.getElementById("copyClipboard");
+  let copySuccess = document.getElementById("copied-success");
+  copyText.select();
+  copyText.setSelectionRange(0, 99999); 
+  navigator.clipboard.writeText(copyText.value);
+  
+ copySuccess.style.opacity = "1";
+ setTimeout(function(){ copySuccess.style.opacity = "0" }, 500);
+}
+    $(document).ready(function () {
+
+
+      
+        function initTimer() {
+            $(".js-countdown").each(function () {
+                var userDate = $(this).data("date");
+                var userTime = $(this).data("time");
+                var completedCountdown = $(this).data("completed");
+                var countdownMain = $(this).find(".countdown__main");
+                var countdownHeading = $(this).find(".countdown__end-info");
+                var section = $(this).parent(".shopify-section");
+
+                var countdownDate = new Date(userDate + "T" + userTime);
+                var now = new Date();
+                var distance = countdownDate.getTime() - now.getTime();
+                var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                if (distance < 0 && completedCountdown === "hide_section") {
+                    clearInterval(timerInterval);
+                    section.stop(false, false).fadeOut(0);
+                } else if (distance < 0 && completedCountdown === "show_text") {
+                    countdownMain.stop(false, false).fadeOut(0);
+                    countdownHeading.stop(false, false).fadeIn();
+                } else {
+                    countdownMain.show();
+                    updateTimer(days, hours, minutes, seconds, countdownMain.find('.countdown__timer'));
+                }
+            });
+        }
+
+    function updateTimer(days, hours, minutes, seconds, timerElement) {
+    var timerText = '';
+    if (days > 0) {
+        timerText += days + '<b> Tage </b>';
+    }
+    timerText += hours + ' <b>Std. : </b>' + minutes + '<b> M. : </b>' + seconds + '<b> S.</b>';
+    timerElement.html(timerText);
+}
+
+
+        var timerInterval = setInterval(initTimer, 1000);
+
+        $(document).on("shopify:section:load shopify:section:reorder", function () {
+            if (!document.hidden) {
+                clearInterval(timerInterval);
+                timerInterval = setInterval(initTimer, 1000);
+            }
+        });
+    });
+</script>

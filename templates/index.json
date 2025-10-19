@@ -1,0 +1,579 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "image_8dXNBT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal_sierra-rs-banner_d2c_2160x1080_ae15fe80-5ec7-4d63-970d-b9496aea38e1.jpg",
+            "mobile_image": "shopify://shop_images/oneal_sierra-rs-banner_d2c_1000x1400_4a0ce905-0e35-4cdb-9903-18f1e06cab7f.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "shopify://pages/sierra-rs",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_QGrF4N": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2026-startpage-banner_mayhem-hexx.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mx-2026-lp-banner_mayhem-hexx_mobile.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "shopify://pages/mx-2026",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_hW3Wki": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Sommer_Sale_und_Super_Deals_2160_1080_V3.jpg",
+            "mobile_image": "shopify://shop_images/Sommer_Sale_und_Super_Deals_1000_1400_Mobile.jpg",
+            "text_position": "bottom_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "Zum Sale",
+            "button_1_link": "shopify://collections/summersale",
+            "button_2_text": "Zu den Deals",
+            "button_2_link": "shopify://collections/summer-deals",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_erk8JV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-quin-startpage_teaser_2160x1080_v3.jpg",
+            "mobile_image": "shopify://shop_images/oneal-quin-banner_startpage_1000x1400_mtb_v3.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "shopify://pages/quin-mtb",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        },
+        "image_ywLUiG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-mtb-collection_TRAILFINDER-EVO-startpage_2160x1080_f564d636-3358-4e20-bb4a-1758af969b03.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mtb-2025-TRAILFINDER-EVO-helmet_startpage_1000x1400_d1e3be7a-710a-4600-979c-31d6eb5ec16a.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "shopify://pages/quin-mtb",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_8dXNBT",
+        "image_QGrF4N",
+        "image_hW3Wki",
+        "image_erk8JV",
+        "image_ywLUiG"
+      ],
+      "custom_css": [],
+      "settings": {
+        "activate_search_bar": true,
+        "search_bar_background": "#f5f5f5",
+        "search_bar_border": "rgba(0,0,0,0)",
+        "search_bar_style": "20px",
+        "section_height": "medium",
+        "transition_type": "sweep",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "hp_story_icon_slider_QrThrG": {
+      "type": "Hp-story-icon-slider",
+      "blocks": {
+        "story_item_TbWxJU": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/quin-bundles",
+            "title": "Bundles",
+            "icon": "shopify://shop_images/oneal-quin-banner-button_square_v3.jpg",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_y33n6w": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/mountainbike",
+            "title": "MTB",
+            "icon": "shopify://shop_images/startpage-category-over-thumbs_2025_mtb_01.jpg",
+            "stories_text_color": "#000001",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_YcTNpr": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motocross",
+            "title": "Motocross",
+            "icon": "shopify://shop_images/startpage-category-over-thumbs_2025_mx_02.jpg",
+            "stories_text_color": "#000001",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_fWbHjP": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motorrad",
+            "title": "Motorrad",
+            "icon": "shopify://shop_images/startpage-category-over-thumbs_2025_moto_04.jpg",
+            "stories_text_color": "#000001",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_TgWGhd": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/kinder",
+            "title": "Kinder",
+            "icon": "shopify://shop_images/startpage-category-over-thumbs_2025_kids_02.jpg",
+            "stories_text_color": "#000001",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "story_item_TbWxJU",
+        "story_item_y33n6w",
+        "story_item_YcTNpr",
+        "story_item_fWbHjP",
+        "story_item_TgWGhd"
+      ],
+      "custom_css": [
+        ".hp-story-icon-slider {margin-top: -40px;}"
+      ],
+      "settings": {
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": ""
+      }
+    },
+    "featured-collections": {
+      "type": "featured-collections",
+      "blocks": {
+        "ad6bddaa-c867-4f25-bd0f-28d1d1b1d2e7": {
+          "type": "collection",
+          "settings": {
+            "collection": "bestseller-mountainbike",
+            "label": "Mountainbike",
+            "button_text": "",
+            "button_url": "shopify://collections/men"
+          }
+        },
+        "collection-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "bestseller-motocross",
+            "label": "Motocross",
+            "button_text": "",
+            "button_url": "shopify://collections"
+          }
+        },
+        "collection_byHbBE": {
+          "type": "collection",
+          "settings": {
+            "collection": "bestseller-motorrad",
+            "label": "Motorrad",
+            "button_text": "",
+            "button_url": "shopify://collections"
+          }
+        },
+        "collection_gtcYy4": {
+          "type": "collection",
+          "settings": {
+            "collection": "bestseller-kinder",
+            "label": "KInder",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "collection_MT7qxm": {
+          "type": "collection",
+          "settings": {
+            "collection": "bestseller-oneal-exklusiv",
+            "label": "O'NEAL Exklusiv",
+            "button_text": "",
+            "button_url": "shopify://collections"
+          }
+        }
+      },
+      "block_order": [
+        "ad6bddaa-c867-4f25-bd0f-28d1d1b1d2e7",
+        "collection-1",
+        "collection_byHbBE",
+        "collection_gtcYy4",
+        "collection_MT7qxm"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "Eure Bestseller",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_text_with_icons_BecwwK": {
+      "type": "ed-text-with-icons",
+      "blocks": {
+        "item_DXjD3F": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-box",
+            "custom_icon": "shopify://shop_images/Group.svg",
+            "custom_icon_width": 50,
+            "title": "CRASH REPLACEMENT",
+            "title-mobile": "Crash Replacement",
+            "content": "<p>Dein O’NEAL Helm ist kaputt gegangen oder du bist damit gestürzt? Wir sind für dich da.</p>"
+          }
+        },
+        "item_HGKQHR": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "icon": "picto-lock",
+            "custom_icon": "shopify://shop_images/Group_9bcca02e-b14d-4128-98e8-feeadb3a7480.svg",
+            "custom_icon_width": 50,
+            "title": "GRATIS GOODIE",
+            "title-mobile": "GRATIS GOODIE",
+            "content": "<p>Ab einem Bestellwert von 20€ kannst du dir ein gratis Goodie in den Warenkorb legen.</p>"
+          }
+        },
+        "item_jydn9b": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-like",
+            "custom_icon": "shopify://shop_images/Thumbs_up_Like.svg",
+            "custom_icon_width": 50,
+            "title": "SPONSORING",
+            "title-mobile": "SPONSORING",
+            "content": "<p>Du fährst professionell? Werde Teil des O'Neal Europe Ambassador-Programm und damit #oneofus.</p>"
+          }
+        },
+        "item_tVrTGn": {
+          "type": "item",
+          "settings": {
+            "icon": "picto-email",
+            "custom_icon": "shopify://shop_images/Group_21da1b18-aa4f-4612-b61d-174a0c69fea8.svg",
+            "custom_icon_width": 50,
+            "title": "MX BEKLEIDUNG SEIT 1970",
+            "title-mobile": "MX Bekleidung seit 1970",
+            "content": "<p>50 YEARS FASTER - Vorreiter und Bahnbrecher im Bereich der MX und MTB Bekleidung.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_DXjD3F",
+        "item_HGKQHR",
+        "item_jydn9b",
+        "item_tVrTGn"
+      ],
+      "settings": {
+        "background": "#f6f6f6",
+        "text_color": "#000001",
+        "text_position": "left"
+      }
+    },
+    "custom_review_tHRgiY": {
+      "type": "custom-review",
+      "settings": {
+        "subheading": "",
+        "title": "Das sagen Unsere Kund*innen",
+        "liquid": "<script src=\"https://widget.reviews.co.uk/carousel-inline-iframeless/dist.js?_t=2024070416\"></script>\n<link rel=\"stylesheet\" href=\"https://assets.reviews.io/css/widgets/carousel-widget.css?_t=2024070416\">\n<link rel=\"stylesheet\" href=\"https://assets.reviews.io/iconfont/reviewsio-icons/style.css?_t=2024070416\">\n<div id=\"reviewsio-carousel-widget\"></div>\n<script>\n\nnew carouselInlineWidget('reviewsio-carousel-widget',{\n      /*Your REVIEWS.io account ID:*/\n      store: 'oneal-europe.myshopify.com',\n      sku: '',\n      lang: 'de',\n      carousel_type: 'topHeader',\n      styles_carousel: 'CarouselWidget--topHeader--withcards',\n\n      /*Widget settings:*/\n      options:{\n        general:{\n          /*What reviews should the widget display? Available options: company, product, third_party. You can choose one type or multiple separated by comma.*/\n          review_type: 'company, product, third_party',\n          /*Minimum number of reviews required for widget to be displayed*/\n          min_reviews: '1',\n          /*Maximum number of reviews to include in the carousel widget.*/\n          max_reviews: '20',\n          address_format: 'CITY, COUNTRY',\n          /*Carousel auto-scrolling speed. 3000 = 3 seconds. If you want to disable auto-scroll, set this value to false.*/\n          enable_auto_scroll: 10000,\n        },\n        header:{\n          /*Show overall rating stars*/\n          enable_overall_stars: true,\n          rating_decimal_places: 2,\n        },\n        reviews: {\n          /*Show customer name*/\n          enable_customer_name: true,\n          /*Show customer location*/\n          enable_customer_location: true,\n          /*Show \"verified review\" badge*/\n          enable_verified_badge: false,\n          /*Show \"verified subscriber\" badge*/\n          enable_subscriber_badge: true,\n          /*Show \"I recommend this product\" badge (Only for product reviews)*/\n          enable_recommends_badge: true,\n          /*Show photos attached to reviews*/\n          enable_photos: false,\n          /*Show videos attached to reviews*/\n          enable_videos: true,\n          /*Show when review was written*/\n          enable_review_date: true,\n          /*Hide reviews written by the same customer (This may occur when customer reviews multiple products)*/\n          disable_same_customer: true,\n          /*Minimum star rating*/\n          min_review_percent: 4,\n          /*Show 3rd party review source*/\n          third_party_source: true,\n          /*Hide reviews without comments (still shows if review has a photo)*/\n          hide_empty_reviews: true,\n          /*Show product name*/\n          enable_product_name: true,\n          /*Show only reviews which have specific tags (multiple semicolon separated tags allowed i.e tag1;tag2)*/\n          tags: \"\",\n          /*Show branch, only one input*/\n          branch: \"\",\n          enable_branch_name: false,\n        },\n        popups: {\n          /*Make review items clickable (When they are clicked, a popup appears with more information about a customer and review)*/\n          enable_review_popups:  true,\n          /*Show \"was this review helpful\" buttons*/\n          enable_helpful_buttons: true,\n          /*Show how many times review was upvoted as helpful*/\n          enable_helpful_count: true,\n          /*Show share buttons*/\n          enable_share_buttons: true,\n        },\n    },\n    translations: {\n      verified_customer:  \"Verified Customer\",\n    },\n    styles:{\n      /*Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.*/\n      '--base-font-size': '16px',\n      '--base-maxwidth':'100%',\n\n      /*Logo styles:*/\n      '--reviewsio-logo-style':'var(--logo-normal)',\n\n      /*Star styles:*/\n      '--common-star-color':' #0E1311',\n      '--common-star-disabled-color':' rgba(0,0,0,0.25)',\n      '--medium-star-size':' 22px',\n      '--small-star-size':'19px', /*Modal*/\n      '--x-small-star-size':'16px',\n      '--x-small-star-display':'inline-flex',\n\n      /*Header styles:*/\n      '--header-order':'1',\n      '--header-width':'160px',\n      '--header-bg-start-color':'transparent',\n      '--header-bg-end-color':'transparent',\n      '--header-gradient-direction':'135deg',\n      '--header-padding':'0.5em',\n      '--header-border-width':'0px',\n      '--header-border-color':'rgba(0,0,0,0.1)',\n      '--header-border-radius':'0px',\n      '--header-shadow-size':'0px',\n      '--header-shadow-color':'rgba(0, 0, 0, 0.1)',\n\n      /*Header content styles:*/\n      '--header-star-color':'inherit',\n      '--header-disabled-star-color':'inherit',\n      '--header-heading-text-color':'inherit',\n      '--header-heading-font-size':'inherit',\n      '--header-heading-font-weight':'inherit',\n      '--header-heading-line-height':'inherit',\n      '--header-heading-text-transform':'inherit',\n      '--header-subheading-text-color':'inherit',\n      '--header-subheading-font-size':'inherit',\n      '--header-subheading-font-weight':'inherit',\n      '--header-subheading-line-height':'inherit',\n      '--header-subheading-text-transform':'inherit',\n\n      /*Review item styles:*/\n      '--item-maximum-columns':'5',/*Must be 3 or larger*/\n      '--item-background-start-color':'#F6F6F6',\n      '--item-background-end-color':'#F6F6F6',\n      '--item-gradient-direction':'135deg',\n      '--item-padding':'1.5em',\n      '--item-border-width':'0px',\n      '--item-border-color':'rgba(0,0,0,0.1)',\n      '--item-border-radius':'3px',\n      '--item-shadow-size':'',\n      '--item-shadow-color':'rgba(0,0,0,0.05)',\n\n      /*Heading styles:*/\n      '--heading-text-color':'#000001',\n      '--heading-text-font-weight':'500',\n      '--heading-text-font-family':'',\n      '--heading-text-line-height':' 1.4',\n      '--heading-text-letter-spacing':'0',\n      '--heading-text-transform':'none',\n\n      /*Body text styles:*/\n      '--body-text-color':'#000001',\n      '--body-text-font-weight':'300',\n      '--body-text-font-family':'',\n      '--body-text-line-height':' 1.4',\n      '--body-text-letter-spacing':'0',\n      '--body-text-transform':'none',\n\n      /*Scroll button styles:*/\n      '--scroll-button-icon-color':'#0E1311',\n      '--scroll-button-icon-size':'24px',\n      '--scroll-button-bg-color':'#FFFFFF00',\n\n      '--scroll-button-border-width':'0px',\n      '--scroll-button-border-color':'rgba(0,0,0,0.1)',\n\n      '--scroll-button-border-radius':'60px',\n      '--scroll-button-shadow-size':'0px',\n      '--scroll-button-shadow-color':'rgba(0,0,0,0.1)',\n      '--scroll-button-horizontal-position':'0px',\n      '--scroll-button-vertical-position':'0px',\n\n      /*Badge styles:*/\n      '--badge-icon-color':'#0E1311',\n      '--badge-icon-font-size':'15px',\n      '--badge-text-color':'#0E1311',\n      '--badge-text-font-size':'inherit',\n      '--badge-text-letter-spacing':'inherit',\n      '--badge-text-transform':'inherit',\n\n      /*Author styles:*/\n      '--author-font-size':'inherit',\n      '--author-font-weight':'inherit',\n      '--author-text-transform':'inherit',\n\n      /*Product photo or review photo styles:*/\n      '--photo-video-thumbnail-size':'60px',\n      '--photo-video-thumbnail-border-radius':'0px',\n\n      /*Popup styles:*/\n      '--popup-backdrop-color':'rgba(0,0,0,0.75)',\n      '--popup-color':'#ffffff',\n      '--popup-star-color':'inherit',\n      '--popup-disabled-star-color':'inherit',\n      '--popup-heading-text-color':'inherit',\n      '--popup-body-text-color':'inherit',\n      '--popup-badge-icon-color':'inherit',\n      '--popup-badge-icon-font-size':'19px',\n      '--popup-badge-text-color':'inherit',\n      '--popup-badge-text-font-size':'14px',\n      '--popup-border-width':'0px',\n      '--popup-border-color':'rgba(0,0,0,0.1)',\n      '--popup-border-radius':'0px',\n      '--popup-shadow-size':'0px',\n      '--popup-shadow-color':'rgba(0,0,0,0.1)',\n      '--popup-icon-color':'#0E1311',\n\n      /*Tooltip styles:*/\n      '--tooltip-bg-color':'#0E1311',\n      '--tooltip-text-color':'#ffffff',\n    },\n});\n\n</script>",
+        "add_vertical_spacing": true,
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "multi_column_Lfpk8e": {
+      "type": "multi-column",
+      "blocks": {
+        "item_bVCmYW": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2026-social-media-banner_square_mayhem-reseda.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "2026 MX COLLECTION",
+            "content": "<p>Das Warten hat ein Ende – die brandneue MX Kollektion ist da!</p>",
+            "link_text": "JETZT ENTDECKEN!",
+            "link_url": "shopify://pages/mx-2026",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_wnt9qb": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal_2025_goggle-guide.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "GOGGLE GUIDE",
+            "content": "<p>Entdecke die neue O'NEAL MX/MTB Goggle Collection.</p>",
+            "link_text": "ZUM GUIDE!",
+            "link_url": "shopify://pages/goggle-guide",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_GtBANL": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal-sponsoring-d2c_1080x1080_d2fe4968-c8c9-4f5e-90a0-803a45895fa4.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "AMBASSADOR PROGRAMM",
+            "content": "<p>Für talentierte und engagierte Athleten.</p>",
+            "link_text": "Jetzt Bewerben!",
+            "link_url": "/pages/ambassador-bewerbung",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_MAtawe": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal-goggle-lens-change-d2c_1080x1080_58eca172-187c-4af9-a99c-3d2e9344dfba.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "Schritt-für-Schritt-Anleitung",
+            "content": "<p>So wechselst du die Linse deiner O'NEAL-Brille.</p>",
+            "link_text": "Zum Tutorial!",
+            "link_url": "/goggle-lens-change",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_JPkaUB": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/oneal_sierra-rs-banner_social_square.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "SIERRA RS HELMET",
+            "content": "<p>Für Tourenfahrer mit hohen Ansprüchen: Unser stärkster Adventure-Helm.</p>",
+            "link_text": "JETZT ENTDECKEN!",
+            "link_url": "shopify://pages/sierra-rs",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_iFaaWC": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal-rmx-test-2025-d2c_1080x1080_e733bd4a-ea1d-4899-bcbd-5a23d5dd6b02.jpg",
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "Intensivtest RMX PRO BOOT",
+            "content": "<p>Max Hind fuhr 30 Tage lang jeden Tag die RMX Boots.</p>",
+            "link_text": "ZUM ERGEBNIS!",
+            "link_url": "/rmx-pro-boot",
+            "link_style": "button",
+            "text_alignment": "center",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_bVCmYW",
+        "item_wnt9qb",
+        "item_GtBANL",
+        "item_MAtawe",
+        "item_JPkaUB",
+        "item_iFaaWC"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": false,
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "column_alignment": "center",
+        "mobile_item_size": "medium",
+        "desktop_item_size": "medium",
+        "spacing": "normal",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_JUzw8D": {
+      "type": "image-with-text-block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/oneal-news_remi-metailler_54dbacb0-2868-4c48-9377-e0b5699a371f.jpg",
+        "mobile_image": "shopify://shop_images/oneal-news-1800x1800_remi-metailler.jpg",
+        "image-size": true,
+        "subheading": "",
+        "title": "O'NEAL x RÉMY MÉTAILLER ",
+        "content": "<p>Wir freuen uns sehr, Rémy als unseren neuen O’NEAL Markenbotschafter willkommen zu heißen! Er wird das Testimonial für unsere MTB Protektoren sein.</p>",
+        "button_text": "SPLIT CHEST PROTECTION",
+        "button_link": "shopify://products/oneal-split-lite-chest-protector",
+        "background_type": "boxed",
+        "text_position": "right",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "#000001",
+        "button_background": "#ffffff",
+        "button_text_color": "#000001",
+        "button_background-mobile": "#000001",
+        "button_text_color_mobile": "#ffffff"
+      }
+    },
+    "3_text_block_cWpH4p": {
+      "type": "3-text-block",
+      "blocks": {
+        "block_qQTErR": {
+          "type": "block",
+          "settings": {
+            "title": "FÜR MX-ENTHUSIASTEN - DER NEUE O'NEAL RMX PRO BOOT",
+            "content": "<p>Der brandneue O'NEAL RMX PRO BOOT ist der perfekte MX-Stiefel für den universellen Offroad-Einsatz und bietet <strong>optimalen Schutz</strong>, Flexibilität und Stabilität. Entwickelt nach dem <strong>EN 13634:2017</strong> Standard, setzt der O'NEAL RMX PRO Boot...</p>",
+            "button_text": "Jetzt entdecken",
+            "button_link": "shopify://pages/rmx-boot"
+          }
+        },
+        "block_aPMDFJ": {
+          "type": "block",
+          "settings": {
+            "title": "PROFESSIONELLER FAHRER? ENTDECKE DAS O'NEAL SPONSORING PROGRAMM",
+            "content": "<p>Bei O'NEAL sind wir stets auf der Suche nach <strong>talentierten </strong>und engagierten <strong>Athleten </strong>im Bereich Motocross und Mountainbike, die unsere Leidenschaft für den Sport teilen. Unser Sponsoring-Programm...</p>",
+            "button_text": "Mehr erfahren",
+            "button_link": "shopify://pages/ambassador-bewerbung"
+          }
+        },
+        "block_bfm3rP": {
+          "type": "block",
+          "settings": {
+            "title": "EX-SRS HELM - UNSER NEUES MULTITALENT IST DA",
+            "content": "<p>Unser brandneuer EX-SRS Helm ist der 1. Helm auf dem Markt mit  <strong>integrierten AIRFLAPS™</strong> (zur Selbstmontage) und vollgepackt mit Funktionen für ganztägige Riding-Sessions. Der innovative EX-SRS Helm ist perfekt für ganztägi...<br/></p>",
+            "button_text": "Mehr erfahren",
+            "button_link": "shopify://pages/ex-srs-helmet_produktkampagne"
+          }
+        }
+      },
+      "block_order": [
+        "block_qQTErR",
+        "block_aPMDFJ",
+        "block_bfm3rP"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_image": "shopify://shop_images/oneal-prodigy-five-four-details_moods.jpg",
+        "bg_image-mobile": "shopify://shop_images/oneal-prodigy-five-four-details_moods.jpg",
+        "block-bg-color": "#ffffff",
+        "text-color": "#000000",
+        "button-color": "#ffffff",
+        "button-bg": "#000000"
+      }
+    },
+    "image_with_text_block_e3khb3": {
+      "type": "image-with-text-block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/About_US_82ee4b2f-f15a-4109-93ac-d79383c8feff.jpg",
+        "mobile_image": "shopify://shop_images/MOBILE-About_US.jpg",
+        "image-size": true,
+        "subheading": "",
+        "title": "50 YEARS FASTER",
+        "content": "<p>Seit der Entwicklung des Motorsports in den 1960er Jahren, ist O'NEAL einer der Vorreiter und Bahnbrecher im Bereich der MX Bekleidung. Gleichzeitig ist Jim O'NEAL seit der Geburtsstunde des Sports ein passionierter MX Fahrer. </p>",
+        "button_text": "Mehr erfahren",
+        "button_link": "shopify://pages/uber-uns",
+        "background_type": "boxed",
+        "text_position": "left",
+        "text_alignment": "left",
+        "text_background": "#ffffff",
+        "text_color": "#000001",
+        "button_background": "#ffffff",
+        "button_text_color": "#000001",
+        "button_background-mobile": "#000001",
+        "button_text_color_mobile": "#ffffff"
+      }
+    },
+    "custom_html_Bc9c4H": {
+      "type": "custom-html",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "html": "<div class=\"“klaviyo-form-TxayUQ”\"></div>",
+        "add_vertical_spacing": true,
+        "background_type": "full_width",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "hp_story_icon_slider_QrThrG",
+    "featured-collections",
+    "ed_text_with_icons_BecwwK",
+    "custom_review_tHRgiY",
+    "multi_column_Lfpk8e",
+    "image_with_text_block_JUzw8D",
+    "3_text_block_cWpH4p",
+    "image_with_text_block_e3khb3",
+    "custom_html_Bc9c4H"
+  ]
+}

@@ -1,0 +1,281 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "slideshow_t97kNr": {
+      "type": "slideshow",
+      "blocks": {
+        "image_NWege7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2026-lp-banner_hardwear-swipe.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mx-2026-lp-banner_hardwear-swipe_mobile.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "rgba(0,0,0,0)",
+            "overlay_opacity": 0
+          }
+        },
+        "image_QjQKiV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2026-lp-banner_element-racewear.jpg",
+            "mobile_image": "shopify://shop_images/oneal-mx-2026-lp-banner_element-racewear_mobile.jpg",
+            "text_position": "middle_center",
+            "subheading": "",
+            "title": "",
+            "button_1_text": "",
+            "button_1_link": "",
+            "button_2_text": "",
+            "button_2_link": "",
+            "text_color": "#ffffff",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_NWege7",
+        "image_QjQKiV"
+      ],
+      "settings": {
+        "activate_search_bar": false,
+        "search_bar_background": "#000000",
+        "search_bar_border": "#000000",
+        "search_bar_style": "20px",
+        "section_height": "auto",
+        "transition_type": "fade",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_BYiVya": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -30px; margin-bottom: -20px;}"
+      ],
+      "settings": {
+        "subheading": "ADOLF SILVA x O'NEAL",
+        "title": "REDBULL RAMPAGE 2025",
+        "content": "<p><br/>Unser Athlet Adolf Silva wurde auch in diesem Jahr zum legendären Red Bull Rampage Event in Utah eingeladen. Für dieses besondere Event haben wir gemeinsam ein Custom Kit entworfen, das seinen einzigartigen Style widerspiegelt. Ein echtes Unikat für ein episches Erlebnis.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_EiAAJL": {
+      "type": "gallery",
+      "blocks": {
+        "image_MnakfT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2026-moods_prodigy_03.jpg",
+            "caption": ""
+          }
+        },
+        "image_BAfHxD": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2026-moods_prodigy_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_6emFAe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2026-moods_prodigy_02.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_MnakfT",
+        "image_BAfHxD",
+        "image_6emFAe"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_6xVwaM": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_JcNGfN": {
+          "type": "collection",
+          "settings": {
+            "collection": "adolf-silva-redbull-rampage-2025",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_JcNGfN"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "products_count": 4,
+        "products_per_row": 3,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "shop_the_look_mydEwF": {
+      "type": "shop-the-look",
+      "custom_css": [],
+      "settings": {
+        "reveal_on_scroll": true,
+        "label": "Shop the looks"
+      }
+    },
+    "gallery_Y9gQFA": {
+      "type": "gallery",
+      "blocks": {
+        "image_bw9Awa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2023.png",
+            "caption": ""
+          }
+        },
+        "image_7bPGG6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2024.png",
+            "caption": ""
+          }
+        },
+        "image_rYcgdL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-mx-2026-moods_prodigy_02.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_bw9Awa",
+        "image_7bPGG6",
+        "image_rYcgdL"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_pCMR8d": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=CA271v7V1dE",
+        "image": "shopify://shop_images/oneal-mx-2026-video-cover.jpg",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "press_VNDDLg": {
+      "type": "press",
+      "blocks": {
+        "item_yNEE87": {
+          "type": "item",
+          "settings": {
+            "logo": "shopify://shop_images/ADOLF.png",
+            "logo_width": 150,
+            "content": "Stoked about the kit for this years Rampage. The fit of the pants and jersey is perfect and I feel comfortable in it which is important for such a demandig week!"
+          }
+        }
+      },
+      "block_order": [
+        "item_yNEE87"
+      ],
+      "name": "Press",
+      "settings": {
+        "reveal_on_scroll": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "slideshow_t97kNr",
+    "rich_text_BYiVya",
+    "gallery_EiAAJL",
+    "featured_collections_6xVwaM",
+    "shop_the_look_mydEwF",
+    "gallery_Y9gQFA",
+    "video_pCMR8d",
+    "press_VNDDLg"
+  ]
+}

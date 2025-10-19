@@ -1,0 +1,75 @@
+.shopify-section--slideshow .slideshow__slide-list h3.heading span {
+    font-size: 96px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.shopify-section--slideshow .slideshow__slide-list .button-wrapper a {
+    border-radius: 3px;
+    min-width: 282px;
+    height: 50px;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: unset;
+    letter-spacing: normal;
+}
+
+
+@media (max-width: 1024px) {
+    .shopify-section--slideshow .slideshow__slide-list .content-box--text-left {
+        width: 90%;
+    }
+    .shopify-section--slideshow .slideshow__slide-list .button-wrapper {
+        margin-top: 0px !important;
+    }
+    .shopify-section--slideshow .slideshow__slide-list h3.heading {
+        margin-bottom: 10px;
+    }
+    .shopify-section--slideshow .slideshow__slide-list h3.heading span {
+        font-size: 85px;
+    }
+}
+
+@media (max-width: 999px) {
+    .shopify-section--slideshow .section--flush {
+        position: relative;
+    }
+    .shopify-section--slideshow .section--flush .ed-search-bar {
+        position: absolute;
+        top: 0;
+        z-index: 2;
+        background: transparent !important;
+        width: 100%;
+        padding: 14px 16px;
+    }
+    .shopify-section--slideshow .section--flush .ed-search-bar .inner-search-bar {
+        height: 36px !important;
+        border-radius: 3px !important;
+        padding: 6px;
+        border: none !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .shopify-section--slideshow .slideshow__slide-list .content-box--text-left {
+        width: 100%;
+        margin-top: 120px;
+    }
+    .shopify-section--slideshow .slideshow__slide-list h3.heading span {
+        font-size: 48px;
+    }
+    .shopify-section--slideshow .slideshow__slide-list .button-wrapper a {
+        min-width: 206px;
+        height: 36px;
+        font-size: 14px;
+    }
+   .predictive-search__input {
+        min-width: unset;
+    } 
+}

@@ -1,0 +1,164 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_GPFENa": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "ATHLETEN",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "#f5f5f5",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_eyDBgy": {
+      "type": "image-with-text-block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/clubsponsoring_2fe35d8b-17f9-4451-8d37-d932690fd4ca.jpg",
+        "mobile_image": "shopify://shop_images/clubsponsoring_2fe35d8b-17f9-4451-8d37-d932690fd4ca.jpg",
+        "image-size": true,
+        "subheading": "#oneofus",
+        "title": "UNSERE FAHRER",
+        "content": "<p>Entdecke unsere O'NEAL Athleten, ihre beeindruckenden Erfolge und exklusiven Einblicke. Lerne unsere Fahrer und ihre Geschichten kennen.</p>",
+        "button_text": "STAY TUNED",
+        "button_link": "",
+        "background_type": "boxed",
+        "text_position": "overlap_left",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)",
+        "button_background-mobile": "rgba(0,0,0,0)",
+        "button_text_color_mobile": "#ffffff"
+      }
+    },
+    "image_with_text_block_bYxg43": {
+      "type": "image-with-text-block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/ONEAL_dream-book_preview_boris.jpg",
+        "mobile_image": "shopify://shop_images/ONEAL_dream-book_print-98.jpg",
+        "image-size": true,
+        "subheading": "#oneofus",
+        "title": "O'NEAL DREAMBOOK",
+        "content": "<p>Entdecke das O'NEAL Dreambook: Atemberaubende Bilder unserer Athleten und exklusive Einblicke.</p>",
+        "button_text": "MEHR ERFAHREN",
+        "button_link": "shopify://pages/dreambook",
+        "background_type": "boxed",
+        "text_position": "overlap_left",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)",
+        "button_background-mobile": "rgba(0,0,0,0)",
+        "button_text_color_mobile": "#ffffff"
+      }
+    },
+    "rich_text_gtcVUj": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "UPDATES",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "#f5f5f5",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_9LDXUK": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_7X7yHH": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/news-sponsoring.jpg",
+            "image_mobile": "shopify://shop_images/news-sponsoring.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "UNSER SPONSORING PROGRAMM",
+            "content": "<p>Bei O'NEAL sind wir stets auf der Suche nach talentierten und engagierten Athleten im Bereich Motocross und Mountainbike, die unsere Leidenschaft für den Sport teilen.</p>",
+            "button_text": "MEHR LESEN",
+            "button_link": "shopify://pages/ambassador-bewerbung"
+          }
+        }
+      },
+      "block_order": [
+        "item_7X7yHH"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "#000000",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "rich_text_GPFENa",
+    "image_with_text_block_eyDBgy",
+    "image_with_text_block_bYxg43",
+    "rich_text_gtcVUj",
+    "ed_image_with_text_9LDXUK"
+  ]
+}

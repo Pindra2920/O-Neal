@@ -1,0 +1,63 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-customers-register",
+      "blocks": {
+        "register_form": {
+          "type": "register",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "register_form"
+      ],
+      "settings": {}
+    },
+    "customer_tag_XDVLCK": {
+      "type": "customer-tag",
+      "disabled": true,
+      "settings": {
+        "title": "Title",
+        "content": "<p>Content Here....</p>",
+        "first_filed_label": "Enter your Email",
+        "second_filed_label": "",
+        "fixed_tag_for_the_customer": true,
+        "fixed_tag_value": "Sponsoring",
+        "hide_filed": true,
+        "third_filed_label": "",
+        "button_label": "Submit",
+        "thank_you_text": "<p>Thank you for choosing Oneal! We're thrilled to have you on board and look forward to providing exceptional service. Welcome to the Oneal family! 🎉</p>"
+      }
+    },
+    "club_customer_iLMMfB": {
+      "type": "club-customer",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "content": "",
+        "first_filed_label": "Email Clubinhaber",
+        "second_filed_label": "Club Code",
+        "fixed_tag_for_the_customer": false,
+        "fixed_tag_value": "",
+        "hide_filed": false,
+        "third_filed_label": "Email",
+        "button_label": "Anmelden",
+        "thank_you_text": "<p>Vielen Dank für deine Anmeldung</p>"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "customer_tag_XDVLCK",
+    "club_customer_iLMMfB"
+  ]
+}

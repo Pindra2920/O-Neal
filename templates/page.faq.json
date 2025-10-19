@@ -1,0 +1,172 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_nEwGVA": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/crank-anniversary-lifestyle.jpg",
+        "subheading": "",
+        "title": "FAQ",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "category_TV7Kxz": {
+          "type": "category",
+          "settings": {
+            "title": "Allgemeine Fragen"
+          }
+        },
+        "question_wKywhf": {
+          "type": "question",
+          "settings": {
+            "title": "Wie kann ich euch erreichen?",
+            "answer": "<p>Du hast eine Frage zu unseren Produkten, unserem Angebot oder deiner Bestellung? Unseren Kundendienst kannst du per E- Mail unter <a href=\"mailto:info@oneal-europe.com\" title=\"info@oneal-europe.com\">info@oneal-europe.com</a> oder per Telefon unter +49 7042 28900 0 erreichen.</p><p>Wir sind Montag bis Freitag von 9:00 Uhr bis 18:00 Uhr für dich erreichbar.</p>"
+          }
+        },
+        "question_ai3tNc": {
+          "type": "question",
+          "settings": {
+            "title": "Wie erstelle ich ein Kundenkonto?",
+            "answer": "<p>Du kannst dein Kundenkonto direkt im Check-Out erstellen oder dich <a href=\"https://www.oneal.eu/account/register\" title=\"https://www.oneal.eu/account/register\">hier</a> registrieren</p>"
+          }
+        },
+        "question_iQg3rP": {
+          "type": "question",
+          "settings": {
+            "title": "Ich habe mein Passwort vergessen, was kann ich tun?",
+            "answer": "<p>Kein Problem, du kannst im <a href=\"https://www.oneal.eu/account/login\" title=\"https://www.oneal.eu/account/login\">Login-Bereich</a> dein Passwort jederzeit neu vergeben. Solltest du weiterhin Schwierigkeiten mit dem Login haben kannst du dich natürlich an unseren Kundendienst wenden.</p>"
+          }
+        },
+        "question_YE4yU9": {
+          "type": "question",
+          "settings": {
+            "title": "Gibt es einen Laden oder kann ich meine Bestellung bei euch abholen?",
+            "answer": "<p>Leider nicht. Du kannst die Produkte aber jeder Zeit auf <a href=\"http://www.oneal.eu/\">www.oneal.eu</a> direkt bei uns bestellen.</p>"
+          }
+        },
+        "category_mrkwnJ": {
+          "type": "category",
+          "settings": {
+            "title": "Zahlung"
+          }
+        },
+        "question_RfeFnw": {
+          "type": "question",
+          "settings": {
+            "title": "In welcher Währung kann ich bezahlen?",
+            "answer": "<p>Du kannst bei uns in Euro (€), Pfund (£) und Schweizer Franken (CHF) bezahlen.</p>"
+          }
+        },
+        "question_i77hNh": {
+          "type": "question",
+          "settings": {
+            "title": "Welche Zahlungsmöglichkeiten habe ich?",
+            "answer": "<p>Du kannst bei uns mit Klarna, Paypal, Kreditkarte, Apple Pay und Shop Pay bezahlen. Du kannst diese direkt im Checkout auswählen.</p><p>In bestimmten Ländern können die Bezahlmöglichkeiten abweichen.</p><p></p>"
+          }
+        },
+        "question_RPtD33": {
+          "type": "question",
+          "settings": {
+            "title": "Kann ich bei euch in Raten bezahlen?",
+            "answer": "<p>Natürlich kannst du bei uns über Klarna oder Paypal auch in Raten bezahlen (Bonitätsprüfung des Anbieters vorrausgesetzt)</p>"
+          }
+        },
+        "category_nmKgAt": {
+          "type": "category",
+          "settings": {
+            "title": "Rückgabe"
+          }
+        },
+        "question_CypUFN": {
+          "type": "question",
+          "settings": {
+            "title": "Wie kann ich einen Artikel zurückgeben",
+            "answer": "<p>Du kannst in den Bestellungen in deinem Kundenkonto den Artikel den du an uns zurücksenden möchtest auswählen und eine Rücksendung beantragen.</p><p>Die Kosten der Retoure belaufen sich auf 6,99€ und werden von der Rückerstattung abgezogen. </p><p>Diese Kosten beinhalten die Gebühren für den Rückversand und die Verwaltungskosten der Rücksendung.</p>"
+          }
+        },
+        "question_aACwiC": {
+          "type": "question",
+          "settings": {
+            "title": "Wie lang kann ich Artikel zurückgeben",
+            "answer": "<p>Du kannst alle bei uns gekauften Artikel innerhalb von 30 Tagen an uns zurücksenden.</p>"
+          }
+        },
+        "question_gP4ePg": {
+          "type": "question",
+          "settings": {
+            "title": "Wieso sind Retouren kostenpflichtig",
+            "answer": "<p>Durch den Rückversand von Waren entstehen neben den Kosten für den Rücktransport und unsere internen Prozessen auch nicht unerhebliche Umweltbelastungen.</p><p>Wir versuchen dir für alle unsere Produkte detaillierte Informationen, Spezifikationen und Größentabellen zur Verfügung zu stellen damit du möglichst keine Artikel zurücksenden musst.</p><p>Jeder Artikel der an uns zurückgeschickt wird muss von unseren Mitarbeitern komplett überprüft werden damit wir sicherstellen können das du immer ein hervorragendes Produkt erhältst.  </p>"
+          }
+        },
+        "question_AxF7EG": {
+          "type": "question",
+          "settings": {
+            "title": "Mein Artikel ist defekt, was soll ich tun?",
+            "answer": "<p>Sollte dein bei uns gekaufter Artikel einen Defekt aufweisen oder du bist mit deinem Artikel gestürzt dann wende dich bitte an unseren Customer Service damit wir dir helfen können.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "category_TV7Kxz",
+        "question_wKywhf",
+        "question_ai3tNc",
+        "question_iQg3rP",
+        "question_YE4yU9",
+        "category_mrkwnJ",
+        "question_RfeFnw",
+        "question_i77hNh",
+        "question_RPtD33",
+        "category_nmKgAt",
+        "question_CypUFN",
+        "question_aACwiC",
+        "question_gP4ePg",
+        "question_AxF7EG"
+      ],
+      "settings": {
+        "show_navigation": false,
+        "title": "FAQ",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_nEwGVA",
+    "faq"
+  ]
+}

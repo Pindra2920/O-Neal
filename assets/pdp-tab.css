@@ -1,0 +1,85 @@
+.shopify-section--pdp-pdp {
+    background: #fff;
+}
+.shopify-section--pdp-pdp section.custom-tab-pdp button.tab.customcl-pdp {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    text-transform: uppercase;
+    opacity: 1;
+    padding-bottom: 12px;
+}
+.shopify-section--pdp-pdp section.custom-tab-pdp>.container {
+    padding: 0;
+    display: flex;
+    gap: 38px;
+    border-bottom: 3px solid #D0D0CE;
+    align-items: end;
+}
+.shopify-section--pdp-pdp section.custom-tab-pdp button.tab.customcl-pdp.active, .shopify-section--pdp-pdp section.custom-tab-pdp button.tab.customcl-pdp:hover {
+    text-decoration: underline;
+    text-underline-offset: 17px;
+    text-decoration-thickness: 3px;
+    color: #000;
+}
+@media (max-width: 1024px) {
+  .shopify-section--pdp-pdp section.custom-tab-pdp button.tab.customcl-pdp {
+      font-size: 13px;
+            MIN-WIDTH: MAX-CONTENT;
+      padding-bottom: 2px;
+  }
+  .shopify-section--pdp-pdp section.custom-tab-pdp>.container {
+      gap: 12px;
+      border-bottom: none !important;
+      overflow: auto;
+      padding-bottom: 2px;
+      box-shadow: 0 -2px 0 0px #D0D0CE inset;
+  }
+  .shopify-section--pdp-pdp section.custom-tab-pdp button.tab.customcl-pdp.active, .shopify-section--pdp-pdp section.custom-tab-pdp button.tab.customcl-pdp:hover {
+      text-underline-offset: 5px;
+      text-decoration-thickness: 2px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

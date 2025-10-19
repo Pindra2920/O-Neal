@@ -1,0 +1,156 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_px7enr": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "medium",
+        "image": "shopify://shop_images/Versandbedingungen.jpg",
+        "subheading": "",
+        "title": "VERSAND",
+        "content": "<p>Wie lange wird mein Paket unterwegs sein und wie viel wird es kosten? Hier findest Du alle Informationen zum Versand und zu den Rücksendebedingungen.</p>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "multi_column_bpL9cm": {
+      "type": "multi-column",
+      "blocks": {
+        "item_xmJnbW": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "Versandkosten",
+            "content": "<p>Deutschland - 4,99€ | <br/>Frachtfrei ab 100€<br/><br/>Europa - 9,99€ | <br/>Frachtfrei ab 150€<br/><br/>UK*  - 49,99£ <br/><br/>Schweiz* - 24,99 CHF | <br/>Frachtfrei ab 250 CHF</p><p>International* - 19,99€ | <br/>Frachtfrei ab 200€<br/></p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_PQf63d": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "Lieferzeit",
+            "content": "<p>Deutschland | <br/>2-4 Werktage<br/><br/>Europa | <br/>2-5 Werktage<br/><br/>UK*  | 5-7 Werktage<br/><br/>Schweiz*  | <br/>5-7 Werktage<br/><br/>International* |<br/> 7 Werktage<br/></p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        },
+        "item_JQtGfb": {
+          "type": "item",
+          "settings": {
+            "image_width": 100,
+            "image_border": "rgba(0,0,0,0)",
+            "title": "Transportdienstleister",
+            "content": "<p>Wir versenden dein Pakete sicher und schnell mit unseren zuverlässigen Versandpartnern DHL und UPS. Innerhalb Deutschlands sowie nach Italien, Frankreich und Spanien nutzen wir ausschließlich DHL, um eine reibungslose und schnelle Lieferung zu gewährleisten. Für andere Länder kann der Versanddienst variieren, um dir stets den besten Service zu bieten.</p>",
+            "link_text": "",
+            "link_url": "",
+            "link_style": "link",
+            "text_alignment": "left",
+            "vertical_alignment": "start"
+          }
+        }
+      },
+      "block_order": [
+        "item_xmJnbW",
+        "item_PQf63d",
+        "item_JQtGfb"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "stack_items": false,
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "column_alignment": "center",
+        "mobile_item_size": "medium",
+        "desktop_item_size": "medium",
+        "spacing": "normal",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_hMTPFK": {
+      "type": "image-with-text-block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/Versandbedingungen-banner2_ff2fe203-194a-40ee-b1f4-a030e9790c89.jpg",
+        "mobile_image": "shopify://shop_images/Versandbedingungen-banner2-MOBILE.jpg",
+        "image-size": true,
+        "subheading": "",
+        "title": "Rücksendungen",
+        "content": "<p>Du kannst deine bei uns im Shop gekauften Artikel innerhalb von 30 Tagen an uns zurücksenden. Bitte beachte das wir pro Retoure 6,99€ von deiner Rückerstattung abziehen. Diese Gebühr erheben wir um die Kosten für den Rückversand sowie die internen Prozesse der Retoure abzudecken. Sollte dein Artikel defekt sein oder du ein Crash Replacement benötigen, wende dich bitte, unter Angabe der Rechnungsnummer, per Telefon oder <a href=\"mailto:info@oneal-europe.com/\" target=\"_blank\" title=\"mailto:info@oneal-europe.com/\">E-Mail</a> an uns. Unfrei gesendete Pakete werden grundsätzlich nicht angenommen. Sobald die Rücksendung bei uns eingetroffen ist, erfolgt eine Erstattung auf die zuvor genutzte Zahlungsmethode. Bitte beachte das ein Umtausch nicht möglich ist. Bestelle das gewünschte Produkt bitte erneut in unseren Shop.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_position": "left",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)",
+        "button_background-mobile": "rgba(0,0,0,0)",
+        "button_text_color_mobile": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_BA7Qi8": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "Wichtige Informationen",
+        "content": "<p>Wir möchten dich darüber informieren, dass es künftig nicht mehr möglich sein wird, Retouren von den Kanarischen Inseln über unseren Versandpartner DHL zu versenden. Obwohl dies bedauerliche Neuigkeiten sind, möchten wir dir versichern, dass wir weiterhin bestrebt sind, dir den bestmöglichen Service zu bieten.<br/><br/>*Bitte beachte, dass <strong>zusätzliche Kosten (Zoll und Mehrwertsteuer) </strong>anfallen können. <strong>Bestellungen in die Schweiz und nach UK sind von Zollgebühren befreit. Bitte beachte jedoch, dass sich aufgrund der Zollabwicklung die Versandzeit auf 5-8 Tage verlängern kann. Wir danken dir für dein Verständnis und freuen uns, dir qualitativ hochwertige Produkte zuzusenden!<br/></strong></p><p></p><p></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "large",
+        "text_position": "center",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_px7enr",
+    "multi_column_bpL9cm",
+    "image_with_text_block_hMTPFK",
+    "rich_text_BA7Qi8"
+  ]
+}

@@ -1,0 +1,52 @@
+<div matchdata=".scroll-to-{{ section.settings.scroll-data }}tab-block" class="sameclass-custom-map custom-app-2 scroll-to-{{ section.settings.scroll-data }}">
+<div class="{% if section.settings.include_horizontal_margins %}container{% endif %} {% if section.settings.include_vertical_margins %}vertical-breather{% endif %}">
+     {%- if section.settings.title != blank -%}
+              <h3 class="heading h2">{{ section.settings.title | escape }}</h3>
+            {%- endif -%}
+  {%- for block in section.blocks -%}
+    {%- render block -%}
+  {%- endfor -%}
+</div>
+</div>
+
+{% schema %}
+{
+  "name": "Custom Apps",
+  "class": "shopify-section--apps",
+  "settings": [
+       {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Your title"
+    },
+     {
+    "type": "number",
+    "id": "scroll-data",
+    "label": "scroll data"
+},
+    {
+      "type": "checkbox",
+      "id": "include_horizontal_margins",
+      "label": "Include horizontal margins",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "include_vertical_margins",
+      "label": "Include vertical margins",
+      "default": true
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Apps"
+    }
+  ]
+}
+{% endschema %}

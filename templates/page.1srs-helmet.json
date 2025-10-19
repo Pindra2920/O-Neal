@@ -1,0 +1,372 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_wR4qE9": {
+      "type": "slideshow",
+      "settings": {
+        "activate_search_bar": false,
+        "search_bar_background": "#000000",
+        "search_bar_border": "#000000",
+        "search_bar_style": "20px",
+        "section_height": "auto",
+        "transition_type": "sweep",
+        "autoplay": true,
+        "cycle_speed": 5,
+        "background": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_KFTxiD": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal-2srs-lp_2024-07-05.jpg",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "bottom_left",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_r7Nnna": {
+      "type": "rich-text",
+      "custom_css": [
+        "div {margin-top: -30px; margin-bottom: -60px;}"
+      ],
+      "settings": {
+        "subheading": "Maximiere deine Performance und Sicherheit mit dem",
+        "title": "O'NEAL 2SRS MX Helm",
+        "content": "<p>Ausgestattet mit hochwertigem ABS, fortschrittlicher Belüftungstechnik und Airflaps™-Kompatibilität. Ein Doppel-D-Verschluss garantiert perfekten Sitz, während das herausnehmbare, waschbare Innenfutter Komfort bietet. Der 2SRS übertrifft die ECE 22.06 Sicherheitsnormen.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_hNkEq4": {
+      "type": "image-with-text-block",
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/2srs-giveaway-gearspecial_v2.jpg",
+        "mobile_image": "shopify://shop_images/2srs-giveaway-gearspecial_mobile_v2.jpg",
+        "image-size": true,
+        "subheading": "",
+        "title": "Wir verlosen 5 O'NEAL GEAR SETS!",
+        "content": "<p>Wie könnt ihr teilnehmen?<strong><br/>Kauft zwischen dem 15. und 31. Juli 2024 einen 2SRS Helm. Schon seid ihr automatisch im Lostopf!</strong><br/><a href=\"#shopify-section-template--15976635039830__image_with_text_block_ck8WH7\" title=\"#giveaway\"><br/>Mehr Informationen und die Gear Sets findet ihr unten!</a></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_position": "left",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)",
+        "button_background-mobile": "rgba(0,0,0,0)",
+        "button_text_color_mobile": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_product_P9An3R": {
+      "type": "featured-product",
+      "blocks": {
+        "variant_picker_kF7V7n": {
+          "type": "variant_picker",
+          "settings": {
+            "hide_sold_out_variants": false,
+            "enable_block_styling": false,
+            "block_background": "#ffffff",
+            "block_border": "#000000",
+            "block_font_color": "#000000",
+            "block_background_selected": "#000000",
+            "block_border_selected": "#000000",
+            "block_font_color_selected": "#ffffff",
+            "block_border_not_available": "#000000",
+            "block_font_color_not_available": "#000000",
+            "selector_mode": "block",
+            "color_mode": "color",
+            "size_chart_page": ""
+          }
+        },
+        "buy_buttons_Xg8DHi": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_quantity_selector": true,
+            "show_payment_button": true,
+            "atc_button_background": "rgba(0,0,0,0)",
+            "atc_button_text_color": "rgba(0,0,0,0)",
+            "buy_now_button_background": "rgba(0,0,0,0)",
+            "buy_now_button_text_color": "rgba(0,0,0,0)"
+          }
+        }
+      },
+      "block_order": [
+        "variant_picker_kF7V7n",
+        "buy_buttons_Xg8DHi"
+      ],
+      "settings": {
+        "product": "oneal-2srs-helm-slick-4",
+        "subheading": "",
+        "title": "",
+        "show_vendor": false,
+        "show_sku": false,
+        "show_taxes_included": false,
+        "show_product_rating": false,
+        "show_share_buttons": true,
+        "help_page": "",
+        "enable_video_autoplay": true,
+        "enable_video_looping": false,
+        "enable_image_zoom": true,
+        "enable_image_zoom_icon": true,
+        "enable_image_zoom_click_mobile": false,
+        "enable_image_zoom_click_desktop": false,
+        "show_thumbnails_on_mobile": false,
+        "show_arrow_of_thumbnails_on_mobile": false,
+        "desktop_thumbnails_position": "bottom",
+        "transition_effect": "slide",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "show_application_steps": false,
+        "application_steps_background": "#000000",
+        "application_steps_color": "#ffffff",
+        "font_size_application_steps": 10,
+        "application_steps_text_1": "",
+        "application_steps_text_2": "",
+        "application_steps_text_3": "",
+        "application_steps_text_4": ""
+      }
+    },
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_c8jiEX": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://www.youtube.com/watch?v=wSIFV_ewVFU",
+        "background_type": "boxed",
+        "video_size": "auto",
+        "autoplay": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "gallery_4mW3Tc": {
+      "type": "gallery",
+      "blocks": {
+        "image_qFjaLP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2srs-square_2024-07-05_01.jpg",
+            "caption": ""
+          }
+        },
+        "image_dMpVrh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2srs-square_2024-07-05_06.jpg",
+            "caption": ""
+          }
+        },
+        "image_43VhjN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2srs-square_2024-07-05_04.jpg",
+            "caption": ""
+          }
+        },
+        "image_xUKBjm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2srs-square_2024-07-05_02.jpg",
+            "caption": ""
+          }
+        },
+        "image_NFXwfA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2srs-square_2024-07-05_03.jpg",
+            "caption": ""
+          }
+        },
+        "image_jLt4yF": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2srs-square_2024-07-05_05.jpg",
+            "caption": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_qFjaLP",
+        "image_dMpVrh",
+        "image_43VhjN",
+        "image_xUKBjm",
+        "image_NFXwfA",
+        "image_jLt4yF"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "show_arrows": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_dWPiTb": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_76RUBp": {
+          "type": "collection",
+          "settings": {
+            "collection": "2srs-helmets",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_76RUBp"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h3>2SRS HELMET RANGE</h3>",
+        "products_count": 8,
+        "products_per_row": 4,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_block_ck8WH7": {
+      "type": "image-with-text-block",
+      "custom_css": [],
+      "settings": {
+        "reveal_on_scroll": true,
+        "image": "shopify://shop_images/2srs-giveaway-gearspecial.jpg",
+        "mobile_image": "shopify://shop_images/2srs-giveaway-gearspecial_mobile.jpg",
+        "image-size": true,
+        "subheading": "GIVEAWAY TIME",
+        "title": "Wir verlosen 5 O'NEAL GEAR SETS!",
+        "content": "<p><strong><br/>Wie könnt ihr teilnehmen?<br/></strong>Ganz einfach: Kauft zwischen dem 15. und 31. Juli 2024 einen 2SRS Helm. Schon seid ihr im Lostopf!</p><p><strong>Alle Käufer eines 2SRS Helms im Aktionszeitraum haben die Chance, eines der begehrten O'NEAL ELEMENT und MATRIX Gear Sets zu gewinnen.</strong></p><p></p><p>Also nicht lange warten und schnell zugreifen!</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_position": "overlap_left",
+        "text_alignment": "left",
+        "text_background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)",
+        "button_background-mobile": "rgba(0,0,0,0)",
+        "button_text_color_mobile": "rgba(0,0,0,0)"
+      }
+    },
+    "featured_collections_VtHRpJ": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_wX6wic": {
+          "type": "collection",
+          "settings": {
+            "collection": "element-gear",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        },
+        "collection_kaecT6": {
+          "type": "collection",
+          "settings": {
+            "collection": "matrix-gear",
+            "label": "",
+            "button_text": "",
+            "button_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_wX6wic",
+        "collection_kaecT6"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "<h3>Diese Gear Kits könnt ihr gewinnen:</h3>",
+        "products_count": 4,
+        "products_per_row": 2,
+        "stack_products": true,
+        "show_cta": false,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "slideshow_wR4qE9",
+    "image_with_text_overlay_KFTxiD",
+    "rich_text_r7Nnna",
+    "image_with_text_block_hNkEq4",
+    "featured_product_P9An3R",
+    "main",
+    "rich_text_jMPQrF",
+    "video_c8jiEX",
+    "gallery_4mW3Tc",
+    "featured_collections_dWPiTb",
+    "image_with_text_block_ck8WH7",
+    "featured_collections_VtHRpJ"
+  ]
+}

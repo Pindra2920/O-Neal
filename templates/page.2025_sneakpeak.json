@@ -1,0 +1,370 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_HwjRHg": {
+      "type": "image-with-text-overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "{{ page.metafields.custom.content_page_hero.value }}",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_FVpMPC": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "{{ page.metafields.custom.content_page_heading.value }}",
+        "content": "{{ page.metafields.custom.richtext | metafield_tag }}",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_HLifGW": {
+      "type": "video",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "video_url": "https://youtu.be/vEdRDrPwPdM",
+        "background_type": "full_width",
+        "video_size": "large",
+        "autoplay": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "video_section_pdp_qe9yWr": {
+      "type": "Video-section-pdp",
+      "blocks": {
+        "block_N4Q4yT": {
+          "type": "block",
+          "settings": {
+            "video-url": "{{ page.metafields.custom.video1.value }}",
+            "poster": "{{ page.metafields.custom.produktbild1_0.value }}",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_kE3hQh": {
+          "type": "block",
+          "settings": {
+            "video-url": "{{ page.metafields.custom.video2.value }}",
+            "poster": "{{ page.metafields.custom.produktbild2.value }}",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_TC9yDA": {
+          "type": "block",
+          "settings": {
+            "video-url": "{{ page.metafields.custom.video3.value }}",
+            "poster": "{{ page.metafields.custom.produktbild3.value }}",
+            "title": "",
+            "description": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_N4Q4yT",
+        "block_kE3hQh",
+        "block_TC9yDA"
+      ],
+      "settings": {
+        "heading": "",
+        "text-color": "#000000"
+      }
+    },
+    "video_section_pdp_JAtxQa": {
+      "type": "Video-section-pdp",
+      "blocks": {
+        "block_rbdNjh": {
+          "type": "block",
+          "settings": {
+            "video-url": "{{ page.metafields.custom.video4.value }}",
+            "poster": "{{ page.metafields.custom.produktbild4.value }}",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_FyzmPH": {
+          "type": "block",
+          "settings": {
+            "video-url": "{{ page.metafields.custom.video5.value }}",
+            "poster": "{{ page.metafields.custom.produktbild5.value }}",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_mTb6zT": {
+          "type": "block",
+          "settings": {
+            "video-url": "{{ page.metafields.custom.video6.value }}",
+            "poster": "{{ page.metafields.custom.produktbild7.value }}",
+            "title": "",
+            "description": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_rbdNjh",
+        "block_FyzmPH",
+        "block_mTb6zT"
+      ],
+      "settings": {
+        "heading": "",
+        "text-color": "#000000"
+      }
+    },
+    "video_section_pdp_UpmbXb": {
+      "type": "Video-section-pdp",
+      "blocks": {
+        "block_jjpgFz": {
+          "type": "block",
+          "settings": {
+            "video-url": "{{ page.metafields.custom.video7.value }}",
+            "poster": "{{ page.metafields.custom.produktbild07.value }}",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_kG7Fer": {
+          "type": "block",
+          "settings": {
+            "video-url": "{{ page.metafields.custom.video8.value }}",
+            "poster": "{{ page.metafields.custom.produktbild8.value }}",
+            "title": "",
+            "description": ""
+          }
+        },
+        "block_RNw9cz": {
+          "type": "block",
+          "settings": {
+            "video-url": "{{ page.metafields.custom.video9.value }}",
+            "poster": "{{ page.metafields.custom.produktbild9.value }}",
+            "title": "",
+            "description": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_jjpgFz",
+        "block_kG7Fer",
+        "block_RNw9cz"
+      ],
+      "settings": {
+        "heading": "",
+        "text-color": "#000000"
+      }
+    },
+    "video_section_pdp_gCFPfB": {
+      "type": "Video-section-pdp",
+      "blocks": {
+        "block_3Jxcwj": {
+          "type": "block",
+          "settings": {
+            "video-url": "{{ page.metafields.custom.video10.value }}",
+            "poster": "{{ page.metafields.custom.produktbild10.value }}",
+            "title": "",
+            "description": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_3Jxcwj"
+      ],
+      "settings": {
+        "heading": "",
+        "text-color": "#000000"
+      }
+    },
+    "ed_image_with_text_b4fKWD": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_gtmE94": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/MX_Guide_2026_v24_17_12-1.jpg",
+            "image_mobile": "shopify://shop_images/MX_Guide_2026_v24_17_12-1.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "2026 Workbook (PDF)",
+            "content": "",
+            "button_text": "download",
+            "button_link": "https://www.dropbox.com/scl/fo/fmhbt8bkj3iinlffk3bb8/AN7T2CgNibpX4cCZCPbQsKw?rlkey=4sl1hq9uyzaybxtovwr81nw7m&dl=0"
+          }
+        }
+      },
+      "block_order": [
+        "item_gtmE94"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "left",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "#000000",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_hAgy9z": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_xc6ijg": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-sneak-peek_downloads_product-guides.jpg",
+            "image_mobile": "shopify://shop_images/oneal-2025-sneak-peek_downloads_product-guides.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "2025 PRODUCT GUIDES",
+            "content": "",
+            "button_text": "DOWNLOAD",
+            "button_link": "https://www.dropbox.com/home/media-center/2025/product-guides?share_manage_access=false"
+          }
+        }
+      },
+      "block_order": [
+        "item_xc6ijg"
+      ],
+      "disabled": true,
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "right",
+        "cycle_speed": 8,
+        "accent_background": "#000000",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "ed_image_with_text_xAiLyU": {
+      "type": "ed-image-with-text",
+      "blocks": {
+        "item_G87Tde": {
+          "type": "item",
+          "settings": {
+            "image": "shopify://shop_images/oneal-2025-sneak-peek_downloads_product-images.jpg",
+            "image_mobile": "shopify://shop_images/oneal-2025-sneak-peek_downloads_product-images.jpg",
+            "tab_label": "",
+            "subheading": "",
+            "title": "2025 PRODUCT IMAGES",
+            "content": "",
+            "button_text": "DOWNLOAD",
+            "button_link": "https://www.dropbox.com/home/Season_documents/O%27Neal/2025/Pictures?share_manage_access=false"
+          }
+        }
+      },
+      "block_order": [
+        "item_G87Tde"
+      ],
+      "settings": {
+        "reveal_on_scroll": true,
+        "background_type": "full_width",
+        "background_overlap": "image",
+        "image_position": "right",
+        "text_alignment": "left",
+        "cycle_speed": 8,
+        "accent_background": "#000000",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_xpWLJK": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "Die gezeigten Produkte sind Muster. Wir behalten uns das Recht vor, Änderungen und Farbanpassungen vorzunehmen.",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "fill",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "image_with_text_overlay_HwjRHg",
+    "rich_text_FVpMPC",
+    "video_HLifGW",
+    "video_section_pdp_qe9yWr",
+    "video_section_pdp_JAtxQa",
+    "video_section_pdp_UpmbXb",
+    "video_section_pdp_gCFPfB",
+    "ed_image_with_text_b4fKWD",
+    "ed_image_with_text_hAgy9z",
+    "ed_image_with_text_xAiLyU",
+    "rich_text_xpWLJK"
+  ]
+}

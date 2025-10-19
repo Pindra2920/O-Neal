@@ -1,0 +1,421 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "rich_text_jMPQrF": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "Subheading",
+        "title": "Erich Blum St",
+        "content": "<p>Das sind AGBS</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_mBn9kg": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "{{ page.metafields.custom.content_page_heading.value }}",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "small",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "#f5f5f5",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "promotion_blocks_VbdmFM": {
+      "type": "promotion-blocks",
+      "blocks": {
+        "image_rpFYky": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild1_0.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext1.value }}",
+            "link_url": "{{ page.metafields.custom.video1.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#000000",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_TtxWDh": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild2.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext2.value }}",
+            "link_url": "{{ page.metafields.custom.video2.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_McLV8h": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild3.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext3.value }}",
+            "link_url": "{{ page.metafields.custom.video3.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_aH7pQw": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild4.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext4.value }}",
+            "link_url": "{{ page.metafields.custom.video4.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_4mVgJH": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild5.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext5.value }}",
+            "link_url": "{{ page.metafields.custom.video5.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "image_rpFYky",
+        "image_TtxWDh",
+        "image_McLV8h",
+        "image_aH7pQw",
+        "image_4mVgJH"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "section_size": "small",
+        "stack_on_mobile": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_UPckcQ": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "IMAGE/VIDEO Downloads",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "#f5f5f5",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "promotion_blocks_KRUU8R": {
+      "type": "promotion-blocks",
+      "blocks": {
+        "image_VXBc6E": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild7.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext6.value }}",
+            "link_url": "{{ page.metafields.custom.video6.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_F4PVkX": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild07.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext7.value }}",
+            "link_url": "{{ page.metafields.custom.video7.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_HniQdr": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild8.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext8.value }}",
+            "link_url": "{{ page.metafields.custom.video8.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_YNB6JV": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild9.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext9.value }}",
+            "link_url": "{{ page.metafields.custom.video9.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_GNpRGp": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild10.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext10.value }}",
+            "link_url": "{{ page.metafields.custom.video10.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_zJcTiF": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.produktbild11.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext11.value }}",
+            "link_url": "{{ page.metafields.custom.video11.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_fCN4Mm": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.bild12.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext12.value }}",
+            "link_url": "{{ page.metafields.custom.link12.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_VqwPbn": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.bild13.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext13.value }}",
+            "link_url": "{{ page.metafields.custom.link13.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_rzJBBG": {
+          "type": "image",
+          "settings": {
+            "image": "{{ page.metafields.custom.bild14.value }}",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "{{ page.metafields.custom.linktext14.value }}",
+            "link_url": "{{ page.metafields.custom.link14.value }}",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_XhUJQz": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/preview_adventure_video.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "STREET/ADVENTURE VIDEOS",
+            "link_url": "https://www.dropbox.com/scl/fo/9idcvybfeao5kjo27rxnm/AFvRlR7yb5vTSq5oMg65_co?rlkey=dg0rj0kjk70828pq74w2sg011&dl=0",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#f7f8fd",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        },
+        "image_KMw6gg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/preview_adventure_images.jpg",
+            "highlight": false,
+            "subheading": "",
+            "title": "",
+            "link_text": "STREET/Adventure Images",
+            "link_url": "https://www.dropbox.com/scl/fo/tzg9m8mouufdea0id8cgf/AIkA84aJg2dIJspde761t5w?rlkey=q4wt07secb8bmj6pwaviicg7s&dl=0",
+            "link_style": "button",
+            "text_position": "bottom_left",
+            "background": "#f7f8fd",
+            "text_color": "#1e316a",
+            "button_background": "#ffffff",
+            "button_text_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "image_VXBc6E",
+        "image_F4PVkX",
+        "image_HniQdr",
+        "image_YNB6JV",
+        "image_GNpRGp",
+        "image_zJcTiF",
+        "image_fCN4Mm",
+        "image_VqwPbn",
+        "image_rzJBBG",
+        "image_XhUJQz",
+        "image_KMw6gg"
+      ],
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "section_size": "small",
+        "stack_on_mobile": true,
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_mwb4Cx": {
+      "type": "rich-text",
+      "settings": {
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "Zurück zur Übersicht",
+        "button_link": "shopify://pages/media-center",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_jMPQrF",
+    "rich_text_mBn9kg",
+    "promotion_blocks_VbdmFM",
+    "rich_text_UPckcQ",
+    "promotion_blocks_KRUU8R",
+    "rich_text_mwb4Cx"
+  ]
+}

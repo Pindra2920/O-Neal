@@ -1,0 +1,156 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "page_width": "medium"
+      }
+    },
+    "image_with_text_overlay_jKV7RE": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal_packaging_img.jpg",
+        "subheading": "Fachgerechte Verpackungsentsorgung",
+        "title": "FÜR UNSERE UMWELT",
+        "content": "<h3>Unsere Produkte werden sicher verpackt – damit sie unbeschädigt bei dir ankommen. Gleichzeitig liegt uns der Schutz der Umwelt am Herzen. Deshalb setzen wir auf möglichst nachhaltige Verpackungslösungen, die sich umweltgerecht entsorgen lassen. </h3>",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 30
+      }
+    },
+    "rich_text_Mx3anH": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "WARUM DAS WICHTIG IST",
+        "content": "<p>Nachhaltigkeit endet für uns nicht bei der Herstellung unserer Produkte – sie beginnt bereits bei der Auswahl der Verpackungsmaterialien. Um eine fachgerechte Entsorgung zu gewährleisten, findest du hier eine Übersicht aller Verpackungskomponenten inklusive der verwendeten Materialien und Recycling-Symbole. </p><p>Unsere Verpackungen bestehen größtenteils aus Faserstoffen und sortenreinen Kunststoffen. Diese Materialien wurden bewusst gewählt, um ein umweltfreundliches Recycling zu ermöglichen und gleichzeitig den nötigen Schutz für unsere Produkte zu bieten. </p><p><strong>Dabei gilt für uns der Grundsatz: So wenig Verpackungsmaterial wie möglich – aber so viel wie nötig.</strong> Denn Produktschutz hat höchste Priorität, ohne dass dabei unnötiger Abfall entsteht. <br/><br/><br/><strong>Übersicht der Verpackungskomponenten und Materialien</strong> </p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_BDarQi": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/oneal_disposal_table.png",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_7KakHM": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "Symbole richtig verstehen",
+        "content": "<p>Alle Verpackungen sind mit den entsprechenden Recycling-Symbolen gekennzeichnet. Diese Symbole geben dir Auskunft darüber, wie du die Materialien korrekt entsorgen kannst. Damit hilfst du mit, wertvolle Rohstoffe im Kreislauf zu halten und die Umwelt zu schonen. </p><p></p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "image_with_text_overlay_h7zbTy": {
+      "type": "image-with-text-overlay",
+      "name": "Image with text overlay",
+      "settings": {
+        "reveal_on_scroll": true,
+        "section_height": "auto",
+        "image": "shopify://shop_images/Recyclingcodes.png",
+        "subheading": "",
+        "title": "",
+        "content": "",
+        "button_text": "",
+        "button_link": "",
+        "link_style": "link",
+        "background_type": "boxed",
+        "text_width": "medium",
+        "text_position": "middle_center",
+        "text_color": "#ffffff",
+        "button_background": "#ffffff",
+        "button_text_color": "#000000",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0
+      }
+    },
+    "rich_text_FnAxLp": {
+      "type": "rich-text",
+      "name": "Rich text",
+      "settings": {
+        "subheading": "",
+        "title": "Unser Versprechen",
+        "content": "<p>Wir arbeiten kontinuierlich daran, unsere Verpackungen weiter zu optimieren – im Sinne der Umwelt und im Sinne eines hochwertigen Produktschutzes. Deine Unterstützung bei der richtigen Entsorgung macht einen echten Unterschied. </p><p><strong>Danke, dass du mit uns Verantwortung übernimmst.</strong> </p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "center",
+        "text_alignment": "center",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_overlay_jKV7RE",
+    "rich_text_Mx3anH",
+    "image_with_text_overlay_BDarQi",
+    "rich_text_7KakHM",
+    "image_with_text_overlay_h7zbTy",
+    "rich_text_FnAxLp"
+  ]
+}

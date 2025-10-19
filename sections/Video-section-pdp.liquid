@@ -1,0 +1,159 @@
+<link rel="stylesheet" href="{{ 'video-section-pdp.css' | asset_url }}">
+
+
+
+<style>
+
+  .video-control:not(.playing) .video-control-pause,
+.video-control.playing .video-control-play {
+	display: none;
+}
+  </style>
+
+<section matchdata=".scroll-to-{{ section.settings.scroll-data }}tab-block" class="main-outer-video-sec-pdp sameclass-custom-map scroll-to-{{ section.settings.scroll-data }}">
+  <div class="container">
+    {% if section.settings.heading %}
+      <h2 style="color:{{ section.settings.text-color }};" class="video-sec-main-heading">{{section.settings.heading}}</h2>
+    {% endif %}
+    <div class="inner-video-sec-outer">
+      {% for block in section.blocks %}
+        {% if block.settings.video-url != blank %}
+          <div class="inner-wrap-video-sec">
+            <div class="video-container-pdp">
+              <video class="pdp-video-sec"  {% if block.settings.poster %}poster="{{ shop.url }}/cdn/shop/{{ block.settings.poster }}"{% endif %} preload="metadata">
+                <source src="{{ block.settings.video-url }}" type="video/mp4"/>
+              </video>
+              <button class="video-control targert{{ section.id }}">
+                <span class="video-control-play">
+                  <span class="video-control-symbol" aria-hidden="true">{% render 'icon' with 'video-play' %}</span>
+                </span>
+                <span class="video-control-pause">
+                  <span class="video-control-symbol" aria-hidden="true">{% render 'icon' with 'video-pause' %}</span>
+                </span>
+              </button>
+            </div>
+            <div class="video-block-inner-data">
+              <h3 style="color:{{ section.settings.text-color }};">{{ block.settings.title }}</h3>
+              <p class="custom-pdp-data-video" style="color:{{ section.settings.text-color }};">{{ block.settings.description }}</p>
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+
+  
+<script>
+
+
+
+$(document).ready(function() {
+    const $playPauseButtons = $('.video-control');
+
+    $(document).on('click', '.video-control.targert{{ section.id }}', function() {
+        const $button = $(this);
+        const $video = $button.closest(".video-container-pdp").find('.pdp-video-sec')[0];
+
+        // Check if the video is already loaded
+        if ($video.readyState === 0) {
+            $video.load();  // Load video metadata if not already loaded
+        }
+
+        $button.toggleClass('playing');
+
+        if ($button.hasClass('playing')) {
+            $video.play();
+        } else {
+            $video.pause();
+        }
+    });
+
+    $('.pdp-video-sec').on('ended', function() {
+        $playPauseButtons.removeClass('playing');
+    });
+});
+
+
+
+</script>
+
+  
+
+
+
+
+
+
+{% schema %}
+{
+"name": "video section pdp",
+  "class": "shopify-section--video-section-pdp",
+"tag": "section",
+  "max_blocks": 3,
+"settings": [
+{
+"type": "text",
+"id": "heading",
+"label": "Main Heading",
+  "default":"Das wird dir auch gefallen"
+},
+  {
+    "type": "number",
+    "id": "scroll-data",
+    "label": "scroll data"
+},
+
+   {
+"type": "color",
+"id": "text-color",
+"label": "text color ",
+     "default":"#000"
+}
+ 
+  
+
+],
+"blocks": [
+{
+"type": "block",
+"name": "block",
+"settings": [
+    {
+      "type": "url",
+      "id": "video-url",
+      "label": "video url"
+    
+    },
+  
+  
+ {
+"type": "image_picker",
+"id": "poster",
+"label": "poster image"
+},  
+   {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "BEREIT FÜR 2024?"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Content",
+      "default": "Die neue Bike Kollektion ist da!<br>Lorem ipsum dolor sit amet, consectetur adipiscing."
+    }
+    
+
+]
+}
+],
+"presets": [
+{
+"name": "video section pdp"
+}
+]
+}
+{% endschema %}

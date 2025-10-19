@@ -1,0 +1,198 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-banner": {
+      "type": "collection-banner",
+      "settings": {
+        "show_collection_image": true,
+        "show_breadcrumb": false,
+        "activate_search_bar": true,
+        "show_collection_title": false,
+        "show_collection_description": false,
+        "section_height": "small",
+        "text_width": "medium",
+        "image_text_color": "#ffffff",
+        "image_overlay_color": "#000000",
+        "image_overlay_opacity": 0,
+        "quick_links": ""
+      }
+    },
+    "cp_story_icon_slider_Qw8bEQ": {
+      "type": "CP-Story-icon-slider",
+      "blocks": {
+        "story_item_p7t93m": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motocross-jerseys",
+            "title": "Jerseys",
+            "icon": "shopify://shop_images/image_58.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_47yXee": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motocross-hosen",
+            "title": "Hosen",
+            "icon": "shopify://shop_images/image_57.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_MigyUJ": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motocross-jacken",
+            "title": "Jacken",
+            "icon": "shopify://shop_images/image_59_cf367e6b-ce28-437b-af0a-458fb61efafc.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_AGC4cN": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motocross-regenkleidung",
+            "title": "Regenbekleidung",
+            "icon": "shopify://shop_images/image_58_9546e060-7ad1-4d63-8ca4-560c97d1acbf.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        },
+        "story_item_p6AxCc": {
+          "type": "story-item",
+          "settings": {
+            "link": "shopify://collections/motocross-handschuhe",
+            "title": "Handschuhe",
+            "icon": "shopify://shop_images/image_55.png",
+            "stories_text_color": "#000000",
+            "svg_story_icon": ""
+          }
+        }
+      },
+      "block_order": [
+        "story_item_p7t93m",
+        "story_item_47yXee",
+        "story_item_MigyUJ",
+        "story_item_AGC4cN",
+        "story_item_p6AxCc"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_story_icon_slider": "show_bubbles",
+        "stories_bg_color": ""
+      }
+    },
+    "main": {
+      "type": "main-collection",
+      "settings": {
+        "show_sort_by": true,
+        "products_per_page": 12,
+        "mobile_products_per_row": "2",
+        "desktop_products_per_row": 4,
+        "show_filters": true,
+        "show_filter_group_name": false,
+        "show_color_swatch": true,
+        "open_first_filter_group": true,
+        "filter_position": "drawer",
+        "show_model_view": false,
+        "checkfield_color": "#d3cec9",
+        "text_model_view": "Model View",
+        "model_view_image_order": 1,
+        "promotion_position": "top",
+        "promotion_height": "small"
+      }
+    },
+    "faq_NBnYxa": {
+      "type": "faq",
+      "blocks": {
+        "question_pRQdhU": {
+          "type": "question",
+          "settings": {
+            "title": "Forem ipsum dolor sit amet, consectetu?",
+            "answer": "<p>Yes, we ship all over the world. Shipping costs will apply, and will be added at checkout. We run discounts and promotions all year, so stay tuned for exclusive deals.</p>"
+          }
+        },
+        "question_kaKfUq": {
+          "type": "question",
+          "settings": {
+            "title": "Forem ipsum dolor sit amet, consectetu?",
+            "answer": "<p>It depends on where you are. Orders processed here will take 5-7 business days to arrive. Overseas deliveries can take anywhere from 7-16 days. Delivery details will be provided in your confirmation email.</p>"
+          }
+        },
+        "question_D9i8aF": {
+          "type": "question",
+          "settings": {
+            "title": "Forem ipsum dolor sit amet, consectetu?",
+            "answer": "<p>You can contact us through our contact page! We will be happy to assist you.</p>"
+          }
+        },
+        "question_4GMTxd": {
+          "type": "question",
+          "settings": {
+            "title": "Forem ipsum dolor sit amet, consectetu?",
+            "answer": "<p>Write content to help your customers to better understand your products or policies.</p>"
+          }
+        },
+        "question_EQD3rB": {
+          "type": "question",
+          "settings": {
+            "title": "Forem ipsum dolor sit amet, consectetu?",
+            "answer": "<p>Write content to help your customers to better understand your products or policies.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_pRQdhU",
+        "question_kaKfUq",
+        "question_D9i8aF",
+        "question_4GMTxd",
+        "question_EQD3rB"
+      ],
+      "disabled": true,
+      "settings": {
+        "show_navigation": false,
+        "image": "shopify://shop_images/oneal_2024_bike_matrix-split-helmet_matrix-fr-ride-jersey_matrix-shorts_dirt-knee-guard_mayhem-scarz-gloves_flow-spd-shoes_mtb-performance-sock-icon_2_2.png",
+        "title": "FAQ",
+        "content": "",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)"
+      }
+    },
+    "rich_text_wBFU9h": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "title": "Motocross Kleidung: Die neuesten Trends bei O'Neal",
+        "content": "<h2>Entdecke die O'Neal Kollektion</h2><p>Stell dir vor, du tauchst ein in die aufregende Welt der O'Neal Motocross Bekleidung, wo Innovation und Stil Hand in Hand gehen. Hier hast du die Chance, dein volles Potenzial auszuschöpfen und deine Leidenschaft für den Sport, sei es Motocross oder Enduro, neu zu entfachen. Unsere Kollektion ist genau für dich gemacht, um dir nicht nur Schutz und Komfort zu bieten, sondern auch deine Begeisterung auf ein neues Level zu heben, während du in deinen perfekt sitzenden Hosen und Jerseys die Strecke eroberst.</p><h2>Materialien und Technologie</h2><p>Bei O'Neal geben wir alles, um dir die beste Performance zu bieten. Unsere Bekleidung besteht aus strapazierfähigen, atmungsaktiven Stoffen, die dir maximale Bewegungsfreiheit und Langlebigkeit garantieren. Dank cooler Technologien wie feuchtigkeitsableitenden Fasern und clever platzierten Belüftungspaneelen bleibst du auch bei intensiven Fahrten kühl und trocken. So kannst du dich voll und ganz auf das konzentrieren, was du liebst.</p><h2>Sicherheit und Schutz</h2><p>Deine Sicherheit liegt uns am Herzen. Deshalb ist unsere Motocross Bekleidung mit verstärkten <a href=\"https://www.oneal.eu/collections/motocross-protektoren\">Protektoren</a> ausgestattet, die kritische Bereiche wie Knie, Ellbogen und Schultern schützen. Die robuste Konstruktion gibt dir das Vertrauen, das du brauchst, um mit voller Energie und ohne Kompromisse auf die Strecke zu gehen.</p><h2>Komfort und Passform</h2><p>Erlebe den Unterschied, den eine perfekt sitzende Motocross Kleidung für dich machen kann. Unsere O'Neal Bekleidung ist ergonomisch gestaltet, um sich deinem Körper optimal anzupassen und dir höchsten Komfort zu bieten, ideal für anspruchsvolle Enduro-Fahrten. Elastische Einsätze und verstellbare Verschlüsse, wie bei unseren speziell entworfenen Hosen, sorgen dafür, dass deine Ausrüstung auch bei den anspruchsvollsten Fahrten im Gelände sicher sitzt und dir bei einem Sturz optimalen Schutz bietet, sodass du dich ganz auf deine Performance konzentrieren kannst.</p><h2>Designs und Farben</h2><p>Unsere Kollektion bietet dir eine beeindruckende Vielfalt an Designs und Farben, darunter auch klassisches schwarz, intensives rot und leuchtendes orange, die es dir ermöglichen, deinen persönlichen Stil auszudrücken. Ob du klassische, zeitlose Looks bevorzugst oder auffällige, moderne Designs – bei O'Neal findest du genau das, was zu dir passt und deine Persönlichkeit unterstreicht.</p><h3>Finde deinen Stil</h3><p>Mit O'Neal hast du die Freiheit, deinen individuellen Stil auf der Strecke zu zeigen. Kombiniere verschiedene Teile unserer Kollektion, um ein einzigartiges Outfit mit bekleidung sets zu kreieren, das deine Persönlichkeit widerspiegelt und dich von der Masse abhebt.</p><h2>Motocross Kleidung optimal pflegen</h2><p>Damit dir deine O'Neal Bekleidung lange Freude bereitet, ist die richtige Pflege entscheidend. Wasche deine Ausrüstung gemäß den Pflegehinweisen und vermeide aggressive Reinigungsmittel. So bleibt deine Bekleidung in Top-Zustand und bereit für jedes Abenteuer, das dich erwartet.</p><h2>Geeignet für alle Wetterbedingungen</h2><p>Ob strahlender Sonnenschein oder Regen – O'Neal hat die passende Ausrüstung für dich. Unsere enduro Bekleidung ist so konzipiert, dass sie dir bei allen Wetterbedingungen optimalen Schutz und Komfort bietet, sodass du dich voll und ganz auf deine Fahrt konzentrieren kannst, egal ob der Himmel blau oder das Laub rot oder orange leuchtet.</p><h2>Nachhaltigkeit und Umweltfreundlichkeit</h2><p>Wir bei O'Neal sind stolz darauf, uns für Nachhaltigkeit und Umweltfreundlichkeit einzusetzen. Mit umweltfreundlichen Materialien und Produktionsprozessen minimieren wir unseren ökologischen Fußabdruck. Wenn du dich für O'Neal entscheidest, wählst du nicht nur hochwertige Motocross Kleidung, sondern auch eine Marke, die sich für den Schutz unseres Planeten engagiert.</p><h3>Ergänze dein Outfit</h3><p>Vergiss nicht, dein Outfit mit den passenden <a href=\"https://www.oneal.eu/collections/motocross-handschuhe\">Handschuhen</a>, <a href=\"https://www.oneal.eu/collections/motocross-stiefel\">Stiefeln</a> und <a href=\"https://www.oneal.eu/collections/motocross-helme\">Helmen</a> von O'Neal zu vervollständigen. Diese Accessoires bieten zusätzlichen Schutz und Komfort, damit du bestens ausgerüstet bist, um jede Herausforderung auf der Strecke zu meistern.</p>",
+        "button_text": "",
+        "button_link": "",
+        "background_type": "full_width",
+        "text_width": "medium",
+        "text_position": "left",
+        "text_alignment": "left",
+        "background": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "button_background": "rgba(0,0,0,0)",
+        "button_text_color": "rgba(0,0,0,0)"
+      }
+    }
+  },
+  "order": [
+    "collection-banner",
+    "cp_story_icon_slider_Qw8bEQ",
+    "main",
+    "faq_NBnYxa",
+    "rich_text_wBFU9h"
+  ]
+}
